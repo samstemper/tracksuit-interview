@@ -1,0 +1,508 @@
+raw_category_name,raw_brand_name,search_term,min_interest,median_interest,mean_interest,max_interest,n_observations,n_request_chunks,brand_sort_key,rank_within_category
+Asian Foods & Condiments,AYAM,AYAM,30.0,41.0,42.15506329113924,100.0,316,4,ayam,1
+Asian Foods & Condiments,Roll’d,Roll'd,3.0,8.0,8.050632911392405,12.0,79,1,rolld,2
+Asian Foods & Condiments,Marion's Kitchen,Marion's Kitchen,3.0,7.0,7.341772151898734,16.0,79,1,marionskitchen,3
+Asian Foods & Condiments,Lee Kum Kee,Lee Kum Kee,2.0,5.0,5.582278481012659,9.0,79,1,leekumkee,4
+Asian Foods & Condiments,Kikkoman,Kikkoman,2.0,3.0,3.6835443037974684,7.0,79,1,kikkoman,5
+Asian Foods & Condiments,Obento,Obento,2.0,3.0,3.2025316455696204,5.0,79,1,obento,6
+Asian Foods & Condiments,Golden Wok,Golden Wok,2.0,3.0,2.848101265822785,4.0,79,1,goldenwok,7
+Asian Foods & Condiments,Chang's,Chang's,1.0,3.0,3.6962025316455698,12.0,79,1,changs,8
+Asian Foods & Condiments,Just Cook,Just Cook,1.0,3.0,3.1772151898734178,9.0,79,1,justcook,9
+Asian Foods & Condiments,Mr Chen's,Mr Chen's,1.0,2.0,2.430379746835443,4.0,79,1,mrchens,10
+Asian Foods & Condiments,Urban Eats,Urban Eats,1.0,2.0,2.240506329113924,3.0,79,1,urbaneats,11
+Asian Foods & Condiments,Bibigo,Bibigo,0.0,2.0,2.5316455696202533,8.0,79,1,bibigo,12
+Asian Foods & Condiments,Pandaroo,Pandaroo,0.0,2.0,1.860759493670886,3.0,79,1,pandaroo,13
+Asian Foods & Condiments,Lucky Kitchen,Lucky Kitchen,0.0,2.0,1.620253164556962,3.0,79,1,luckykitchen,14
+Asian Foods & Condiments,Kailis Brothers (KB),Kailis Brothers,0.0,0.0,0.13924050632911392,1.0,79,1,kailisbrotherskb,15
+Asian Foods & Condiments,Hong Kong Dim Sim Kitchen,Hong Kong Dim Sim Kitchen,0.0,0.0,0.10126582278481013,1.0,79,1,hongkongdimsimkitchen,16
+Audio Content,YouTube,YouTube,64.0,76.0,76.36708860759494,100.0,237,3,youtube,1
+Audio Content,Spotify,Spotify,7.0,10.0,9.518987341772151,16.0,79,1,spotify,2
+Audio Content,SoundCloud,SoundCloud,1.0,1.0,1.0506329113924051,2.0,79,1,soundcloud,3
+Audio Content,Audible,Audible,1.0,1.0,1.0126582278481013,2.0,79,1,audible,4
+Audio Content,Apple Music,Apple Music,1.0,1.0,1.0,1.0,79,1,applemusic,5
+Audio Content,ABC Listen,ABC Listen,0.0,0.0,0.0,0.0,79,1,abclisten,6
+Audio Content,iHeartRadio,iHeartRadio,0.0,0.0,0.0,0.0,79,1,iheartradio,7
+Audio Content,LiSTNR,LiSTNR,0.0,0.0,0.0,0.0,79,1,listnr,8
+Audio Content,Mamamia,Mamamia,0.0,0.0,0.0,0.0,79,1,mamamia,9
+Audio Content,Schwartz Media,Schwartz Media,0.0,0.0,0.0,0.0,79,1,schwartzmedia,10
+Audio Content,SXM Podcasts,SXM Podcasts,0.0,0.0,0.0,0.0,79,1,sxmpodcasts,11
+Audio Content,Wondery,Wondery,0.0,0.0,0.0,0.0,79,1,wondery,12
+Body Care,Dove,Dove,43.0,59.0,62.59493670886076,100.0,237,3,dove,1
+Body Care,Sukin,Sukin,12.0,15.0,15.772151898734178,26.0,79,1,sukin,2
+Body Care,Thankyou,Thankyou,8.0,10.0,10.582278481012658,19.0,79,1,thankyou,3
+Body Care,Palmolive,Palmolive,5.0,8.0,8.240506329113924,20.0,79,1,palmolive,4
+Body Care,My Soda,My Soda,2.0,3.0,3.5316455696202533,8.0,79,1,mysoda,5
+Body Care,Johnson's,Johnson's,2.0,3.0,3.481012658227848,7.0,79,1,johnsons,6
+Body Care,Glow Lab,Glow Lab,2.0,3.0,2.949367088607595,4.0,79,1,glowlab,7
+Body Care,Freshwater Farm,Freshwater Farm,0.0,1.0,1.0379746835443038,2.0,79,1,freshwaterfarm,8
+Body Care,Sundae Body,Sundae Body,0.0,1.0,1.0,3.0,79,1,sundaebody,9
+Body Care,Bosisto's,Bosisto's,0.0,1.0,0.9620253164556962,2.0,79,1,bosistos,10
+Body Care,Epzen,Epzen,0.0,1.0,0.6708860759493671,2.0,79,1,epzen,11
+Body Care,OC Naturals,OC Naturals,0.0,1.0,0.6455696202531646,2.0,79,1,ocnaturals,12
+Body Care,Beach Road Naturals,Beach Road Naturals,0.0,0.0,0.012658227848101266,1.0,79,1,beachroadnaturals,13
+Breakfast or Health Foods,Uncle Tobys,Uncle Tobys,33.0,60.0,59.32911392405063,100.0,237,3,uncletobys,1
+Breakfast or Health Foods,Morning Sun,Morning Sun,19.0,29.0,28.82278481012658,48.0,79,1,morningsun,2
+Breakfast or Health Foods,Carman's,Carman's,7.0,23.0,23.31645569620253,49.0,79,1,carmans,3
+Breakfast or Health Foods,Sonoma Bakery,Sonoma Bakery,5.0,9.0,9.329113924050633,15.0,79,1,sonomabakery,4
+Breakfast or Health Foods,Brookfarm,Brookfarm,4.0,6.0,6.430379746835443,10.0,79,1,brookfarm,5
+Breakfast or Health Foods,Irrewarra,Irrewarra,2.0,5.0,5.3544303797468356,9.0,79,1,irrewarra,6
+Breakfast or Health Foods,Hubbards,Hubbards,0.0,4.0,4.227848101265823,13.0,79,1,hubbards,7
+Breakfast or Health Foods,Farmer Jo,Farmer Jo,0.0,3.0,3.481012658227848,15.0,79,1,farmerjo,8
+Breakfast or Health Foods,Jordans,Jordans Cereal,0.0,0.0,0.7468354430379747,4.0,79,1,jordans,9
+Breakfast or Health Foods,Pure Delish,Pure Delish,0.0,0.0,0.02531645569620253,2.0,79,1,puredelish,10
+Breakfast or Health Foods,Blue Frog Breakfast,Blue Frog Breakfast,0.0,0.0,0.0,0.0,79,1,bluefrogbreakfast,11
+Breakfast or Health Foods,Freshness Fine Foods,Freshness Fine Foods,0.0,0.0,0.0,0.0,79,1,freshnessfinefoods,12
+Cafes,Starbucks,Starbucks,42.0,68.0,69.30379746835443,100.0,158,2,starbucks,1
+Cafes,Krispy Kreme,Krispy Kreme,28.0,41.0,42.48101265822785,77.0,79,1,krispykreme,2
+Cafes,Gloria Jeans,Gloria Jeans,10.0,15.0,15.455696202531646,22.0,79,1,gloriajeans,3
+Cafes,Cafe 63,Cafe 63,6.0,14.0,14.354430379746836,19.0,79,1,cafe63,4
+Cafes,Zarraffa's,Zarraffa's,4.0,13.0,12.443037974683545,23.0,79,1,zarraffas,5
+Cafes,The Coffee Club,The Coffee Club,4.0,7.0,6.962025316455696,10.0,79,1,thecoffeeclub,6
+Cafes,Jamaica Blue,Jamaica Blue,2.0,5.0,4.9113924050632916,8.0,79,1,jamaicablue,7
+Car Insurance,Suncorp,Suncorp,53.0,74.0,75.68776371308017,100.0,237,3,suncorp,1
+Car Insurance,NRMA,NRMA,37.0,58.0,57.64556962025316,76.0,79,1,nrma,2
+Car Insurance,AAMI,AAMI,21.0,37.0,38.36708860759494,83.0,79,1,aami,3
+Car Insurance,RACQ,RACQ,20.0,29.0,29.936708860759495,56.0,79,1,racq,4
+Car Insurance,Budget Direct,Budget Direct,14.0,27.0,24.49367088607595,35.0,79,1,budgetdirect,5
+Car Insurance,Youi,Youi,8.0,12.0,13.69620253164557,35.0,79,1,youi,6
+Car Insurance,Bingle,Bingle,4.0,6.0,6.620253164556962,14.0,79,1,bingle,7
+Car Insurance,Huddle,Huddle,1.0,2.0,1.860759493670886,3.0,79,1,huddle,8
+Car Insurance,Koba,Koba,1.0,1.0,1.379746835443038,2.0,79,1,koba,9
+Car Insurance,ROLLiN' Insurance,ROLLiN' Insurance,0.0,0.0,0.0,0.0,79,1,rollininsurance,10
+"Chips, Crisps, Crackers",Kettle,Kettle,40.0,65.0,65.9367088607595,100.0,158,2,kettle,1
+"Chips, Crisps, Crackers",Boulder,Boulder,12.0,14.0,14.50632911392405,24.0,79,1,boulder,2
+"Chips, Crisps, Crackers",Red Rock Deli,Red Rock Deli,2.0,3.0,3.3164556962025316,5.0,79,1,redrockdeli,3
+"Chips, Crisps, Crackers",Burts,Burts,2.0,2.0,2.2658227848101267,4.0,79,1,burts,4
+"Chips, Crisps, Crackers",Tyrells,Tyrells,0.0,1.0,1.0253164556962024,5.0,79,1,tyrells,5
+"Chips, Crisps, Crackers",Proper Crisps,Proper Crisps,0.0,0.0,0.0,0.0,79,1,propercrisps,6
+"Chips, Crisps, Crackers",Snacka Changi,Snacka Changi,0.0,0.0,0.0,0.0,79,1,snackachangi,7
+Chocolate,Cadbury,Cadbury,26.0,39.0,42.860759493670884,100.0,158,2,cadbury,1
+Chocolate,Lindt,Lindt,14.0,25.0,28.696202531645568,88.0,79,1,lindt,2
+Chocolate,Nestlé,Nestle,14.0,18.0,17.746835443037973,22.0,79,1,nestl,3
+Chocolate,Ferrero,Ferrero,6.0,10.0,11.455696202531646,33.0,79,1,ferrero,4
+Chocolate,Darrell Lea,Darrell Lea,4.0,6.0,6.291139240506329,12.0,79,1,darrelllea,5
+Chocolate,Whittaker's,Whittaker's,0.0,1.0,0.8734177215189873,2.0,79,1,whittakers,6
+Chocolate,Tony's Chocolonely,Tony's Chocolonely,0.0,1.0,0.8607594936708861,5.0,79,1,tonyschocolonely,7
+Chocolate & Confectionery,Cadbury,Cadbury,26.0,39.0,42.848101265822784,100.0,158,2,cadbury,1
+Chocolate & Confectionery,Lindt,Lindt,14.0,25.0,28.696202531645568,88.0,79,1,lindt,2
+Chocolate & Confectionery,Allens,Allens,11.0,16.0,15.89873417721519,29.0,79,1,allens,3
+Chocolate & Confectionery,Darrell Lea,Darrell Lea,4.0,6.0,6.291139240506329,12.0,79,1,darrelllea,4
+Chocolate & Confectionery,KitKat,KitKat,3.0,7.0,7.6835443037974684,16.0,79,1,kitkat,5
+Chocolate & Confectionery,Boodles,Boodles,1.0,1.0,1.4683544303797469,2.0,79,1,boodles,6
+Chocolate & Confectionery,The Natural Confectionery Co.,Natural Confectionery Company,1.0,1.0,1.0759493670886076,2.0,79,1,thenaturalconfectioneryco,7
+Chocolate bars and blocks,Cadbury,Cadbury,26.0,39.0,42.848101265822784,100.0,158,2,cadbury,1
+Chocolate bars and blocks,Lindt,Lindt,14.0,25.0,28.696202531645568,88.0,79,1,lindt,2
+Chocolate bars and blocks,Old Gold,Old Gold,10.0,13.0,14.139240506329115,26.0,79,1,oldgold,3
+Chocolate bars and blocks,Toblerone,Toblerone,4.0,7.0,7.531645569620253,21.0,79,1,toblerone,4
+Chocolate bars and blocks,Darrell Lea,Darrell Lea,4.0,6.0,6.291139240506329,12.0,79,1,darrelllea,5
+Chocolate bars and blocks,KitKat,KitKat,3.0,7.0,7.6835443037974684,16.0,79,1,kitkat,6
+Chocolate bars and blocks,Life Savers,Life Savers,1.0,2.0,1.7341772151898733,4.0,79,1,lifesavers,7
+Chocolate bars and blocks,Whittaker's,Whittaker's,0.0,1.0,0.8734177215189873,2.0,79,1,whittakers,8
+Chocolate bars and blocks,Tony's Chocolonely,Tony's Chocolonely,0.0,1.0,0.8607594936708861,5.0,79,1,tonyschocolonely,9
+Chocolate confectionery,Pods,Pods,61.0,76.0,76.63291139240506,100.0,158,2,pods,1
+Chocolate confectionery,Cadbury,Cadbury,26.0,39.0,42.848101265822784,100.0,79,1,cadbury,2
+Chocolate confectionery,Allens,Allens,11.0,16.0,15.89873417721519,29.0,79,1,allens,3
+Chocolate confectionery,Maltesers,Maltesers,3.0,5.0,4.8354430379746836,8.0,79,1,maltesers,4
+Chocolate confectionery,M&M's,M&M's,0.0,1.0,1.2025316455696202,4.0,79,1,mms,5
+Chocolate confectionery,Darrell Lea Bullets,Darrell Lea Bullets,0.0,0.0,0.0759493670886076,2.0,79,1,darrellleabullets,6
+Chocolate confectionery,Darrell Lea Balls,Darrell Lea Balls,0.0,0.0,0.02531645569620253,1.0,79,1,darrellleaballs,7
+Chocolate confectionery,Darrell Lea Twists,Darrell Lea Twists,0.0,0.0,0.0,0.0,79,1,darrellleatwists,8
+Coffee,Campos,Campos,44.0,66.0,66.6379746835443,100.0,395,5,campos,1
+Coffee,ST. ALI,St Ali,26.0,42.0,43.21518987341772,73.0,79,1,stali,2
+Coffee,Vittoria Coffee,Vittoria Coffee,18.0,37.0,37.67088607594937,75.0,79,1,vittoriacoffee,3
+Coffee,Industry Beans,Industry Beans,11.0,28.0,27.82278481012658,39.0,79,1,industrybeans,4
+Coffee,ONA Coffee,ONA Coffee,11.0,20.0,19.60759493670886,32.0,79,1,onacoffee,5
+Coffee,Single O,Single O,10.0,18.0,18.949367088607595,38.0,79,1,singleo,6
+Coffee,Axil,Axil,9.0,28.0,26.341772151898734,41.0,79,1,axil,7
+Coffee,Coffee Supreme,Coffee Supreme,5.0,10.0,10.354430379746836,19.0,79,1,coffeesupreme,8
+Coffee,Padre Coffee,Padre Coffee,5.0,8.0,8.139240506329115,11.0,79,1,padrecoffee,9
+Coffee,Seven Miles,Seven Miles,3.0,8.0,7.620253164556962,13.0,79,1,sevenmiles,10
+Coffee,Sample Coffee,Sample Coffee,3.0,5.0,5.493670886075949,14.0,79,1,samplecoffee,11
+Coffee,Toby's Estate,Toby's Estate,0.0,11.0,12.037974683544304,57.0,79,1,tobysestate,12
+Coffee,Suntory Boss Coffee,Suntory Boss Coffee,0.0,2.0,1.7215189873417722,4.0,79,1,suntorybosscoffee,13
+Coffee,Allpress Espresso,Allpress Espresso,0.0,2.0,1.5316455696202531,4.0,79,1,allpressespresso,14
+Coffee,Veneziano Coffee Roasters,Veneziano Coffee Roasters,0.0,0.0,0.189873417721519,4.0,79,1,venezianocoffeeroasters,15
+Coffee,Pablo & Rusty's,Pablo and Rusty's,0.0,0.0,0.0,0.0,79,1,pablorustys,16
+Coffee,Proud Mary's,Proud Mary's,0.0,0.0,0.0,0.0,79,1,proudmarys,17
+Coffee,Rumble Coffee Roasters,Rumble Coffee Roasters,0.0,0.0,0.0,0.0,79,1,rumblecoffeeroasters,18
+"Coupons, Discounts and Vouchers",Groupon,Groupon,11.0,21.0,25.164556962025316,100.0,158,2,groupon,1
+"Coupons, Discounts and Vouchers",First Table,First Table,3.0,5.0,6.341772151898734,15.0,79,1,firsttable,2
+"Coupons, Discounts and Vouchers",RedBalloon,RedBalloon,1.0,3.0,3.4050632911392404,8.0,79,1,redballoon,3
+"Coupons, Discounts and Vouchers",Entertainment,Entertainment Book,1.0,2.0,2.848101265822785,9.0,79,1,entertainment,4
+"Coupons, Discounts and Vouchers",Cashrewards,Cashrewards,0.0,6.0,7.075949367088608,20.0,79,1,cashrewards,5
+"Coupons, Discounts and Vouchers",EatClub,EatClub,0.0,1.0,1.1898734177215189,6.0,79,1,eatclub,6
+"Crumbs, Coatings and Sauces",Maggi,Maggi,49.0,67.0,67.74683544303798,100.0,158,2,maggi,1
+"Crumbs, Coatings and Sauces",MasterFoods,MasterFoods,29.0,36.0,36.32911392405063,46.0,79,1,masterfoods,2
+"Crumbs, Coatings and Sauces",McCormick,McCormick,27.0,33.0,33.49367088607595,44.0,79,1,mccormick,3
+"Crumbs, Coatings and Sauces",Old El Paso,Old El Paso,10.0,20.0,20.31645569620253,33.0,79,1,oldelpaso,4
+"Crumbs, Coatings and Sauces",Mingle,Mingle Seasoning,0.0,7.0,14.20253164556962,55.0,79,1,mingle,5
+"Crumbs, Coatings and Sauces",Hart & Soul,Hart and Soul,0.0,4.0,4.0,7.0,79,1,hartsoul,6
+Department Stores,Kmart,Kmart,54.0,68.0,70.75316455696202,100.0,158,2,kmart,1
+Department Stores,Big W,Big W,23.0,33.0,34.51898734177215,55.0,79,1,bigw,2
+Department Stores,Target,Target,16.0,22.0,22.582278481012658,41.0,79,1,target,3
+Department Stores,Myer,Myer,11.0,15.0,15.822784810126583,30.0,79,1,myer,4
+Department Stores,David Jones,David Jones,5.0,9.0,9.835443037974683,19.0,79,1,davidjones,5
+Department Stores,Salvos Stores,Salvos Stores,0.0,0.0,0.0,0.0,79,1,salvosstores,6
+Eco Products,Adore,Adore Beauty,42.0,67.0,67.90506329113924,100.0,158,2,adore,1
+Eco Products,Biome,Biome,28.0,51.0,50.74683544303797,73.0,79,1,biome,2
+Eco Products,Flora & Fauna,Flora and Fauna,6.0,15.0,16.0126582278481,30.0,79,1,florafauna,3
+Eco Products,Healthy Life,Healthy Life,5.0,12.0,11.556962025316455,53.0,79,1,healthylife,4
+Eco Products,Go for Zero,Go for Zero,0.0,1.0,1.0886075949367089,3.0,79,1,goforzero,5
+Eco Products,Little Eco Shop,Little Eco Shop,0.0,0.0,0.012658227848101266,1.0,79,1,littleecoshop,6
+Fast Food,KFC,KFC,61.0,73.0,73.9113924050633,100.0,316,4,kfc,1
+Fast Food,McDonalds,McDonalds,26.0,35.0,40.936708860759495,64.0,79,1,mcdonalds,2
+Fast Food,Subway,Subway,26.0,32.0,33.20253164556962,53.0,79,1,subway,3
+Fast Food,Red Rooster,Red Rooster,11.0,18.0,17.620253164556964,26.0,79,1,redrooster,4
+Fast Food,Guzman y Gomez,Guzman y Gomez,6.0,8.0,8.253164556962025,11.0,79,1,guzmanygomez,5
+Fast Food,Oporto,Oporto,6.0,8.0,7.569620253164557,9.0,79,1,oporto,6
+Fast Food,Zambrero,Zambrero,5.0,7.0,6.6455696202531644,10.0,79,1,zambrero,7
+Fast Food,Taco Bell,Taco Bell,4.0,5.0,5.620253164556962,9.0,79,1,tacobell,8
+Fast Food,Grill'd,Grill'd,3.0,6.0,6.139240506329114,10.0,79,1,grilld,9
+Fast Food,Schnitz,Schnitz,3.0,3.0,3.2911392405063293,4.0,79,1,schnitz,10
+Fast Food,Hungry Jack's,Hungry Jack's,2.0,3.0,3.3544303797468356,6.0,79,1,hungryjacks,11
+Fast Food,FISHBOWL,FISHBOWL,1.0,3.0,2.632911392405063,5.0,79,1,fishbowl,12
+Fast Food,Soul Origin,Soul Origin,1.0,2.0,2.2658227848101267,3.0,79,1,soulorigin,13
+Fast Food,Mad Mex,Mad Mex,1.0,2.0,1.9113924050632911,3.0,79,1,madmex,14
+Fast Food,Roll'd,Roll'd,0.0,1.0,0.5822784810126582,1.0,79,1,rolld,15
+Female Fashion,Country Road,Country Road,41.0,62.0,64.44303797468355,100.0,237,3,countryroad,1
+Female Fashion,Forever New,Forever New,16.0,28.0,29.303797468354432,43.0,79,1,forevernew,2
+Female Fashion,Witchery,Witchery,14.0,26.0,25.9873417721519,42.0,79,1,witchery,3
+Female Fashion,Decjuba,Decjuba,10.0,14.0,14.860759493670885,23.0,79,1,decjuba,4
+Female Fashion,Gorman,Gorman,9.0,12.0,12.08860759493671,20.0,79,1,gorman,5
+Female Fashion,Portmans,Portmans,8.0,14.0,14.39240506329114,23.0,79,1,portmans,6
+Female Fashion,Seed Heritage,Seed Heritage,4.0,9.0,8.848101265822784,13.0,79,1,seedheritage,7
+Female Fashion,Marcs,Marcs,2.0,4.0,3.6455696202531644,5.0,79,1,marcs,8
+Female Fashion,Veronika Maine,Veronika Maine,2.0,3.0,2.8860759493670884,4.0,79,1,veronikamaine,9
+Female Fashion,Review,Review Clothing,1.0,2.0,2.037974683544304,4.0,79,1,review,10
+Female Fashion,Cue,Cue Clothing,1.0,1.0,1.0126582278481013,2.0,79,1,cue,11
+Female Skincare,Rationale,Rationale,37.0,66.0,67.74683544303798,100.0,158,2,rationale,1
+Female Skincare,Kora Organics,Kora Organics,8.0,13.0,13.721518987341772,26.0,79,1,koraorganics,2
+Female Skincare,Grown Alchemist,Grown Alchemist,7.0,11.0,11.721518987341772,23.0,79,1,grownalchemist,3
+Female Skincare,Emma Lewisham,Emma Lewisham,0.0,7.0,7.1645569620253164,33.0,79,1,emmalewisham,4
+Female Skincare,Biologi,Biologi,0.0,4.0,4.8734177215189876,14.0,79,1,biologi,5
+Female Skincare,Ren Skincare,Ren Skincare,0.0,3.0,2.759493670886076,6.0,79,1,renskincare,6
+Female Skincare,Go-to-skincare,Go-To Skincare,0.0,3.0,2.5949367088607596,5.0,79,1,gotoskincare,7
+Female Skincare,Alpha-H,Alpha-H,0.0,2.0,2.4430379746835444,7.0,79,1,alphah,8
+Feminine Hygiene Products (Female Only),Canesten,Canesten,72.0,85.0,85.79746835443038,100.0,158,2,canesten,1
+Feminine Hygiene Products (Female Only),Vagisil,Vagisil,10.0,16.0,17.037974683544302,28.0,79,1,vagisil,2
+Feminine Hygiene Products (Female Only),Femfresh,Femfresh,8.0,17.0,16.037974683544302,25.0,79,1,femfresh,3
+Feminine Hygiene Products (Female Only),Vush,Vush,5.0,27.0,27.848101265822784,79.0,79,1,vush,4
+Feminine Hygiene Products (Female Only),Replens,Replens,0.0,6.0,5.556962025316456,9.0,79,1,replens,5
+Feminine Hygiene Products (Female Only),Summer’s Eve,Summer's Eve,0.0,0.0,0.7088607594936709,16.0,79,1,summerseve,6
+Feminine Hygiene Products (Female Only),Barely Intimate,Barely Intimate,0.0,0.0,0.06329113924050633,3.0,79,1,barelyintimate,7
+Floor Cleaning Appliances,Shark,Shark,32.0,43.0,46.65822784810127,100.0,158,2,shark,1
+Floor Cleaning Appliances,Dyson,Dyson,22.0,34.0,34.69620253164557,56.0,79,1,dyson,2
+Floor Cleaning Appliances,Bissell,Bissell,3.0,5.0,5.050632911392405,8.0,79,1,bissell,3
+Floor Cleaning Appliances,Kärcher,Karcher,3.0,5.0,4.708860759493671,7.0,79,1,krcher,4
+Floor Cleaning Appliances,Hoover,Hoover,3.0,4.0,4.430379746835443,7.0,79,1,hoover,5
+Floor Cleaning Appliances,Vax,Vax,1.0,2.0,3.8607594936708862,58.0,79,1,vax,6
+Floor Cleaning Appliances,Tineco,Tineco,0.0,1.0,1.1139240506329113,2.0,79,1,tineco,7
+Fresh Meat & Poultry,Lilydale,Lilydale,55.0,77.0,78.50632911392405,100.0,158,2,lilydale,1
+Fresh Meat & Poultry,Macro,Macro,38.0,57.0,56.65822784810127,76.0,79,1,macro,2
+Fresh Meat & Poultry,Coles Finest,Coles Finest,0.0,1.0,1.0759493670886076,5.0,79,1,colesfinest,3
+Fresh Meat & Poultry,Cleaver's Organic,Cleaver's Organic,0.0,0.0,0.0,0.0,79,1,cleaversorganic,4
+Fresh Meat & Poultry,Coles Graze,Coles Graze,0.0,0.0,0.0,0.0,79,1,colesgraze,5
+Fresh Meat & Poultry,Farm Grown Organic,Farm Grown Organic,0.0,0.0,0.0,0.0,79,1,farmgrownorganic,6
+Fresh Milk (Dairy),Pauls,Pauls,61.0,74.0,75.15189873417721,100.0,158,2,pauls,1
+Fresh Milk (Dairy),Norco,Norco,45.0,54.0,59.0253164556962,89.0,79,1,norco,2
+Fresh Milk (Dairy),a2 Milk,a2 Milk,18.0,24.0,27.443037974683545,50.0,79,1,a2milk,3
+Fresh Milk (Dairy),PURA,PURA,11.0,18.0,18.89873417721519,30.0,79,1,pura,4
+Fresh Milk (Dairy),Dairy Farmers,Dairy Farmers,6.0,9.0,10.746835443037975,38.0,79,1,dairyfarmers,5
+Fresh Milk (Dairy),Zymil,Zymil,3.0,5.0,4.632911392405063,7.0,79,1,zymil,6
+Fresh Milk (Dairy),Farmhouse Gold,Farmhouse Gold,1.0,2.0,1.7215189873417722,5.0,79,1,farmhousegold,7
+Furniture & Homeware,Ikea,Ikea,49.0,65.0,67.79746835443038,100.0,237,3,ikea,1
+Furniture & Homeware,Fantastic Furniture,Fantastic Furniture,9.0,15.0,16.59493670886076,33.0,79,1,fantasticfurniture,2
+Furniture & Homeware,Koala,Koala,9.0,12.0,12.037974683544304,24.0,79,1,koala,3
+Furniture & Homeware,Temple & Webster,Temple and Webster,4.0,8.0,8.063291139240507,12.0,79,1,templewebster,4
+Furniture & Homeware,Freedom,Freedom Furniture,2.0,3.0,3.5949367088607596,7.0,79,1,freedom,5
+Furniture & Homeware,Nick Scali,Nick Scali,2.0,3.0,3.5063291139240507,6.0,79,1,nickscali,6
+Furniture & Homeware,West Elm,West Elm,1.0,1.0,1.3164556962025316,2.0,79,1,westelm,7
+Furniture & Homeware,Ecosa,Ecosa,0.0,1.0,1.240506329113924,3.0,79,1,ecosa,8
+Furniture & Homeware,Lounge Lovers,Lounge Lovers,0.0,1.0,1.0886075949367089,2.0,79,1,loungelovers,9
+Furniture & Homeware,Castlery,Castlery,0.0,1.0,0.6835443037974683,1.0,79,1,castlery,10
+Furniture & Homeware,Brosa,Brosa,0.0,1.0,0.6582278481012658,2.0,79,1,brosa,11
+Garden Care,Yates,Yates,51.0,65.5,66.67721518987342,100.0,158,2,yates,1
+Garden Care,Scotts,Scotts,44.0,61.0,62.063291139240505,100.0,79,1,scotts,2
+Garden Care,Seasol,Seasol,11.0,24.0,24.329113924050635,42.0,79,1,seasol,3
+Garden Care,Brunnings,Brunnings,5.0,9.0,8.810126582278482,17.0,79,1,brunnings,4
+Garden Care,Richgro,Richgro,3.0,8.0,7.518987341772152,12.0,79,1,richgro,5
+Garden Care,PowerFeed,PowerFeed,2.0,4.0,4.455696202531645,10.0,79,1,powerfeed,6
+Garden Care,Neutrog,Neutrog,2.0,3.0,3.278481012658228,6.0,79,1,neutrog,7
+Garden Care,Garden Basics,Garden Basics,0.0,2.0,2.2025316455696204,6.0,79,1,gardenbasics,8
+Garden Care,BioGuano,BioGuano,0.0,0.0,0.0,0.0,79,1,bioguano,9
+Haircare,Sukin,Sukin,43.0,58.0,59.44303797468354,100.0,316,4,sukin,1
+Haircare,Palmolive,Palmolive,18.0,30.0,30.911392405063292,77.0,79,1,palmolive,2
+Haircare,OGX,OGX,14.0,19.0,20.582278481012658,42.0,79,1,ogx,3
+Haircare,My Soda,My Soda,7.0,12.0,13.405063291139241,31.0,79,1,mysoda,4
+Haircare,Glow Lab,Glow Lab,7.0,11.0,11.012658227848101,15.0,79,1,glowlab,5
+Haircare,Herbal Essences,Herbal Essences,3.0,7.0,6.772151898734177,12.0,79,1,herbalessences,6
+Haircare,Garnier Fructis,Garnier Fructis,3.0,6.0,6.810126582278481,18.0,79,1,garnierfructis,7
+Haircare,Sunsilk,Sunsilk,2.0,6.0,5.962025316455696,11.0,79,1,sunsilk,8
+Haircare,BondiBoost,BondiBoost,1.0,4.0,3.9746835443037973,8.0,79,1,bondiboost,9
+Haircare,Georgiemane,Georgiemane,0.0,8.0,9.455696202531646,26.0,79,1,georgiemane,10
+Haircare,Thanks To Nature,Thanks To Nature,0.0,3.0,3.6962025316455698,13.0,79,1,thankstonature,11
+Haircare,OC Naturals,OC Naturals,0.0,2.0,2.3544303797468356,6.0,79,1,ocnaturals,12
+Haircare,Fruits,Fruits Hair,0.0,1.0,1.3164556962025316,4.0,79,1,fruits,13
+Haircare,MONDAY,Monday Haircare,0.0,0.0,0.3670886075949367,6.0,79,1,monday,14
+Health & Beauty Retailers,Chemist Warehouse,Chemist Warehouse,41.0,61.0,60.58227848101266,100.0,158,2,chemistwarehouse,1
+Health & Beauty Retailers,Mecca,Mecca,8.0,14.0,13.670886075949367,27.0,79,1,mecca,2
+Health & Beauty Retailers,Adore Beauty,Adore Beauty,1.0,2.0,2.1012658227848102,3.0,79,1,adorebeauty,3
+Health & Beauty Retailers,Biome,Biome,1.0,2.0,1.5822784810126582,2.0,79,1,biome,4
+Health & Beauty Retailers,Nourished Life,Nourished Life,0.0,0.0,0.0759493670886076,1.0,79,1,nourishedlife,5
+Health & Beauty Retailers,Shop Naturally,Shop Naturally,0.0,0.0,0.0,0.0,79,1,shopnaturally,6
+Healthy Beverages,Bundaberg,Bundaberg,53.0,72.0,72.5632911392405,100.0,158,2,bundaberg,1
+Healthy Beverages,Shine,Shine,15.0,17.0,17.59493670886076,22.0,79,1,shine,2
+Healthy Beverages,Remedy,Remedy,12.0,14.0,14.39240506329114,19.0,79,1,remedy,3
+Healthy Beverages,Ārepa,Arepa,0.0,1.0,0.8987341772151899,12.0,79,1,repa,4
+Healthy Beverages,Naked Life,Naked Life,0.0,0.0,0.3670886075949367,1.0,79,1,nakedlife,5
+Healthy Beverages,Nexba,Nexba,0.0,0.0,0.3670886075949367,1.0,79,1,nexba,6
+Healthy Beverages,LoBros,LoBros,0.0,0.0,0.0,0.0,79,1,lobros,7
+Healthy Beverages,SORTED.,Sorted Drinks,0.0,0.0,0.0,0.0,79,1,sorted,8
+Holiday Destinations,Tasmania,Tasmania,50.0,63.0,63.46835443037975,100.0,158,2,tasmania,1
+Holiday Destinations,"Noosa, Queensland",Noosa,12.0,26.0,26.11392405063291,37.0,79,1,noosaqueensland,2
+Holiday Destinations,"Byron Bay, New South Wales",Byron Bay,8.0,17.0,17.50632911392405,31.0,79,1,byronbaynewsouthwales,3
+Holiday Destinations,Bali,Bali,7.0,50.0,40.30379746835443,65.0,79,1,bali,4
+Holiday Destinations,"Margaret River Region, Western Australia",Margaret River,4.0,8.0,8.569620253164556,14.0,79,1,margaretriverregionwesternaustralia,5
+Holiday Destinations,"Port Douglas, Queensland",Port Douglas,3.0,9.0,9.379746835443038,18.0,79,1,portdouglasqueensland,6
+Holiday Destinations,Visit Noosa,Visit Noosa,0.0,0.0,0.0,0.0,79,1,visitnoosa,7
+Homeware,Koala,Koala,38.0,48.0,50.25316455696203,100.0,237,3,koala,1
+Homeware,Adairs,Adairs,32.0,45.0,47.822784810126585,78.0,79,1,adairs,2
+Homeware,Sheridan,Sheridan,16.0,23.0,23.329113924050635,38.0,79,1,sheridan,3
+Homeware,Temple & Webster,Temple and Webster,15.0,33.0,33.11392405063291,50.0,79,1,templewebster,4
+Homeware,Dusk,Dusk,13.0,16.0,18.518987341772153,43.0,79,1,dusk,5
+Homeware,Pillow Talk,Pillow Talk,11.0,19.0,19.860759493670887,33.0,79,1,pillowtalk,6
+Homeware,Freedom,Freedom Furniture,10.0,14.0,14.848101265822784,27.0,79,1,freedom,7
+Homeware,Bed Threads,Bed Threads,1.0,3.0,2.6582278481012658,5.0,79,1,bedthreads,8
+Homeware,Bed Bath N’ Table,Bed Bath N Table,1.0,2.0,2.367088607594937,5.0,79,1,bedbathntable,9
+Homeware,I Love Linen,I Love Linen,1.0,1.0,1.0126582278481013,2.0,79,1,ilovelinen,10
+Homeware,Sheet Society,Sheet Society,0.0,2.0,2.670886075949367,8.0,79,1,sheetsociety,11
+Homeware,Cultiver,Cultiver,0.0,0.0,0.26582278481012656,1.0,79,1,cultiver,12
+Household Cleaners (Indoor),Thankyou,Thankyou,37.0,50.0,51.392405063291136,92.0,79,1,thankyou,1
+Household Cleaners (Indoor),Koh,Koh,29.0,59.0,58.164556962025316,100.0,79,1,koh,2
+Household Cleaners (Indoor),Skipper (formerly Tirtyl),Skipper,25.0,37.0,41.34177215189873,89.0,79,1,skipperformerlytirtyl,3
+Household Cleaners (Indoor),Ajax,Ajax,9.0,14.0,13.886075949367088,26.0,79,1,ajax,4
+Household Cleaners (Indoor),White King,White King,8.0,34.5,41.59493670886076,100.0,316,4,whiteking,5
+Household Cleaners (Indoor),Dettol,Dettol,6.0,8.0,10.430379746835444,100.0,79,1,dettol,6
+Household Cleaners (Indoor),Zero Co,Zero Co,3.0,14.0,13.164556962025317,24.0,79,1,zeroco,7
+Household Cleaners (Indoor),Organic Choice,Organic Choice,3.0,6.0,6.151898734177215,13.0,79,1,organicchoice,8
+Household Cleaners (Indoor),Ecostore,Ecostore,3.0,4.0,4.493670886075949,8.0,79,1,ecostore,9
+Household Cleaners (Indoor),Koala Eco,Koala Eco,1.0,2.0,3.0632911392405062,6.0,79,1,koalaeco,10
+Household Cleaners (Indoor),Earth Choice,Earth Choice,1.0,2.0,2.240506329113924,4.0,79,1,earthchoice,11
+Household Cleaners (Indoor),Pine O Cleen,Pine O Cleen,0.0,4.0,4.30379746835443,16.0,79,1,pineocleen,12
+Household Cleaners (Indoor),Lucent Globe,Lucent Globe,0.0,2.0,12.683544303797468,39.0,79,1,lucentglobe,13
+Household Cleaners (Indoor),Pleasant State,Pleasant State,0.0,2.0,1.4683544303797469,6.0,79,1,pleasantstate,14
+Household Cleaners (Indoor),Bosisto's,Bosisto's,0.0,1.0,0.7721518987341772,1.0,79,1,bosistos,15
+Household Cleaners (Indoor),Undo This Mess,Undo This Mess,0.0,0.0,0.620253164556962,3.0,79,1,undothismess,16
+Household Cleaners (Indoor),Earthwise,Earthwise,0.0,0.0,0.3924050632911392,2.0,79,1,earthwise,17
+Kitchenware Retailers,Myer,Myer,36.0,49.0,53.10126582278481,100.0,158,2,myer,1
+Kitchenware Retailers,Kitchen Warehouse,Kitchen Warehouse,1.0,2.0,2.392405063291139,4.0,79,1,kitchenwarehouse,2
+Kitchenware Retailers,Minimax,Minimax,0.0,1.0,0.759493670886076,2.0,79,1,minimax,3
+Kitchenware Retailers,Victoria's Basement,Victoria's Basement,0.0,0.0,0.4430379746835443,1.0,79,1,victoriasbasement,4
+Kitchenware Retailers,Peter's of Kensington,Peter's of Kensington,0.0,0.0,0.02531645569620253,1.0,79,1,petersofkensington,5
+Kitchenware Retailers,Everten,Everten,0.0,0.0,0.0,0.0,79,1,everten,6
+Kitchenware Retailers,House,House Kitchenware,0.0,0.0,0.0,0.0,79,1,house,7
+Kitchenware Retailers,Kitchenware,Kitchenware Australia,0.0,0.0,0.0,0.0,79,1,kitchenware,8
+Laundry Care,Fab,Fab,55.0,79.5,79.57594936708861,100.0,316,4,fab,1
+Laundry Care,Radiant,Radiant,40.0,67.0,67.32911392405063,100.0,79,1,radiant,2
+Laundry Care,Dynamo,Dynamo,26.0,37.0,38.139240506329116,72.0,79,1,dynamo,3
+Laundry Care,OMO,OMO,16.0,34.0,33.30379746835443,59.0,79,1,omo,4
+Laundry Care,Cold Power,Cold Power,8.0,16.0,16.455696202531644,34.0,79,1,coldpower,5
+Laundry Care,Ecostore,Ecostore,7.0,11.0,12.569620253164556,23.0,79,1,ecostore,6
+Laundry Care,Earth Choice,Earth Choice,4.0,8.0,8.329113924050633,14.0,79,1,earthchoice,7
+Laundry Care,Organic Choice,Organic Choice,2.0,3.0,3.2911392405063293,7.0,79,1,organicchoice,8
+Laundry Care,Bosisto's,Bosisto's,1.0,2.0,2.5316455696202533,5.0,79,1,bosistos,9
+Laundry Care,Biozet Attack,Biozet Attack,0.0,3.0,2.7848101265822787,5.0,79,1,biozetattack,10
+Laundry Care,Earthwise,Earthwise,0.0,1.0,1.5443037974683544,5.0,79,1,earthwise,11
+Laundry Care,Undo This Mess,Undo This Mess,0.0,0.0,0.34177215189873417,1.0,79,1,undothismess,12
+Laundry Care,Calgon,Calgon,0.0,0.0,0.2911392405063291,1.0,79,1,calgon,13
+Laundry Care,Woolite,Woolite,0.0,0.0,0.0759493670886076,1.0,79,1,woolite,14
+Liquor Retailer,BWS,BWS,32.0,44.0,47.037974683544306,100.0,237,3,bws,1
+Liquor Retailer,Liquorland,Liquorland,16.0,20.0,22.0126582278481,49.0,79,1,liquorland,2
+Liquor Retailer,Dan Murphy's,Dan Murphy's,9.0,14.0,16.974683544303797,49.0,79,1,danmurphys,3
+Liquor Retailer,First Choice,First Choice,3.0,11.0,11.012658227848101,27.0,79,1,firstchoice,4
+Liquor Retailer,Cellarbrations,Cellarbrations,2.0,3.0,2.949367088607595,6.0,79,1,cellarbrations,5
+Liquor Retailer,Bottlemart,Bottlemart,1.0,2.0,1.9367088607594938,4.0,79,1,bottlemart,6
+Liquor Retailer,Liquor Legends,Liquor Legends,1.0,1.0,1.1012658227848102,2.0,79,1,liquorlegends,7
+Liquor Retailer,Harry Brown,Harry Brown,0.0,1.0,0.9367088607594937,1.0,79,1,harrybrown,8
+Liquor Retailer,SipnSave,SipnSave,0.0,0.0,0.0,0.0,79,1,sipnsave,9
+Liquor Retailer,The Bottle-O,The Bottle-O,0.0,0.0,0.0,0.0,79,1,thebottleo,10
+Liquor Retailer,Thirstycamel,Thirstycamel,0.0,0.0,0.0,0.0,79,1,thirstycamel,11
+"Mattresses, beds, and pillows",Ikea,Ikea,53.0,64.0,67.53164556962025,100.0,237,3,ikea,1
+"Mattresses, beds, and pillows",Emma,Emma,14.0,17.0,17.151898734177216,30.0,79,1,emma,2
+"Mattresses, beds, and pillows",Koala,Koala,9.0,12.0,12.037974683544304,24.0,79,1,koala,3
+"Mattresses, beds, and pillows",Eva,Eva,4.0,6.0,5.949367088607595,8.0,79,1,eva,4
+"Mattresses, beds, and pillows",Snooze,Snooze,2.0,2.0,2.3417721518987342,4.0,79,1,snooze,5
+"Mattresses, beds, and pillows",Sleeping Duck,Sleeping Duck,1.0,1.0,1.1898734177215189,3.0,79,1,sleepingduck,6
+"Mattresses, beds, and pillows",Ecosa,Ecosa,0.0,1.0,1.240506329113924,3.0,79,1,ecosa,7
+"Mattresses, beds, and pillows",Noa,Noa,0.0,1.0,0.9240506329113924,1.0,79,1,noa,8
+"Mattresses, beds, and pillows",SleepMaker,SleepMaker,0.0,0.0,0.0,0.0,79,1,sleepmaker,9
+"Mattresses, beds, and pillows",Sleepyhead,Sleepyhead,0.0,0.0,0.0,0.0,79,1,sleepyhead,10
+Men's Clothing (Male Only),Cotton On,Cotton On,48.0,61.0,64.0886075949367,100.0,237,3,cottonon,1
+Men's Clothing (Male Only),Industrie,Industrie,2.0,4.0,3.8607594936708862,9.0,79,1,industrie,2
+Men's Clothing (Male Only),Calibre,Calibre,2.0,3.0,3.278481012658228,4.0,79,1,calibre,3
+Men's Clothing (Male Only),yd.,yd,1.0,4.0,3.5822784810126582,6.0,79,1,yd,4
+Men's Clothing (Male Only),M.J. Bale,MJ Bale,1.0,3.0,2.4556962025316458,4.0,79,1,mjbale,5
+Men's Clothing (Male Only),Tarocash,Tarocash,1.0,2.0,2.1645569620253164,3.0,79,1,tarocash,6
+Men's Clothing (Male Only),Peter Jackson,Peter Jackson,1.0,2.0,2.1139240506329116,4.0,79,1,peterjackson,7
+Men's Clothing (Male Only),Politix,Politix,1.0,2.0,1.8101265822784811,3.0,79,1,politix,8
+Men's Clothing (Male Only),Connor,Connor Clothing,0.0,1.0,1.3417721518987342,3.0,79,1,connor,9
+Men's Clothing (Male Only),Jack London,Jack London,0.0,1.0,0.5443037974683544,1.0,79,1,jacklondon,10
+Men's Clothing (Male Only),Oxford,Oxford Clothing,0.0,1.0,0.5316455696202531,1.0,79,1,oxford,11
+Men's Clothing (Male Only),Hallenstein Brothers,Hallenstein Brothers,0.0,0.0,0.43037974683544306,1.0,79,1,hallensteinbrothers,12
+Men's Online Health Providers,Doctors (e.g. GP),GP,36.0,60.0,60.029535864978904,100.0,237,3,doctorseggp,1
+Men's Online Health Providers,Pilot,Pilot,15.0,25.0,26.037974683544302,46.0,79,1,pilot,2
+Men's Online Health Providers,Mosh,Mosh,1.0,2.0,1.8860759493670887,3.0,79,1,mosh,3
+Men's Online Health Providers,Manscaped,Manscaped,0.0,2.0,1.7848101265822784,3.0,79,1,manscaped,4
+Men's Online Health Providers,Stagger,Stagger,0.0,1.0,0.6708860759493671,2.0,79,1,stagger,5
+Men's Online Health Providers,Ashley & Martin,Ashley and Martin,0.0,0.0,0.1518987341772152,1.0,79,1,ashleymartin,6
+Men's Online Health Providers,The Hairy Pill,The Hairy Pill,0.0,0.0,0.10126582278481013,1.0,79,1,thehairypill,7
+Men's Online Health Providers,Burst Health,Burst Health,0.0,0.0,0.012658227848101266,1.0,79,1,bursthealth,8
+Men's Online Health Providers,Advanced Hair Studio,Advanced Hair Studio,0.0,0.0,0.0,0.0,79,1,advancedhairstudio,9
+Men's Online Health Providers,His Clinic,His Clinic,0.0,0.0,0.0,0.0,79,1,hisclinic,10
+Men's Online Health Providers,Men's Health Clinic,Men's Health Clinic,0.0,0.0,0.0,0.0,79,1,menshealthclinic,11
+Men's Online Health Providers,Rosemary Health,Rosemary Health,0.0,0.0,0.0,0.0,79,1,rosemaryhealth,12
+Men's Online Health Providers,Simple Online Doctor,Simple Online Doctor,0.0,0.0,0.0,0.0,79,1,simpleonlinedoctor,13
+News or Media Sources,Nine,Nine News,19.0,43.0,48.55696202531646,100.0,158,2,nine,1
+News or Media Sources,The Guardian,The Guardian,13.0,20.0,20.746835443037973,45.0,79,1,theguardian,2
+News or Media Sources,Pedestrian,Pedestrian,2.0,3.0,2.7341772151898733,4.0,79,1,pedestrian,3
+News or Media Sources,Cheek Media Co.,Cheek Media,0.0,0.0,0.0,0.0,79,1,cheekmediaco,4
+News or Media Sources,Hack,Triple J Hack,0.0,0.0,0.0,0.0,79,1,hack,5
+News or Media Sources,Shameless Media,Shameless Media,0.0,0.0,0.0,0.0,79,1,shamelessmedia,6
+News or Media Sources,The Daily Aus,The Daily Aus,0.0,0.0,0.0,0.0,79,1,thedailyaus,7
+Online Market Places,Amazon,Amazon,44.0,70.0,69.15822784810126,100.0,158,2,amazon,1
+Online Market Places,eBay,eBay,30.0,49.0,53.0126582278481,98.0,79,1,ebay,2
+Online Market Places,Gumtree,Gumtree,11.0,41.0,40.79746835443038,85.0,79,1,gumtree,3
+Online Market Places,Etsy,Etsy,6.0,9.0,9.379746835443038,13.0,79,1,etsy,4
+Online Market Places,Facebook Marketplace,Facebook Marketplace,3.0,10.0,9.79746835443038,15.0,79,1,facebookmarketplace,5
+Online Market Places,Depop,Depop,1.0,2.0,2.1139240506329116,6.0,79,1,depop,6
+Online Market Places,Grays,Grays,1.0,2.0,1.8101265822784811,3.0,79,1,grays,7
+Online Market Places,Tradingpost,Tradingpost,0.0,0.0,0.0,0.0,79,1,tradingpost,8
+Online Outlet Retailer,David Jones,David Jones,27.0,50.0,52.164556962025316,100.0,158,2,davidjones,1
+Online Outlet Retailer,The Iconic,The Iconic,9.0,15.0,15.79746835443038,28.0,79,1,theiconic,2
+Online Outlet Retailer,Ozsale,Ozsale,0.0,2.0,1.9113924050632911,4.0,79,1,ozsale,3
+Online Outlet Retailer,THE OUTNET,THE OUTNET,0.0,1.0,0.7341772151898734,1.0,79,1,theoutnet,4
+Online Outlet Retailer,The DOM,The DOM,0.0,1.0,0.5443037974683544,1.0,79,1,thedom,5
+Online Outlet Retailer,The Archive Place,The Archive Place,0.0,0.0,0.0,0.0,79,1,thearchiveplace,6
+Outdoor Apparel,Country Road,Country Road,41.0,62.0,64.43459915611814,100.0,237,3,countryroad,1
+Outdoor Apparel,R.M.Williams,RM Williams,10.0,18.0,18.70886075949367,31.0,79,1,rmwilliams,2
+Outdoor Apparel,Gazman,Gazman,2.0,4.0,4.012658227848101,8.0,79,1,gazman,3
+Outdoor Apparel,Superdry,Superdry,2.0,4.0,3.8734177215189876,9.0,79,1,superdry,4
+Outdoor Apparel,Glue Store,Glue Store,1.0,5.0,5.10126582278481,9.0,79,1,gluestore,5
+Outdoor Apparel,Rodd & Gunn,Rodd and Gunn,1.0,3.0,3.037974683544304,8.0,79,1,roddgunn,6
+Outdoor Apparel,Paddy Pallin,Paddy Pallin,1.0,2.0,2.430379746835443,4.0,79,1,paddypallin,7
+Outdoor Apparel,Thomas Cook,Thomas Cook,1.0,2.0,1.6962025316455696,2.0,79,1,thomascook,8
+Outdoor Apparel,Helly Hansen,Helly Hansen,1.0,1.0,1.5696202531645569,3.0,79,1,hellyhansen,9
+Outdoor Apparel,Deus Ex Machina,Deus Ex Machina,1.0,1.0,1.0126582278481013,2.0,79,1,deusexmachina,10
+Outdoor Apparel,Swanndri,Swanndri,0.0,0.0,0.3037974683544304,1.0,79,1,swanndri,11
+Outdoor Apparel,Surf Dive 'n Ski,Surf Dive 'n Ski,0.0,0.0,0.0,0.0,79,1,surfdivenski,12
+Packaged Snacks,Cadbury,Cadbury,26.0,39.0,42.848101265822784,100.0,237,3,cadbury,1
+Packaged Snacks,Oreo,Oreo,14.0,20.0,20.9873417721519,37.0,79,1,oreo,2
+Packaged Snacks,Ritz,Ritz,9.0,36.0,34.34177215189873,59.0,79,1,ritz,3
+Packaged Snacks,Doritos,Doritos,6.0,8.0,8.39240506329114,14.0,79,1,doritos,4
+Packaged Snacks,Red Rock Deli,Red Rock Deli,2.0,4.0,4.2784810126582276,7.0,79,1,redrockdeli,5
+Packaged Snacks,Smith's,Smith's,2.0,4.0,3.721518987341772,10.0,79,1,smiths,6
+Packaged Snacks,Arnott’s,Arnott's,1.0,3.0,2.9873417721518987,14.0,79,1,arnotts,7
+Packaged Snacks,Carman's,Carman's,1.0,3.0,2.632911392405063,6.0,79,1,carmans,8
+Packaged Snacks,Sakata,Sakata,1.0,2.0,1.6835443037974684,3.0,79,1,sakata,9
+Packaged Snacks,Olina's Bakehouse,Olina's Bakehouse,0.0,0.0,0.0,0.0,79,1,olinasbakehouse,10
+Retail Establishments,Myer,Myer,36.0,49.0,53.11392405063291,100.0,158,2,myer,1
+Retail Establishments,Westfield,Westfield,8.0,19.0,21.88607594936709,48.0,79,1,westfield,2
+Retail Establishments,The Iconic,The Iconic,6.0,10.0,9.936708860759493,18.0,79,1,theiconic,3
+Retail Establishments,Chadstone,Chadstone,4.0,13.0,13.620253164556962,25.0,79,1,chadstone,4
+Retail Establishments,DFO,DFO,4.0,11.0,11.582278481012658,21.0,79,1,dfo,5
+Retail Establishments,Harbour Town,Harbour Town,2.0,4.0,4.0,7.0,79,1,harbourtown,6
+Retail Establishments,Birkenhead Point,Birkenhead Point,0.0,1.0,1.0126582278481013,2.0,79,1,birkenheadpoint,7
+Retail Establishments,The DOM,The DOM,0.0,0.0,0.0759493670886076,1.0,79,1,thedom,8
+Reusable Bottles,Smash,Smash,30.0,41.0,40.65822784810127,58.0,158,2,smash,1
+Reusable Bottles,Stanley,Stanley,28.0,40.0,41.848101265822784,71.0,79,1,stanley,2
+Reusable Bottles,Decor,Decor,23.0,38.0,38.64556962025316,78.0,79,1,decor,3
+Reusable Bottles,Yeti,Yeti,7.0,31.0,32.59493670886076,100.0,79,1,yeti,4
+Reusable Bottles,frank green,frank green,4.0,20.0,24.088607594936708,100.0,79,1,frankgreen,5
+Reusable Bottles,Hydro Flask,Hydro Flask,1.0,2.0,1.860759493670886,5.0,79,1,hydroflask,6
+Reusable Bottles,Fressko,Fressko,0.0,1.0,0.7721518987341772,3.0,79,1,fressko,7
+Reusable Bottles,Owala,Owala,0.0,0.0,4.468354430379747,23.0,79,1,owala,8
+Reusable Bottles,Waterdrop,Waterdrop,0.0,0.0,0.35443037974683544,3.0,79,1,waterdrop,9
+Skincare,SkinCeuticals,SkinCeuticals,14.0,28.0,33.278481012658226,100.0,79,1,skinceuticals,1
+Skincare,Avène,Avene,7.0,26.0,38.62658227848101,93.0,158,2,avne,2
+Skincare,Tommi,Tommi,3.0,5.0,5.30379746835443,10.0,79,1,tommi,3
+Skincare,Dr Dennis Gross,Dr Dennis Gross,2.0,4.0,4.329113924050633,7.0,79,1,drdennisgross,4
+Skincare,La Roche-Posay,La Roche-Posay,1.0,6.0,7.974683544303797,100.0,79,1,larocheposay,5
+Skincare,Software,Software Skincare,0.0,6.0,6.6075949367088604,16.0,79,1,software,6
+Skincare,The Secret Skincare,The Secret Skincare,0.0,2.0,2.1139240506329116,7.0,79,1,thesecretskincare,7
+Skincare,Go-To,Go-To Skincare,0.0,1.0,0.5822784810126582,1.0,79,1,goto,8
+Skincare,QR8 Mediskin,QR8 Mediskin,0.0,0.0,0.012658227848101266,1.0,79,1,qr8mediskin,9
+Skincare (Female Only),Mecca,Mecca,29.0,51.0,51.27124773960217,100.0,553,7,mecca,1
+Skincare (Female Only),Revolution,Revolution,12.0,18.0,18.924050632911392,30.0,79,1,revolution,2
+Skincare (Female Only),The Ordinary,The Ordinary,6.0,10.0,10.620253164556962,25.0,79,1,theordinary,3
+Skincare (Female Only),Aesop,Aesop,4.0,6.0,6.227848101265823,11.0,79,1,aesop,4
+Skincare (Female Only),endota,endota,2.0,10.0,10.594936708860759,17.0,79,1,endota,5
+Skincare (Female Only),The Body Shop,The Body Shop,2.0,4.0,4.1645569620253164,10.0,79,1,thebodyshop,6
+Skincare (Female Only),Sukin,Sukin,2.0,3.0,2.848101265822785,5.0,79,1,sukin,7
+Skincare (Female Only),CeraVe,CeraVe,1.0,8.0,7.569620253164557,24.0,79,1,cerave,8
+Skincare (Female Only),Bondi Sands,Bondi Sands,1.0,4.0,3.6835443037974684,6.0,79,1,bondisands,9
+Skincare (Female Only),Avène,Avene,1.0,3.0,2.670886075949367,4.0,79,1,avne,10
+Skincare (Female Only),Drunk Elephant,Drunk Elephant,1.0,2.0,2.3037974683544302,10.0,79,1,drunkelephant,11
+Skincare (Female Only),Kiehl's,Kiehl's,1.0,2.0,1.9493670886075949,6.0,79,1,kiehls,12
+Skincare (Female Only),Paula's Choice,Paula's Choice,1.0,2.0,1.9367088607594938,3.0,79,1,paulaschoice,13
+Skincare (Female Only),Frank Body,Frank Body,1.0,1.0,1.1265822784810127,2.0,79,1,frankbody,14
+Skincare (Female Only),Benzac,Benzac,1.0,1.0,1.0126582278481013,2.0,79,1,benzac,15
+Skincare (Female Only),MCoBeauty,MCoBeauty,0.0,5.0,4.569620253164557,16.0,79,1,mcobeauty,16
+Skincare (Female Only),Sol de Janeiro,Sol de Janeiro,0.0,3.0,2.9746835443037973,13.0,79,1,soldejaneiro,17
+Skincare (Female Only),Mecca Cosmetica,Mecca Cosmetica,0.0,1.0,1.4430379746835442,3.0,79,1,meccacosmetica,18
+Skincare (Female Only),La Roche-Posay,La Roche-Posay,0.0,1.0,1.3164556962025316,16.0,79,1,larocheposay,19
+Skincare (Female Only),Ultra Violette,Ultra Violette,0.0,1.0,0.8987341772151899,2.0,79,1,ultraviolette,20
+Skincare (Female Only),Boost Lab,Boost Lab,0.0,0.0,0.45569620253164556,1.0,79,1,boostlab,21
+Skincare (Female Only),Bangn Body,Bangn Body,0.0,0.0,0.3037974683544304,1.0,79,1,bangnbody,22
+Skincare (Female Only),alya skin.,Alya Skin,0.0,0.0,0.2911392405063291,2.0,79,1,alyaskin,23
+Skincare (Female Only),Software,Software Skincare,0.0,0.0,0.26582278481012656,1.0,79,1,software,24
+Skincare (Female Only),tbh Skincare,tbh Skincare,0.0,0.0,0.17721518987341772,1.0,79,1,tbhskincare,25
+Skincare (Female Only),Soap & Glory,Soap and Glory,0.0,0.0,0.06329113924050633,1.0,79,1,soapglory,26
+Skincare (Female Only),The Inkey List,The Inkey List,0.0,0.0,0.012658227848101266,1.0,79,1,theinkeylist,27
+Skincare (Female Only),Go-To,Go-To Skincare,0.0,0.0,0.0,0.0,79,1,goto,28
+Social Media Platforms,Reddit,Reddit,42.0,72.0,70.12658227848101,100.0,79,1,reddit,1
+Social Media Platforms,Facebook,Facebook,30.0,61.0,59.063291139240505,100.0,79,1,facebook,2
+Social Media Platforms,X,X,19.0,57.0,53.29113924050633,100.0,237,3,x,3
+Social Media Platforms,Instagram,Instagram,15.0,20.0,20.189873417721518,29.0,79,1,instagram,4
+Social Media Platforms,Twitter,Twitter,13.0,43.0,38.36708860759494,70.0,79,1,twitter,5
+Social Media Platforms,TikTok,TikTok,11.0,24.0,24.17721518987342,40.0,79,1,tiktok,6
+Social Media Platforms,Twitch,Twitch,7.0,10.0,10.291139240506329,26.0,79,1,twitch,7
+Social Media Platforms,Snapchat,Snapchat,6.0,8.0,8.341772151898734,13.0,79,1,snapchat,8
+Social Media Platforms,Pinterest,Pinterest,2.0,3.0,3.088607594936709,4.0,79,1,pinterest,9
+Social Media Platforms,Threads,Threads,1.0,2.0,1.6329113924050633,9.0,79,1,threads,10
+Social Media Platforms,Bluesky,Bluesky,0.0,0.0,0.0759493670886076,1.0,79,1,bluesky,11
+Social Media Platforms,RedNote,RedNote,0.0,0.0,0.012658227848101266,1.0,79,1,rednote,12
+Streetwear,JD Sports,JD Sports,30.0,58.0,59.46835443037975,100.0,158,2,jdsports,1
+Streetwear,Culture Kings,Culture Kings,18.0,45.0,44.848101265822784,100.0,79,1,culturekings,2
+Streetwear,Foot Locker,Foot Locker,12.0,23.0,22.60759493670886,39.0,79,1,footlocker,3
+Streetwear,General Pants Co.,General Pants,11.0,18.0,18.39240506329114,31.0,79,1,generalpantsco,4
+Streetwear,Stateside Sports,Stateside Sports,1.0,2.0,2.5063291139240507,18.0,79,1,statesidesports,5
+Streetwear,PUSHAS,PUSHAS,0.0,1.0,1.2911392405063291,3.0,79,1,pushas,6
+Streetwear,Urban Wear,Urban Wear,0.0,1.0,1.0379746835443038,3.0,79,1,urbanwear,7
+Sugar confectionery,Allens,Allens,37.0,55.0,55.177215189873415,100.0,237,3,allens,1
+Sugar confectionery,Skittles,Skittles,18.0,26.0,26.658227848101266,61.0,79,1,skittles,2
+Sugar confectionery,Darrell Lea,Darrell Lea,13.0,20.0,21.924050632911392,40.0,79,1,darrelllea,3
+Sugar confectionery,Haribo,Haribo,7.0,14.0,15.151898734177216,32.0,79,1,haribo,4
+Sugar confectionery,Double ‘D’,Double D,7.0,11.0,12.227848101265822,23.0,79,1,doubled,5
+Sugar confectionery,Sour Patch,Sour Patch,6.0,11.0,10.772151898734178,16.0,79,1,sourpatch,6
+Sugar confectionery,Health Lab,Health Lab,4.0,9.0,10.468354430379748,26.0,79,1,healthlab,7
+Sugar confectionery,Pascall,Pascall,3.0,6.0,6.2405063291139244,16.0,79,1,pascall,8
+Sugar confectionery,Life Savers,Life Savers,3.0,6.0,5.924050632911392,13.0,79,1,lifesavers,9
+Sugar confectionery,The Natural Confectionery Co.,Natural Confectionery Company,2.0,4.0,3.6582278481012658,6.0,79,1,thenaturalconfectioneryco,10
+Sugar confectionery,FUNDAY,FUNDAY,1.0,8.0,11.012658227848101,40.0,79,1,funday,11
+Sugar confectionery,Well Naturally,Well Naturally,1.0,3.0,2.6962025316455698,4.0,79,1,wellnaturally,12
+Yoghurt,Yakult,Yakult,19.0,60.0,58.85126582278481,100.0,316,4,yakult,1
+Yoghurt,YoPro,YoPro,19.0,49.0,50.962025316455694,100.0,79,1,yopro,2
+Yoghurt,Chobani,Chobani,19.0,34.0,41.51898734177215,100.0,79,1,chobani,3
+Yoghurt,Tamar Valley,Tamar Valley,18.0,40.0,39.949367088607595,59.0,79,1,tamarvalley,4
+Yoghurt,Dairy Farmers,Dairy Farmers,17.0,23.0,28.29113924050633,100.0,79,1,dairyfarmers,5
+Yoghurt,Vitasoy,Vitasoy,13.0,26.0,25.417721518987342,38.0,79,1,vitasoy,6
+Yoghurt,Danone,Danone,7.0,11.0,11.164556962025317,20.0,79,1,danone,7
+Yoghurt,Vaalia,Vaalia,5.0,10.0,10.417721518987342,26.0,79,1,vaalia,8
+Yoghurt,Coyo,Coyo,5.0,8.0,8.89873417721519,23.0,79,1,coyo,9
+Yoghurt,Cocobella,Cocobella,3.0,10.0,17.620253164556964,57.0,79,1,cocobella,10
+Yoghurt,Gippsland Dairy,Gippsland Dairy,2.0,5.0,5.518987341772152,15.0,79,1,gippslanddairy,11
+Yoghurt,Chobani Fit,Chobani Fit,2.0,4.0,4.670886075949367,10.0,79,1,chobanifit,12
+Yoghurt,Nakula,Nakula,2.0,4.0,4.544303797468355,13.0,79,1,nakula,13
+Yoghurt,Activia,Activia,2.0,3.0,3.430379746835443,7.0,79,1,activia,14
+Yoghurt,Ultimate,Ultimate Yoghurt,0.0,2.0,1.5443037974683544,5.0,79,1,ultimate,15
+Yoghurt,five:am organic,five:am organic,0.0,0.0,0.0,0.0,79,1,fiveamorganic,16

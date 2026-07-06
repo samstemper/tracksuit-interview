@@ -1,0 +1,1042 @@
+category_name,geography_name,brand_name,wave_date,std_question,weight_1,base_weight_1,percentage_1,anomaly_first_nonzero_month,anomaly_zero_tail_start_month,drop_for_leading_zero_anomaly,drop_for_trailing_zero_anomaly,drop_for_any_outcome_anomaly,outcome_anomaly_reason
+Cafes,Australia,Krispy Kreme,2023-11-01,CONSIDERATION,0,1194.168452,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2023-11-01,PREFERENCE,0,1194.168452,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2023-11-01,PROMPTED_AWARENESS,0,1194.168452,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2023-12-01,CONSIDERATION,0,351.627055,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2023-12-01,PREFERENCE,0,351.627055,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2023-12-01,PROMPTED_AWARENESS,0,351.627055,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-01-01,CONSIDERATION,0,395.789535,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-01-01,PREFERENCE,0,395.789535,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-01-01,PROMPTED_AWARENESS,0,395.789535,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-02-01,CONSIDERATION,0,215.438863,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-02-01,PREFERENCE,0,215.438863,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-02-01,PROMPTED_AWARENESS,0,215.438863,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-03-01,CONSIDERATION,0,265.73939,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-03-01,PREFERENCE,0,265.73939,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-03-01,PROMPTED_AWARENESS,0,265.73939,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-04-01,CONSIDERATION,0,329.271553,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-04-01,PREFERENCE,0,329.271553,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-04-01,PROMPTED_AWARENESS,0,329.271553,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-05-01,CONSIDERATION,0,250.628954,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-05-01,PREFERENCE,0,250.628954,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-05-01,PROMPTED_AWARENESS,0,250.628954,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-06-01,CONSIDERATION,0,261.007514,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-06-01,PREFERENCE,0,261.007514,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-06-01,PROMPTED_AWARENESS,0,261.007514,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-07-01,CONSIDERATION,0,291.626906,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-07-01,PREFERENCE,0,291.626906,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Cafes,Australia,Krispy Kreme,2024-07-01,PROMPTED_AWARENESS,0,291.626906,0,2024-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2022-10-01,CONSIDERATION,0,226.3982699083,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2022-10-01,PREFERENCE,0,226.3982699083,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2022-10-01,PROMPTED_AWARENESS,0,226.3982699083,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2022-11-01,CONSIDERATION,0,238.5515003203,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2022-11-01,PREFERENCE,0,238.5515003203,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2022-11-01,PROMPTED_AWARENESS,0,238.5515003203,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2022-12-01,CONSIDERATION,0,276.0932585875,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2022-12-01,PREFERENCE,0,276.0932585875,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2022-12-01,PROMPTED_AWARENESS,0,276.0932585875,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-01-01,CONSIDERATION,0,257.935891,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-01-01,PREFERENCE,0,257.935891,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-01-01,PROMPTED_AWARENESS,0,257.935891,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-02-01,CONSIDERATION,0,296.863835,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-02-01,PREFERENCE,0,296.863835,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-02-01,PROMPTED_AWARENESS,0,296.863835,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-03-01,CONSIDERATION,0,264.895217,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-03-01,PREFERENCE,0,264.895217,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-03-01,PROMPTED_AWARENESS,0,264.895217,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-04-01,CONSIDERATION,0,262.565342,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-04-01,PREFERENCE,0,262.565342,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-04-01,PROMPTED_AWARENESS,0,262.565342,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-05-01,CONSIDERATION,0,268.71003,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-05-01,PREFERENCE,0,268.71003,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-05-01,PROMPTED_AWARENESS,0,268.71003,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-06-01,CONSIDERATION,0,267.738093,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-06-01,PREFERENCE,0,267.738093,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-06-01,PROMPTED_AWARENESS,0,267.738093,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-07-01,CONSIDERATION,0,250.338645,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-07-01,PREFERENCE,0,250.338645,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-07-01,PROMPTED_AWARENESS,0,250.338645,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-08-01,CONSIDERATION,0,294.55521,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-08-01,PREFERENCE,0,294.55521,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-08-01,PROMPTED_AWARENESS,0,294.55521,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-09-01,CONSIDERATION,0,238.56973,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-09-01,PREFERENCE,0,238.56973,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-09-01,PROMPTED_AWARENESS,0,238.56973,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-10-01,CONSIDERATION,0,239.595943,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-10-01,PREFERENCE,0,239.595943,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-10-01,PROMPTED_AWARENESS,0,239.595943,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-11-01,CONSIDERATION,0,249.514498,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-11-01,PREFERENCE,0,249.514498,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-11-01,PROMPTED_AWARENESS,0,249.514498,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-12-01,CONSIDERATION,0,217.508021,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-12-01,PREFERENCE,0,217.508021,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2023-12-01,PROMPTED_AWARENESS,0,217.508021,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2024-01-01,CONSIDERATION,0,268.110855,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2024-01-01,PREFERENCE,0,268.110855,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2024-01-01,PROMPTED_AWARENESS,0,268.110855,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2024-02-01,CONSIDERATION,0,287.023782,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2024-02-01,PREFERENCE,0,287.023782,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2024-02-01,PROMPTED_AWARENESS,0,287.023782,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2024-03-01,CONSIDERATION,0,314.56996,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2024-03-01,PREFERENCE,0,314.56996,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2024-03-01,PROMPTED_AWARENESS,0,314.56996,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2024-04-01,CONSIDERATION,0,264.031583,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2024-04-01,PREFERENCE,0,264.031583,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2024-04-01,PROMPTED_AWARENESS,0,264.031583,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2024-05-01,CONSIDERATION,0,375.151383,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2024-05-01,PREFERENCE,0,375.151383,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Chocolate bars and blocks,Australia,Toblerone,2024-05-01,PROMPTED_AWARENESS,0,375.151383,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2022-09-01,CONSIDERATION,0,556.4137755836,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2022-09-01,PREFERENCE,0,556.4137755836,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2022-09-01,PROMPTED_AWARENESS,0,556.4137755836,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2022-10-01,CONSIDERATION,0,242.3618068892,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2022-10-01,PREFERENCE,0,242.3618068892,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2022-10-01,PROMPTED_AWARENESS,0,242.3618068892,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2022-11-01,CONSIDERATION,0,258.0326943304,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2022-11-01,PREFERENCE,0,258.0326943304,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2022-11-01,PROMPTED_AWARENESS,0,258.0326943304,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2022-12-01,CONSIDERATION,0,276.9530686765,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2022-12-01,PREFERENCE,0,276.9530686765,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2022-12-01,PROMPTED_AWARENESS,0,276.9530686765,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-01-01,CONSIDERATION,0,249.206618,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-01-01,PREFERENCE,0,249.206618,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-01-01,PROMPTED_AWARENESS,0,249.206618,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-02-01,CONSIDERATION,0,295.34631,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-02-01,PREFERENCE,0,295.34631,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-02-01,PROMPTED_AWARENESS,0,295.34631,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-03-01,CONSIDERATION,0,275.239545,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-03-01,PREFERENCE,0,275.239545,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-03-01,PROMPTED_AWARENESS,0,275.239545,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-04-01,CONSIDERATION,0,260.100402,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-04-01,PREFERENCE,0,260.100402,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-04-01,PROMPTED_AWARENESS,0,260.100402,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-05-01,CONSIDERATION,0,272.888723,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-05-01,PREFERENCE,0,272.888723,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-05-01,PROMPTED_AWARENESS,0,272.888723,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-06-01,CONSIDERATION,0,314.054605,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-06-01,PREFERENCE,0,314.054605,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-06-01,PROMPTED_AWARENESS,0,314.054605,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-07-01,CONSIDERATION,0,258.397214,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-07-01,PREFERENCE,0,258.397214,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-07-01,PROMPTED_AWARENESS,0,258.397214,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-08-01,CONSIDERATION,0,299.482283,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-08-01,PREFERENCE,0,299.482283,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-08-01,PROMPTED_AWARENESS,0,299.482283,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-09-01,CONSIDERATION,0,264.290085,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-09-01,PREFERENCE,0,264.290085,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-09-01,PROMPTED_AWARENESS,0,264.290085,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-10-01,CONSIDERATION,0,240.536568,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-10-01,PREFERENCE,0,240.536568,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-10-01,PROMPTED_AWARENESS,0,240.536568,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-11-01,CONSIDERATION,0,217.177444,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-11-01,PREFERENCE,0,217.177444,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,FISHBOWL,2023-11-01,PROMPTED_AWARENESS,0,217.177444,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2022-09-01,CONSIDERATION,0,556.4137755836,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2022-09-01,PREFERENCE,0,556.4137755836,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2022-09-01,PROMPTED_AWARENESS,0,556.4137755836,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2022-10-01,CONSIDERATION,0,242.3618068892,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2022-10-01,PREFERENCE,0,242.3618068892,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2022-10-01,PROMPTED_AWARENESS,0,242.3618068892,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2022-11-01,CONSIDERATION,0,258.0326943304,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2022-11-01,PREFERENCE,0,258.0326943304,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2022-11-01,PROMPTED_AWARENESS,0,258.0326943304,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2022-12-01,CONSIDERATION,0,276.9530686765,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2022-12-01,PREFERENCE,0,276.9530686765,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2022-12-01,PROMPTED_AWARENESS,0,276.9530686765,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-01-01,CONSIDERATION,0,249.206618,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-01-01,PREFERENCE,0,249.206618,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-01-01,PROMPTED_AWARENESS,0,249.206618,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-02-01,CONSIDERATION,0,295.34631,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-02-01,PREFERENCE,0,295.34631,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-02-01,PROMPTED_AWARENESS,0,295.34631,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-03-01,CONSIDERATION,0,275.239545,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-03-01,PREFERENCE,0,275.239545,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-03-01,PROMPTED_AWARENESS,0,275.239545,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-04-01,CONSIDERATION,0,260.100402,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-04-01,PREFERENCE,0,260.100402,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-04-01,PROMPTED_AWARENESS,0,260.100402,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-05-01,CONSIDERATION,0,272.888723,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-05-01,PREFERENCE,0,272.888723,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-05-01,PROMPTED_AWARENESS,0,272.888723,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-06-01,CONSIDERATION,0,314.054605,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-06-01,PREFERENCE,0,314.054605,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-06-01,PROMPTED_AWARENESS,0,314.054605,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-07-01,CONSIDERATION,0,258.397214,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-07-01,PREFERENCE,0,258.397214,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-07-01,PROMPTED_AWARENESS,0,258.397214,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-08-01,CONSIDERATION,0,299.482283,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-08-01,PREFERENCE,0,299.482283,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Oporto,2023-08-01,PROMPTED_AWARENESS,0,299.482283,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2022-09-01,CONSIDERATION,0,556.4137755836,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2022-09-01,PREFERENCE,0,556.4137755836,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2022-09-01,PROMPTED_AWARENESS,0,556.4137755836,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2022-10-01,CONSIDERATION,0,242.3618068892,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2022-10-01,PREFERENCE,0,242.3618068892,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2022-10-01,PROMPTED_AWARENESS,0,242.3618068892,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2022-11-01,CONSIDERATION,0,258.0326943304,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2022-11-01,PREFERENCE,0,258.0326943304,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2022-11-01,PROMPTED_AWARENESS,0,258.0326943304,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2022-12-01,CONSIDERATION,0,276.9530686765,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2022-12-01,PREFERENCE,0,276.9530686765,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2022-12-01,PROMPTED_AWARENESS,0,276.9530686765,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-01-01,CONSIDERATION,0,249.206618,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-01-01,PREFERENCE,0,249.206618,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-01-01,PROMPTED_AWARENESS,0,249.206618,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-02-01,CONSIDERATION,0,295.34631,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-02-01,PREFERENCE,0,295.34631,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-02-01,PROMPTED_AWARENESS,0,295.34631,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-03-01,CONSIDERATION,0,275.239545,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-03-01,PREFERENCE,0,275.239545,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-03-01,PROMPTED_AWARENESS,0,275.239545,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-04-01,CONSIDERATION,0,260.100402,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-04-01,PREFERENCE,0,260.100402,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-04-01,PROMPTED_AWARENESS,0,260.100402,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-05-01,CONSIDERATION,0,272.888723,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-05-01,PREFERENCE,0,272.888723,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-05-01,PROMPTED_AWARENESS,0,272.888723,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-06-01,CONSIDERATION,0,314.054605,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-06-01,PREFERENCE,0,314.054605,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-06-01,PROMPTED_AWARENESS,0,314.054605,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-07-01,CONSIDERATION,0,258.397214,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-07-01,PREFERENCE,0,258.397214,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-07-01,PROMPTED_AWARENESS,0,258.397214,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-08-01,CONSIDERATION,0,299.482283,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-08-01,PREFERENCE,0,299.482283,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Red Rooster,2023-08-01,PROMPTED_AWARENESS,0,299.482283,0,2023-09-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2022-09-01,CONSIDERATION,0,556.4137755836,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2022-09-01,PREFERENCE,0,556.4137755836,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2022-09-01,PROMPTED_AWARENESS,0,556.4137755836,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2022-10-01,CONSIDERATION,0,242.3618068892,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2022-10-01,PREFERENCE,0,242.3618068892,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2022-10-01,PROMPTED_AWARENESS,0,242.3618068892,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2022-11-01,CONSIDERATION,0,258.0326943304,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2022-11-01,PREFERENCE,0,258.0326943304,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2022-11-01,PROMPTED_AWARENESS,0,258.0326943304,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2022-12-01,CONSIDERATION,0,276.9530686765,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2022-12-01,PREFERENCE,0,276.9530686765,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2022-12-01,PROMPTED_AWARENESS,0,276.9530686765,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-01-01,CONSIDERATION,0,249.206618,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-01-01,PREFERENCE,0,249.206618,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-01-01,PROMPTED_AWARENESS,0,249.206618,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-02-01,CONSIDERATION,0,295.34631,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-02-01,PREFERENCE,0,295.34631,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-02-01,PROMPTED_AWARENESS,0,295.34631,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-03-01,CONSIDERATION,0,275.239545,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-03-01,PREFERENCE,0,275.239545,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-03-01,PROMPTED_AWARENESS,0,275.239545,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-04-01,CONSIDERATION,0,260.100402,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-04-01,PREFERENCE,0,260.100402,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-04-01,PROMPTED_AWARENESS,0,260.100402,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-05-01,CONSIDERATION,0,272.888723,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-05-01,PREFERENCE,0,272.888723,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-05-01,PROMPTED_AWARENESS,0,272.888723,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-06-01,CONSIDERATION,0,314.054605,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-06-01,PREFERENCE,0,314.054605,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-06-01,PROMPTED_AWARENESS,0,314.054605,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-07-01,CONSIDERATION,0,258.397214,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-07-01,PREFERENCE,0,258.397214,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-07-01,PROMPTED_AWARENESS,0,258.397214,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-08-01,CONSIDERATION,0,299.482283,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-08-01,PREFERENCE,0,299.482283,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-08-01,PROMPTED_AWARENESS,0,299.482283,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-09-01,CONSIDERATION,0,264.290085,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-09-01,PREFERENCE,0,264.290085,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-09-01,PROMPTED_AWARENESS,0,264.290085,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-10-01,CONSIDERATION,0,240.536568,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-10-01,PREFERENCE,0,240.536568,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-10-01,PROMPTED_AWARENESS,0,240.536568,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-11-01,CONSIDERATION,0,217.177444,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-11-01,PREFERENCE,0,217.177444,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Roll'd,2023-11-01,PROMPTED_AWARENESS,0,217.177444,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2022-09-01,CONSIDERATION,0,556.4137755836,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2022-09-01,PREFERENCE,0,556.4137755836,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2022-09-01,PROMPTED_AWARENESS,0,556.4137755836,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2022-10-01,CONSIDERATION,0,242.3618068892,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2022-10-01,PREFERENCE,0,242.3618068892,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2022-10-01,PROMPTED_AWARENESS,0,242.3618068892,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2022-11-01,CONSIDERATION,0,258.0326943304,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2022-11-01,PREFERENCE,0,258.0326943304,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2022-11-01,PROMPTED_AWARENESS,0,258.0326943304,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2022-12-01,CONSIDERATION,0,276.9530686765,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2022-12-01,PREFERENCE,0,276.9530686765,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2022-12-01,PROMPTED_AWARENESS,0,276.9530686765,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-01-01,CONSIDERATION,0,249.206618,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-01-01,PREFERENCE,0,249.206618,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-01-01,PROMPTED_AWARENESS,0,249.206618,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-02-01,CONSIDERATION,0,295.34631,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-02-01,PREFERENCE,0,295.34631,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-02-01,PROMPTED_AWARENESS,0,295.34631,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-03-01,CONSIDERATION,0,275.239545,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-03-01,PREFERENCE,0,275.239545,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-03-01,PROMPTED_AWARENESS,0,275.239545,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-04-01,CONSIDERATION,0,260.100402,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-04-01,PREFERENCE,0,260.100402,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-04-01,PROMPTED_AWARENESS,0,260.100402,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-05-01,CONSIDERATION,0,272.888723,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-05-01,PREFERENCE,0,272.888723,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-05-01,PROMPTED_AWARENESS,0,272.888723,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-06-01,CONSIDERATION,0,314.054605,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-06-01,PREFERENCE,0,314.054605,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-06-01,PROMPTED_AWARENESS,0,314.054605,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-07-01,CONSIDERATION,0,258.397214,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-07-01,PREFERENCE,0,258.397214,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-07-01,PROMPTED_AWARENESS,0,258.397214,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-08-01,CONSIDERATION,0,299.482283,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-08-01,PREFERENCE,0,299.482283,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-08-01,PROMPTED_AWARENESS,0,299.482283,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-09-01,CONSIDERATION,0,264.290085,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-09-01,PREFERENCE,0,264.290085,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-09-01,PROMPTED_AWARENESS,0,264.290085,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-10-01,CONSIDERATION,0,240.536568,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-10-01,PREFERENCE,0,240.536568,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-10-01,PROMPTED_AWARENESS,0,240.536568,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-11-01,CONSIDERATION,0,217.177444,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-11-01,PREFERENCE,0,217.177444,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Schnitz,2023-11-01,PROMPTED_AWARENESS,0,217.177444,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2022-09-01,CONSIDERATION,0,556.4137755836,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2022-09-01,PREFERENCE,0,556.4137755836,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2022-09-01,PROMPTED_AWARENESS,0,556.4137755836,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2022-10-01,CONSIDERATION,0,242.3618068892,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2022-10-01,PREFERENCE,0,242.3618068892,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2022-10-01,PROMPTED_AWARENESS,0,242.3618068892,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2022-11-01,CONSIDERATION,0,258.0326943304,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2022-11-01,PREFERENCE,0,258.0326943304,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2022-11-01,PROMPTED_AWARENESS,0,258.0326943304,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2022-12-01,CONSIDERATION,0,276.9530686765,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2022-12-01,PREFERENCE,0,276.9530686765,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2022-12-01,PROMPTED_AWARENESS,0,276.9530686765,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-01-01,CONSIDERATION,0,249.206618,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-01-01,PREFERENCE,0,249.206618,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-01-01,PROMPTED_AWARENESS,0,249.206618,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-02-01,CONSIDERATION,0,295.34631,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-02-01,PREFERENCE,0,295.34631,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-02-01,PROMPTED_AWARENESS,0,295.34631,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-03-01,CONSIDERATION,0,275.239545,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-03-01,PREFERENCE,0,275.239545,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-03-01,PROMPTED_AWARENESS,0,275.239545,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-04-01,CONSIDERATION,0,260.100402,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-04-01,PREFERENCE,0,260.100402,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-04-01,PROMPTED_AWARENESS,0,260.100402,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-05-01,CONSIDERATION,0,272.888723,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-05-01,PREFERENCE,0,272.888723,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-05-01,PROMPTED_AWARENESS,0,272.888723,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-06-01,CONSIDERATION,0,314.054605,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-06-01,PREFERENCE,0,314.054605,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-06-01,PROMPTED_AWARENESS,0,314.054605,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-07-01,CONSIDERATION,0,258.397214,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-07-01,PREFERENCE,0,258.397214,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-07-01,PROMPTED_AWARENESS,0,258.397214,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-08-01,CONSIDERATION,0,299.482283,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-08-01,PREFERENCE,0,299.482283,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-08-01,PROMPTED_AWARENESS,0,299.482283,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-09-01,CONSIDERATION,0,264.290085,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-09-01,PREFERENCE,0,264.290085,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-09-01,PROMPTED_AWARENESS,0,264.290085,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-10-01,CONSIDERATION,0,240.536568,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-10-01,PREFERENCE,0,240.536568,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-10-01,PROMPTED_AWARENESS,0,240.536568,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-11-01,CONSIDERATION,0,217.177444,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-11-01,PREFERENCE,0,217.177444,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Fast Food,Australia,Soul Origin,2023-11-01,PROMPTED_AWARENESS,0,217.177444,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2023-08-01,CONSIDERATION,0,797.933997,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2023-08-01,PREFERENCE,0,797.933997,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2023-08-01,PROMPTED_AWARENESS,0,797.933997,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2023-09-01,CONSIDERATION,0,235.782353,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2023-09-01,PREFERENCE,0,235.782353,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2023-09-01,PROMPTED_AWARENESS,0,235.782353,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2023-10-01,CONSIDERATION,0,409.67337,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2023-10-01,PREFERENCE,0,409.67337,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2023-10-01,PROMPTED_AWARENESS,0,409.67337,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2023-11-01,CONSIDERATION,0,379.056698,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2023-11-01,PREFERENCE,0,379.056698,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2023-11-01,PROMPTED_AWARENESS,0,379.056698,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2023-12-01,CONSIDERATION,0,367.900377,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2023-12-01,PREFERENCE,0,367.900377,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2023-12-01,PROMPTED_AWARENESS,0,367.900377,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2024-01-01,CONSIDERATION,0,370.035662,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2024-01-01,PREFERENCE,0,370.035662,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2024-01-01,PROMPTED_AWARENESS,0,370.035662,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2024-02-01,CONSIDERATION,0,319.166394,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2024-02-01,PREFERENCE,0,319.166394,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2024-02-01,PROMPTED_AWARENESS,0,319.166394,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2024-03-01,CONSIDERATION,0,229.117592,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2024-03-01,PREFERENCE,0,229.117592,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2024-03-01,PROMPTED_AWARENESS,0,229.117592,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2024-04-01,CONSIDERATION,0,246.127667,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2024-04-01,PREFERENCE,0,246.127667,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2024-04-01,PROMPTED_AWARENESS,0,246.127667,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2024-05-01,CONSIDERATION,0,214.277791,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2024-05-01,PREFERENCE,0,214.277791,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,BondiBoost,2024-05-01,PROMPTED_AWARENESS,0,214.277791,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2023-08-01,CONSIDERATION,0,797.933997,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2023-08-01,PREFERENCE,0,797.933997,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2023-08-01,PROMPTED_AWARENESS,0,797.933997,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2023-09-01,CONSIDERATION,0,235.782353,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2023-09-01,PREFERENCE,0,235.782353,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2023-09-01,PROMPTED_AWARENESS,0,235.782353,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2023-10-01,CONSIDERATION,0,409.67337,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2023-10-01,PREFERENCE,0,409.67337,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2023-10-01,PROMPTED_AWARENESS,0,409.67337,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2023-11-01,CONSIDERATION,0,379.056698,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2023-11-01,PREFERENCE,0,379.056698,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2023-11-01,PROMPTED_AWARENESS,0,379.056698,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2023-12-01,CONSIDERATION,0,367.900377,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2023-12-01,PREFERENCE,0,367.900377,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2023-12-01,PROMPTED_AWARENESS,0,367.900377,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2024-01-01,CONSIDERATION,0,370.035662,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2024-01-01,PREFERENCE,0,370.035662,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2024-01-01,PROMPTED_AWARENESS,0,370.035662,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2024-02-01,CONSIDERATION,0,319.166394,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2024-02-01,PREFERENCE,0,319.166394,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2024-02-01,PROMPTED_AWARENESS,0,319.166394,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2024-03-01,CONSIDERATION,0,229.117592,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2024-03-01,PREFERENCE,0,229.117592,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2024-03-01,PROMPTED_AWARENESS,0,229.117592,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2024-04-01,CONSIDERATION,0,246.127667,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2024-04-01,PREFERENCE,0,246.127667,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2024-04-01,PROMPTED_AWARENESS,0,246.127667,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2024-05-01,CONSIDERATION,0,214.277791,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2024-05-01,PREFERENCE,0,214.277791,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Haircare,Australia,Georgiemane,2024-05-01,PROMPTED_AWARENESS,0,214.277791,0,2024-06-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Holiday Destinations,Australia,Visit Noosa,2023-10-01,CONSIDERATION,0,288.64173,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2023-10-01,PREFERENCE,0,288.64173,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2023-10-01,PROMPTED_AWARENESS,0,288.64173,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2023-11-01,CONSIDERATION,0,221.222503,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2023-11-01,PREFERENCE,0,221.222503,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2023-11-01,PROMPTED_AWARENESS,0,221.222503,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2023-12-01,CONSIDERATION,0,232.939464,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2023-12-01,PREFERENCE,0,232.939464,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2023-12-01,PROMPTED_AWARENESS,0,232.939464,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-01-01,CONSIDERATION,0,253.938899,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-01-01,PREFERENCE,0,253.938899,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-01-01,PROMPTED_AWARENESS,0,253.938899,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-02-01,CONSIDERATION,0,290.988725,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-02-01,PREFERENCE,0,290.988725,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-02-01,PROMPTED_AWARENESS,0,290.988725,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-03-01,CONSIDERATION,0,239.165458,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-03-01,PREFERENCE,0,239.165458,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-03-01,PROMPTED_AWARENESS,0,239.165458,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-04-01,CONSIDERATION,0,376.437944,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-04-01,PREFERENCE,0,376.437944,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-04-01,PROMPTED_AWARENESS,0,376.437944,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-05-01,CONSIDERATION,0,230.59071,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-05-01,PREFERENCE,0,230.59071,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-05-01,PROMPTED_AWARENESS,0,230.59071,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-06-01,CONSIDERATION,0,240.127028,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-06-01,PREFERENCE,0,240.127028,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-06-01,PROMPTED_AWARENESS,0,240.127028,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-07-01,CONSIDERATION,0,244.846995,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-07-01,PREFERENCE,0,244.846995,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-07-01,PROMPTED_AWARENESS,0,244.846995,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-08-01,CONSIDERATION,0,209.937264,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-08-01,PREFERENCE,0,209.937264,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-08-01,PROMPTED_AWARENESS,0,209.937264,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-09-01,CONSIDERATION,0,216.021688,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-09-01,PREFERENCE,0,216.021688,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-09-01,PROMPTED_AWARENESS,0,216.021688,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-10-01,CONSIDERATION,0,237.190105,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-10-01,PREFERENCE,0,237.190105,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-10-01,PROMPTED_AWARENESS,0,237.190105,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-11-01,CONSIDERATION,0,205.06784,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-11-01,PREFERENCE,0,205.06784,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-11-01,PROMPTED_AWARENESS,0,205.06784,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-12-01,CONSIDERATION,0,201.480536,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-12-01,PREFERENCE,0,201.480536,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2024-12-01,PROMPTED_AWARENESS,0,201.480536,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2025-01-01,CONSIDERATION,0,232.973868,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2025-01-01,PREFERENCE,0,232.973868,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2025-01-01,PROMPTED_AWARENESS,0,232.973868,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2025-02-01,CONSIDERATION,0,251.268982,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2025-02-01,PREFERENCE,0,251.268982,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2025-02-01,PROMPTED_AWARENESS,0,251.268982,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2025-03-01,CONSIDERATION,0,236.656776,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2025-03-01,PREFERENCE,0,236.656776,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Holiday Destinations,Australia,Visit Noosa,2025-03-01,PROMPTED_AWARENESS,0,236.656776,0,NA,2023-10-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Homeware,Australia,Dusk,2023-07-01,CONSIDERATION,0,788.045602,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Homeware,Australia,Dusk,2023-07-01,PREFERENCE,0,788.045602,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Homeware,Australia,Dusk,2023-07-01,PROMPTED_AWARENESS,0,788.045602,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Homeware,Australia,Dusk,2023-08-01,CONSIDERATION,0,280.207135,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Homeware,Australia,Dusk,2023-08-01,PREFERENCE,0,280.207135,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Homeware,Australia,Dusk,2023-08-01,PROMPTED_AWARENESS,0,280.207135,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Homeware,Australia,Dusk,2023-09-01,CONSIDERATION,0,676.679761,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Homeware,Australia,Dusk,2023-09-01,PREFERENCE,0,676.679761,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Homeware,Australia,Dusk,2023-09-01,PROMPTED_AWARENESS,0,676.679761,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Homeware,Australia,Dusk,2023-10-01,CONSIDERATION,0,260.413312,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Homeware,Australia,Dusk,2023-10-01,PREFERENCE,0,260.413312,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Homeware,Australia,Dusk,2023-10-01,PROMPTED_AWARENESS,0,260.413312,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Homeware,Australia,Dusk,2023-11-01,CONSIDERATION,0,239.237722,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Homeware,Australia,Dusk,2023-11-01,PREFERENCE,0,239.237722,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Homeware,Australia,Dusk,2023-11-01,PROMPTED_AWARENESS,0,239.237722,0,2023-12-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Dettol,2023-04-01,CONSIDERATION,0,750.151929,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Dettol,2023-04-01,PREFERENCE,0,750.151929,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Dettol,2023-04-01,PROMPTED_AWARENESS,0,750.151929,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Dettol,2023-05-01,CONSIDERATION,0,940.749394,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Dettol,2023-05-01,PREFERENCE,0,940.749394,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Dettol,2023-05-01,PROMPTED_AWARENESS,0,940.749394,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Dettol,2023-06-01,CONSIDERATION,0,354.804593,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Dettol,2023-06-01,PREFERENCE,0,354.804593,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Dettol,2023-06-01,PROMPTED_AWARENESS,0,354.804593,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Dettol,2023-07-01,CONSIDERATION,0,273.456633,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Dettol,2023-07-01,PREFERENCE,0,273.456633,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Dettol,2023-07-01,PROMPTED_AWARENESS,0,273.456633,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-04-01,CONSIDERATION,0,750.151929,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-04-01,PREFERENCE,0,750.151929,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-04-01,PROMPTED_AWARENESS,0,750.151929,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-05-01,CONSIDERATION,0,940.749394,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-05-01,PREFERENCE,0,940.749394,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-05-01,PROMPTED_AWARENESS,0,940.749394,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-06-01,CONSIDERATION,0,354.804593,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-06-01,PREFERENCE,0,354.804593,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-06-01,PROMPTED_AWARENESS,0,354.804593,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-07-01,CONSIDERATION,0,273.456633,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-07-01,PREFERENCE,0,273.456633,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-07-01,PROMPTED_AWARENESS,0,273.456633,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-08-01,CONSIDERATION,0,585.07568,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-08-01,PREFERENCE,0,585.07568,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-08-01,PROMPTED_AWARENESS,0,585.07568,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-09-01,CONSIDERATION,0,292.817297,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-09-01,PREFERENCE,0,292.817297,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-09-01,PROMPTED_AWARENESS,0,292.817297,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-10-01,CONSIDERATION,0,261.410313,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-10-01,PREFERENCE,0,261.410313,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-10-01,PROMPTED_AWARENESS,0,261.410313,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-11-01,CONSIDERATION,0,259.092675,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-11-01,PREFERENCE,0,259.092675,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-11-01,PROMPTED_AWARENESS,0,259.092675,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-12-01,CONSIDERATION,0,238.772143,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-12-01,PREFERENCE,0,238.772143,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2023-12-01,PROMPTED_AWARENESS,0,238.772143,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2024-01-01,CONSIDERATION,0,247.274986,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2024-01-01,PREFERENCE,0,247.274986,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2024-01-01,PROMPTED_AWARENESS,0,247.274986,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2024-02-01,CONSIDERATION,0,274.699018,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2024-02-01,PREFERENCE,0,274.699018,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2024-02-01,PROMPTED_AWARENESS,0,274.699018,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2024-03-01,CONSIDERATION,0,247.662775,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2024-03-01,PREFERENCE,0,247.662775,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,Earthwise,2024-03-01,PROMPTED_AWARENESS,0,247.662775,0,2024-04-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,White King,2023-04-01,CONSIDERATION,0,750.151929,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,White King,2023-04-01,PREFERENCE,0,750.151929,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,White King,2023-04-01,PROMPTED_AWARENESS,0,750.151929,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,White King,2023-05-01,CONSIDERATION,0,940.749394,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,White King,2023-05-01,PREFERENCE,0,940.749394,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,White King,2023-05-01,PROMPTED_AWARENESS,0,940.749394,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,White King,2023-06-01,CONSIDERATION,0,354.804593,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,White King,2023-06-01,PREFERENCE,0,354.804593,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,White King,2023-06-01,PROMPTED_AWARENESS,0,354.804593,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,White King,2023-07-01,CONSIDERATION,0,273.456633,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,White King,2023-07-01,PREFERENCE,0,273.456633,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Household Cleaners (Indoor),Australia,White King,2023-07-01,PROMPTED_AWARENESS,0,273.456633,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2022-12-01,CONSIDERATION,0,748.7257241792,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2022-12-01,PREFERENCE,0,748.7257241792,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2022-12-01,PROMPTED_AWARENESS,0,748.7257241792,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-01-01,CONSIDERATION,0,238.098335,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-01-01,PREFERENCE,0,238.098335,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-01-01,PROMPTED_AWARENESS,0,238.098335,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-02-01,CONSIDERATION,0,217.965266,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-02-01,PREFERENCE,0,217.965266,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-02-01,PROMPTED_AWARENESS,0,217.965266,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-03-01,CONSIDERATION,0,253.07546,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-03-01,PREFERENCE,0,253.07546,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-03-01,PROMPTED_AWARENESS,0,253.07546,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-04-01,CONSIDERATION,0,196.148575,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-04-01,PREFERENCE,0,196.148575,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-04-01,PROMPTED_AWARENESS,0,196.148575,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-05-01,CONSIDERATION,0,219.644295,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-05-01,PREFERENCE,0,219.644295,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-05-01,PROMPTED_AWARENESS,0,219.644295,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-06-01,CONSIDERATION,0,217.686538,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-06-01,PREFERENCE,0,217.686538,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-06-01,PROMPTED_AWARENESS,0,217.686538,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-07-01,CONSIDERATION,0,214.213083,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-07-01,PREFERENCE,0,214.213083,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-07-01,PROMPTED_AWARENESS,0,214.213083,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-08-01,CONSIDERATION,0,196.070345,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-08-01,PREFERENCE,0,196.070345,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-08-01,PROMPTED_AWARENESS,0,196.070345,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-09-01,CONSIDERATION,0,194.00921,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-09-01,PREFERENCE,0,194.00921,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-09-01,PROMPTED_AWARENESS,0,194.00921,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-10-01,CONSIDERATION,0,221.182418,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-10-01,PREFERENCE,0,221.182418,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Country Road,2023-10-01,PROMPTED_AWARENESS,0,221.182418,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2022-12-01,CONSIDERATION,0,748.7257241792,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2022-12-01,PREFERENCE,0,748.7257241792,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2022-12-01,PROMPTED_AWARENESS,0,748.7257241792,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-01-01,CONSIDERATION,0,238.098335,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-01-01,PREFERENCE,0,238.098335,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-01-01,PROMPTED_AWARENESS,0,238.098335,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-02-01,CONSIDERATION,0,217.965266,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-02-01,PREFERENCE,0,217.965266,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-02-01,PROMPTED_AWARENESS,0,217.965266,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-03-01,CONSIDERATION,0,253.07546,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-03-01,PREFERENCE,0,253.07546,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-03-01,PROMPTED_AWARENESS,0,253.07546,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-04-01,CONSIDERATION,0,196.148575,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-04-01,PREFERENCE,0,196.148575,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-04-01,PROMPTED_AWARENESS,0,196.148575,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-05-01,CONSIDERATION,0,219.644295,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-05-01,PREFERENCE,0,219.644295,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-05-01,PROMPTED_AWARENESS,0,219.644295,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-06-01,CONSIDERATION,0,217.686538,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-06-01,PREFERENCE,0,217.686538,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-06-01,PROMPTED_AWARENESS,0,217.686538,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-07-01,CONSIDERATION,0,214.213083,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-07-01,PREFERENCE,0,214.213083,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-07-01,PROMPTED_AWARENESS,0,214.213083,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-08-01,CONSIDERATION,0,196.070345,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-08-01,PREFERENCE,0,196.070345,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-08-01,PROMPTED_AWARENESS,0,196.070345,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-09-01,CONSIDERATION,0,194.00921,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-09-01,PREFERENCE,0,194.00921,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-09-01,PROMPTED_AWARENESS,0,194.00921,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-10-01,CONSIDERATION,0,221.182418,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-10-01,PREFERENCE,0,221.182418,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Gazman,2023-10-01,PROMPTED_AWARENESS,0,221.182418,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2022-12-01,CONSIDERATION,0,748.7257241792,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2022-12-01,PREFERENCE,0,748.7257241792,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2022-12-01,PROMPTED_AWARENESS,0,748.7257241792,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-01-01,CONSIDERATION,0,238.098335,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-01-01,PREFERENCE,0,238.098335,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-01-01,PROMPTED_AWARENESS,0,238.098335,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-02-01,CONSIDERATION,0,217.965266,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-02-01,PREFERENCE,0,217.965266,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-02-01,PROMPTED_AWARENESS,0,217.965266,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-03-01,CONSIDERATION,0,253.07546,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-03-01,PREFERENCE,0,253.07546,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-03-01,PROMPTED_AWARENESS,0,253.07546,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-04-01,CONSIDERATION,0,196.148575,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-04-01,PREFERENCE,0,196.148575,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-04-01,PROMPTED_AWARENESS,0,196.148575,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-05-01,CONSIDERATION,0,219.644295,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-05-01,PREFERENCE,0,219.644295,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-05-01,PROMPTED_AWARENESS,0,219.644295,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-06-01,CONSIDERATION,0,217.686538,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-06-01,PREFERENCE,0,217.686538,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-06-01,PROMPTED_AWARENESS,0,217.686538,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-07-01,CONSIDERATION,0,214.213083,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-07-01,PREFERENCE,0,214.213083,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-07-01,PROMPTED_AWARENESS,0,214.213083,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-08-01,CONSIDERATION,0,196.070345,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-08-01,PREFERENCE,0,196.070345,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-08-01,PROMPTED_AWARENESS,0,196.070345,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-09-01,CONSIDERATION,0,194.00921,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-09-01,PREFERENCE,0,194.00921,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-09-01,PROMPTED_AWARENESS,0,194.00921,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-10-01,CONSIDERATION,0,221.182418,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-10-01,PREFERENCE,0,221.182418,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Superdry,2023-10-01,PROMPTED_AWARENESS,0,221.182418,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2022-12-01,CONSIDERATION,0,748.7257241792,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2022-12-01,PREFERENCE,0,748.7257241792,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2022-12-01,PROMPTED_AWARENESS,0,748.7257241792,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-01-01,CONSIDERATION,0,238.098335,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-01-01,PREFERENCE,0,238.098335,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-01-01,PROMPTED_AWARENESS,0,238.098335,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-02-01,CONSIDERATION,0,217.965266,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-02-01,PREFERENCE,0,217.965266,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-02-01,PROMPTED_AWARENESS,0,217.965266,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-03-01,CONSIDERATION,0,253.07546,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-03-01,PREFERENCE,0,253.07546,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-03-01,PROMPTED_AWARENESS,0,253.07546,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-04-01,CONSIDERATION,0,196.148575,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-04-01,PREFERENCE,0,196.148575,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-04-01,PROMPTED_AWARENESS,0,196.148575,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-05-01,CONSIDERATION,0,219.644295,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-05-01,PREFERENCE,0,219.644295,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-05-01,PROMPTED_AWARENESS,0,219.644295,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-06-01,CONSIDERATION,0,217.686538,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-06-01,PREFERENCE,0,217.686538,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-06-01,PROMPTED_AWARENESS,0,217.686538,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-07-01,CONSIDERATION,0,214.213083,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-07-01,PREFERENCE,0,214.213083,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-07-01,PROMPTED_AWARENESS,0,214.213083,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-08-01,CONSIDERATION,0,196.070345,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-08-01,PREFERENCE,0,196.070345,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-08-01,PROMPTED_AWARENESS,0,196.070345,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-09-01,CONSIDERATION,0,194.00921,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-09-01,PREFERENCE,0,194.00921,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-09-01,PROMPTED_AWARENESS,0,194.00921,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-10-01,CONSIDERATION,0,221.182418,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-10-01,PREFERENCE,0,221.182418,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Outdoor Apparel,Australia,Thomas Cook,2023-10-01,PROMPTED_AWARENESS,0,221.182418,0,2023-11-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2022-12-01,CONSIDERATION,0,452.0346642896,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2022-12-01,PREFERENCE,0,452.0346642896,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2022-12-01,PROMPTED_AWARENESS,0,452.0346642896,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-01-01,CONSIDERATION,0,163.892901,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-01-01,PREFERENCE,0,163.892901,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-01-01,PROMPTED_AWARENESS,0,163.892901,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-02-01,CONSIDERATION,0,337.727323,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-02-01,PREFERENCE,0,337.727323,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-02-01,PROMPTED_AWARENESS,0,337.727323,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-03-01,CONSIDERATION,0,334.322267,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-03-01,PREFERENCE,0,334.322267,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-03-01,PROMPTED_AWARENESS,0,334.322267,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-04-01,CONSIDERATION,0,200.59823,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-04-01,PREFERENCE,0,200.59823,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-04-01,PROMPTED_AWARENESS,0,200.59823,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-05-01,CONSIDERATION,0,188.066597,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-05-01,PREFERENCE,0,188.066597,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-05-01,PROMPTED_AWARENESS,0,188.066597,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-06-01,CONSIDERATION,0,171.726242,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-06-01,PREFERENCE,0,171.726242,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-06-01,PROMPTED_AWARENESS,0,171.726242,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-07-01,CONSIDERATION,0,209.346283,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-07-01,PREFERENCE,0,209.346283,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-07-01,PROMPTED_AWARENESS,0,209.346283,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-08-01,CONSIDERATION,0,229.071461,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-08-01,PREFERENCE,0,229.071461,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-08-01,PROMPTED_AWARENESS,0,229.071461,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-09-01,CONSIDERATION,0,166.486649,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-09-01,PREFERENCE,0,166.486649,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2023-09-01,PROMPTED_AWARENESS,0,166.486649,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Aesop,2024-03-01,CONSIDERATION,0,227.634082,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-03-01,PREFERENCE,0,227.634082,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-03-01,PROMPTED_AWARENESS,0,227.634082,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-04-01,CONSIDERATION,0,204.050825,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-04-01,PREFERENCE,0,204.050825,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-04-01,PROMPTED_AWARENESS,0,204.050825,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-05-01,CONSIDERATION,0,188.120949,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-05-01,PREFERENCE,0,188.120949,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-05-01,PROMPTED_AWARENESS,0,188.120949,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-06-01,CONSIDERATION,0,188.319862,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-06-01,PREFERENCE,0,188.319862,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-06-01,PROMPTED_AWARENESS,0,188.319862,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-07-01,CONSIDERATION,0,183.498703,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-07-01,PREFERENCE,0,183.498703,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-07-01,PROMPTED_AWARENESS,0,183.498703,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-08-01,CONSIDERATION,0,209.901022,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-08-01,PREFERENCE,0,209.901022,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-08-01,PROMPTED_AWARENESS,0,209.901022,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-09-01,CONSIDERATION,0,200.303525,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-09-01,PREFERENCE,0,200.303525,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-09-01,PROMPTED_AWARENESS,0,200.303525,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-10-01,CONSIDERATION,0,210.877086,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-10-01,PREFERENCE,0,210.877086,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-10-01,PROMPTED_AWARENESS,0,210.877086,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-11-01,CONSIDERATION,0,186.657628,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-11-01,PREFERENCE,0,186.657628,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-11-01,PROMPTED_AWARENESS,0,186.657628,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-12-01,CONSIDERATION,0,209.495369,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-12-01,PREFERENCE,0,209.495369,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2024-12-01,PROMPTED_AWARENESS,0,209.495369,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2025-01-01,CONSIDERATION,0,193.00547,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2025-01-01,PREFERENCE,0,193.00547,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2025-01-01,PROMPTED_AWARENESS,0,193.00547,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2025-02-01,CONSIDERATION,0,194.163637,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2025-02-01,PREFERENCE,0,194.163637,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2025-02-01,PROMPTED_AWARENESS,0,194.163637,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2025-03-01,CONSIDERATION,0,193.266101,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2025-03-01,PREFERENCE,0,193.266101,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Aesop,2025-03-01,PROMPTED_AWARENESS,0,193.266101,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,Benzac,2022-12-01,CONSIDERATION,0,452.0346642896,0,2023-03-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Benzac,2022-12-01,PREFERENCE,0,452.0346642896,0,2023-03-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Benzac,2022-12-01,PROMPTED_AWARENESS,0,452.0346642896,0,2023-03-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Benzac,2023-01-01,CONSIDERATION,0,163.892901,0,2023-03-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Benzac,2023-01-01,PREFERENCE,0,163.892901,0,2023-03-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Benzac,2023-01-01,PROMPTED_AWARENESS,0,163.892901,0,2023-03-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Benzac,2023-02-01,CONSIDERATION,0,337.727323,0,2023-03-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Benzac,2023-02-01,PREFERENCE,0,337.727323,0,2023-03-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Benzac,2023-02-01,PROMPTED_AWARENESS,0,337.727323,0,2023-03-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Kiehl's,2022-12-01,CONSIDERATION,0,452.0346642896,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Kiehl's,2022-12-01,PREFERENCE,0,452.0346642896,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Kiehl's,2022-12-01,PROMPTED_AWARENESS,0,452.0346642896,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Kiehl's,2023-01-01,CONSIDERATION,0,163.892901,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Kiehl's,2023-01-01,PREFERENCE,0,163.892901,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Kiehl's,2023-01-01,PROMPTED_AWARENESS,0,163.892901,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Kiehl's,2023-02-01,CONSIDERATION,0,337.727323,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Kiehl's,2023-02-01,PREFERENCE,0,337.727323,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Kiehl's,2023-02-01,PROMPTED_AWARENESS,0,337.727323,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Kiehl's,2023-03-01,CONSIDERATION,0,334.322267,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Kiehl's,2023-03-01,PREFERENCE,0,334.322267,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Kiehl's,2023-03-01,PROMPTED_AWARENESS,0,334.322267,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Kiehl's,2023-04-01,CONSIDERATION,0,200.59823,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Kiehl's,2023-04-01,PREFERENCE,0,200.59823,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,Kiehl's,2023-04-01,PROMPTED_AWARENESS,0,200.59823,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2022-12-01,CONSIDERATION,0,452.0346642896,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2022-12-01,PREFERENCE,0,452.0346642896,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2022-12-01,PROMPTED_AWARENESS,0,452.0346642896,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-01-01,CONSIDERATION,0,163.892901,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-01-01,PREFERENCE,0,163.892901,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-01-01,PROMPTED_AWARENESS,0,163.892901,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-02-01,CONSIDERATION,0,337.727323,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-02-01,PREFERENCE,0,337.727323,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-02-01,PROMPTED_AWARENESS,0,337.727323,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-03-01,CONSIDERATION,0,334.322267,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-03-01,PREFERENCE,0,334.322267,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-03-01,PROMPTED_AWARENESS,0,334.322267,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-04-01,CONSIDERATION,0,200.59823,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-04-01,PREFERENCE,0,200.59823,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-04-01,PROMPTED_AWARENESS,0,200.59823,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-05-01,CONSIDERATION,0,188.066597,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-05-01,PREFERENCE,0,188.066597,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-05-01,PROMPTED_AWARENESS,0,188.066597,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-06-01,CONSIDERATION,0,171.726242,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-06-01,PREFERENCE,0,171.726242,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-06-01,PROMPTED_AWARENESS,0,171.726242,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-07-01,CONSIDERATION,0,209.346283,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-07-01,PREFERENCE,0,209.346283,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-07-01,PROMPTED_AWARENESS,0,209.346283,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-08-01,CONSIDERATION,0,229.071461,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-08-01,PREFERENCE,0,229.071461,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-08-01,PROMPTED_AWARENESS,0,229.071461,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-09-01,CONSIDERATION,0,166.486649,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-09-01,PREFERENCE,0,166.486649,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,The Body Shop,2023-09-01,PROMPTED_AWARENESS,0,166.486649,0,2023-10-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2022-12-01,CONSIDERATION,0,452.0346642896,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2022-12-01,PREFERENCE,0,452.0346642896,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2022-12-01,PROMPTED_AWARENESS,0,452.0346642896,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-01-01,CONSIDERATION,0,163.892901,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-01-01,PREFERENCE,0,163.892901,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-01-01,PROMPTED_AWARENESS,0,163.892901,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-02-01,CONSIDERATION,0,337.727323,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-02-01,PREFERENCE,0,337.727323,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-02-01,PROMPTED_AWARENESS,0,337.727323,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-03-01,CONSIDERATION,0,334.322267,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-03-01,PREFERENCE,0,334.322267,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-03-01,PROMPTED_AWARENESS,0,334.322267,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-04-01,CONSIDERATION,0,200.59823,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-04-01,PREFERENCE,0,200.59823,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-04-01,PROMPTED_AWARENESS,0,200.59823,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-05-01,CONSIDERATION,0,188.066597,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-05-01,PREFERENCE,0,188.066597,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-05-01,PROMPTED_AWARENESS,0,188.066597,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-06-01,CONSIDERATION,0,171.726242,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-06-01,PREFERENCE,0,171.726242,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-06-01,PROMPTED_AWARENESS,0,171.726242,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-07-01,CONSIDERATION,0,209.346283,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-07-01,PREFERENCE,0,209.346283,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-07-01,PROMPTED_AWARENESS,0,209.346283,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-08-01,CONSIDERATION,0,229.071461,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-08-01,PREFERENCE,0,229.071461,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-08-01,PROMPTED_AWARENESS,0,229.071461,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-09-01,CONSIDERATION,0,166.486649,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-09-01,PREFERENCE,0,166.486649,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2023-09-01,PROMPTED_AWARENESS,0,166.486649,0,2023-10-01,2024-03-01,TRUE,FALSE,TRUE,leading_zero_prefix
+Skincare (Female Only),Australia,endota,2024-03-01,CONSIDERATION,0,227.634082,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-03-01,PREFERENCE,0,227.634082,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-03-01,PROMPTED_AWARENESS,0,227.634082,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-04-01,CONSIDERATION,0,204.050825,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-04-01,PREFERENCE,0,204.050825,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-04-01,PROMPTED_AWARENESS,0,204.050825,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-05-01,CONSIDERATION,0,188.120949,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-05-01,PREFERENCE,0,188.120949,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-05-01,PROMPTED_AWARENESS,0,188.120949,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-06-01,CONSIDERATION,0,188.319862,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-06-01,PREFERENCE,0,188.319862,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-06-01,PROMPTED_AWARENESS,0,188.319862,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-07-01,CONSIDERATION,0,183.498703,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-07-01,PREFERENCE,0,183.498703,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-07-01,PROMPTED_AWARENESS,0,183.498703,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-08-01,CONSIDERATION,0,209.901022,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-08-01,PREFERENCE,0,209.901022,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-08-01,PROMPTED_AWARENESS,0,209.901022,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-09-01,CONSIDERATION,0,200.303525,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-09-01,PREFERENCE,0,200.303525,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-09-01,PROMPTED_AWARENESS,0,200.303525,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-10-01,CONSIDERATION,0,210.877086,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-10-01,PREFERENCE,0,210.877086,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-10-01,PROMPTED_AWARENESS,0,210.877086,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-11-01,CONSIDERATION,0,186.657628,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-11-01,PREFERENCE,0,186.657628,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-11-01,PROMPTED_AWARENESS,0,186.657628,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-12-01,CONSIDERATION,0,209.495369,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-12-01,PREFERENCE,0,209.495369,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2024-12-01,PROMPTED_AWARENESS,0,209.495369,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2025-01-01,CONSIDERATION,0,193.00547,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2025-01-01,PREFERENCE,0,193.00547,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2025-01-01,PROMPTED_AWARENESS,0,193.00547,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2025-02-01,CONSIDERATION,0,194.163637,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2025-02-01,PREFERENCE,0,194.163637,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2025-02-01,PROMPTED_AWARENESS,0,194.163637,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2025-03-01,CONSIDERATION,0,193.266101,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2025-03-01,PREFERENCE,0,193.266101,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Skincare (Female Only),Australia,endota,2025-03-01,PROMPTED_AWARENESS,0,193.266101,0,2023-10-01,2024-03-01,FALSE,TRUE,TRUE,trailing_zero_tail
+Social Media Platforms,Australia,Pinterest,2023-08-01,CONSIDERATION,0,901.641605,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2023-08-01,PREFERENCE,0,901.641605,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2023-08-01,PROMPTED_AWARENESS,0,901.641605,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2023-09-01,CONSIDERATION,0,706.282551,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2023-09-01,PREFERENCE,0,706.282551,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2023-09-01,PROMPTED_AWARENESS,0,706.282551,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2023-10-01,CONSIDERATION,0,260.679014,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2023-10-01,PREFERENCE,0,260.679014,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2023-10-01,PROMPTED_AWARENESS,0,260.679014,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2023-11-01,CONSIDERATION,0,256.66094,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2023-11-01,PREFERENCE,0,256.66094,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2023-11-01,PROMPTED_AWARENESS,0,256.66094,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2023-12-01,CONSIDERATION,0,254.900256,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2023-12-01,PREFERENCE,0,254.900256,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2023-12-01,PROMPTED_AWARENESS,0,254.900256,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2024-01-01,CONSIDERATION,0,280.18967,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2024-01-01,PREFERENCE,0,280.18967,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Pinterest,2024-01-01,PROMPTED_AWARENESS,0,280.18967,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2023-08-01,CONSIDERATION,0,901.641605,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2023-08-01,PREFERENCE,0,901.641605,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2023-08-01,PROMPTED_AWARENESS,0,901.641605,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2023-09-01,CONSIDERATION,0,706.282551,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2023-09-01,PREFERENCE,0,706.282551,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2023-09-01,PROMPTED_AWARENESS,0,706.282551,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2023-10-01,CONSIDERATION,0,260.679014,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2023-10-01,PREFERENCE,0,260.679014,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2023-10-01,PROMPTED_AWARENESS,0,260.679014,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2023-11-01,CONSIDERATION,0,256.66094,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2023-11-01,PREFERENCE,0,256.66094,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2023-11-01,PROMPTED_AWARENESS,0,256.66094,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2023-12-01,CONSIDERATION,0,254.900256,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2023-12-01,PREFERENCE,0,254.900256,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2023-12-01,PROMPTED_AWARENESS,0,254.900256,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2024-01-01,CONSIDERATION,0,280.18967,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2024-01-01,PREFERENCE,0,280.18967,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Social Media Platforms,Australia,Twitch,2024-01-01,PROMPTED_AWARENESS,0,280.18967,0,2024-02-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2022-09-01,CONSIDERATION,0,547.797035097,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2022-09-01,PREFERENCE,0,547.797035097,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2022-09-01,PROMPTED_AWARENESS,0,547.797035097,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2022-10-01,CONSIDERATION,0,222.71951771,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2022-10-01,PREFERENCE,0,222.71951771,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2022-10-01,PROMPTED_AWARENESS,0,222.71951771,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2022-11-01,CONSIDERATION,0,212.2022120852,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2022-11-01,PREFERENCE,0,212.2022120852,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2022-11-01,PROMPTED_AWARENESS,0,212.2022120852,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2022-12-01,CONSIDERATION,0,260.534870432,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2022-12-01,PREFERENCE,0,260.534870432,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2022-12-01,PROMPTED_AWARENESS,0,260.534870432,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2023-01-01,CONSIDERATION,0,249.523479,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2023-01-01,PREFERENCE,0,249.523479,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2023-01-01,PROMPTED_AWARENESS,0,249.523479,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2023-02-01,CONSIDERATION,0,259.680355,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2023-02-01,PREFERENCE,0,259.680355,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2023-02-01,PROMPTED_AWARENESS,0,259.680355,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2023-03-01,CONSIDERATION,0,237.802841,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2023-03-01,PREFERENCE,0,237.802841,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2023-03-01,PROMPTED_AWARENESS,0,237.802841,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2023-04-01,CONSIDERATION,0,249.996873,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2023-04-01,PREFERENCE,0,249.996873,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Sugar confectionery,Australia,Pascall,2023-04-01,PROMPTED_AWARENESS,0,249.996873,0,2023-05-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Activia,2023-04-01,CONSIDERATION,0,712.267365,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Activia,2023-04-01,PREFERENCE,0,712.267365,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Activia,2023-04-01,PROMPTED_AWARENESS,0,712.267365,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Activia,2023-05-01,CONSIDERATION,0,989.12587,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Activia,2023-05-01,PREFERENCE,0,989.12587,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Activia,2023-05-01,PROMPTED_AWARENESS,0,989.12587,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Activia,2023-06-01,CONSIDERATION,0,344.244756,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Activia,2023-06-01,PREFERENCE,0,344.244756,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Activia,2023-06-01,PROMPTED_AWARENESS,0,344.244756,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Activia,2023-07-01,CONSIDERATION,0,305.501745,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Activia,2023-07-01,PREFERENCE,0,305.501745,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Activia,2023-07-01,PROMPTED_AWARENESS,0,305.501745,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Chobani Fit,2023-04-01,CONSIDERATION,0,712.267365,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Chobani Fit,2023-04-01,PREFERENCE,0,712.267365,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Chobani Fit,2023-04-01,PROMPTED_AWARENESS,0,712.267365,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Chobani Fit,2023-05-01,CONSIDERATION,0,989.12587,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Chobani Fit,2023-05-01,PREFERENCE,0,989.12587,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Chobani Fit,2023-05-01,PROMPTED_AWARENESS,0,989.12587,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Chobani Fit,2023-06-01,CONSIDERATION,0,344.244756,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Chobani Fit,2023-06-01,PREFERENCE,0,344.244756,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Chobani Fit,2023-06-01,PROMPTED_AWARENESS,0,344.244756,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Chobani Fit,2023-07-01,CONSIDERATION,0,305.501745,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Chobani Fit,2023-07-01,PREFERENCE,0,305.501745,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Chobani Fit,2023-07-01,PROMPTED_AWARENESS,0,305.501745,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-04-01,CONSIDERATION,0,712.267365,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-04-01,PREFERENCE,0,712.267365,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-04-01,PROMPTED_AWARENESS,0,712.267365,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-05-01,CONSIDERATION,0,989.12587,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-05-01,PREFERENCE,0,989.12587,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-05-01,PROMPTED_AWARENESS,0,989.12587,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-06-01,CONSIDERATION,0,344.244756,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-06-01,PREFERENCE,0,344.244756,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-06-01,PROMPTED_AWARENESS,0,344.244756,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-07-01,CONSIDERATION,0,305.501745,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-07-01,PREFERENCE,0,305.501745,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-07-01,PROMPTED_AWARENESS,0,305.501745,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-08-01,CONSIDERATION,0,723.901132,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-08-01,PREFERENCE,0,723.901132,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-08-01,PROMPTED_AWARENESS,0,723.901132,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-09-01,CONSIDERATION,0,374.087932,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-09-01,PREFERENCE,0,374.087932,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-09-01,PROMPTED_AWARENESS,0,374.087932,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-10-01,CONSIDERATION,0,271.932849,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-10-01,PREFERENCE,0,271.932849,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-10-01,PROMPTED_AWARENESS,0,271.932849,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-11-01,CONSIDERATION,0,215.080292,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-11-01,PREFERENCE,0,215.080292,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-11-01,PROMPTED_AWARENESS,0,215.080292,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-12-01,CONSIDERATION,0,234.766879,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-12-01,PREFERENCE,0,234.766879,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Dairy Farmers,2023-12-01,PROMPTED_AWARENESS,0,234.766879,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-04-01,CONSIDERATION,0,712.267365,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-04-01,PREFERENCE,0,712.267365,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-04-01,PROMPTED_AWARENESS,0,712.267365,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-05-01,CONSIDERATION,0,989.12587,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-05-01,PREFERENCE,0,989.12587,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-05-01,PROMPTED_AWARENESS,0,989.12587,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-06-01,CONSIDERATION,0,344.244756,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-06-01,PREFERENCE,0,344.244756,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-06-01,PROMPTED_AWARENESS,0,344.244756,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-07-01,CONSIDERATION,0,305.501745,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-07-01,PREFERENCE,0,305.501745,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-07-01,PROMPTED_AWARENESS,0,305.501745,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-08-01,CONSIDERATION,0,723.901132,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-08-01,PREFERENCE,0,723.901132,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-08-01,PROMPTED_AWARENESS,0,723.901132,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-09-01,CONSIDERATION,0,374.087932,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-09-01,PREFERENCE,0,374.087932,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-09-01,PROMPTED_AWARENESS,0,374.087932,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-10-01,CONSIDERATION,0,271.932849,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-10-01,PREFERENCE,0,271.932849,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-10-01,PROMPTED_AWARENESS,0,271.932849,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-11-01,CONSIDERATION,0,215.080292,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-11-01,PREFERENCE,0,215.080292,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-11-01,PROMPTED_AWARENESS,0,215.080292,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-12-01,CONSIDERATION,0,234.766879,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-12-01,PREFERENCE,0,234.766879,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Tamar Valley,2023-12-01,PROMPTED_AWARENESS,0,234.766879,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-04-01,CONSIDERATION,0,712.267365,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-04-01,PREFERENCE,0,712.267365,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-04-01,PROMPTED_AWARENESS,0,712.267365,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-05-01,CONSIDERATION,0,989.12587,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-05-01,PREFERENCE,0,989.12587,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-05-01,PROMPTED_AWARENESS,0,989.12587,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-06-01,CONSIDERATION,0,344.244756,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-06-01,PREFERENCE,0,344.244756,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-06-01,PROMPTED_AWARENESS,0,344.244756,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-07-01,CONSIDERATION,0,305.501745,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-07-01,PREFERENCE,0,305.501745,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-07-01,PROMPTED_AWARENESS,0,305.501745,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-08-01,CONSIDERATION,0,723.901132,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-08-01,PREFERENCE,0,723.901132,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-08-01,PROMPTED_AWARENESS,0,723.901132,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-09-01,CONSIDERATION,0,374.087932,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-09-01,PREFERENCE,0,374.087932,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-09-01,PROMPTED_AWARENESS,0,374.087932,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-10-01,CONSIDERATION,0,271.932849,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-10-01,PREFERENCE,0,271.932849,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-10-01,PROMPTED_AWARENESS,0,271.932849,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-11-01,CONSIDERATION,0,215.080292,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-11-01,PREFERENCE,0,215.080292,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-11-01,PROMPTED_AWARENESS,0,215.080292,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-12-01,CONSIDERATION,0,234.766879,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-12-01,PREFERENCE,0,234.766879,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Ultimate,2023-12-01,PROMPTED_AWARENESS,0,234.766879,0,2024-01-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Vaalia,2023-04-01,CONSIDERATION,0,712.267365,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Vaalia,2023-04-01,PREFERENCE,0,712.267365,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Vaalia,2023-04-01,PROMPTED_AWARENESS,0,712.267365,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Vaalia,2023-05-01,CONSIDERATION,0,989.12587,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Vaalia,2023-05-01,PREFERENCE,0,989.12587,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Vaalia,2023-05-01,PROMPTED_AWARENESS,0,989.12587,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Vaalia,2023-06-01,CONSIDERATION,0,344.244756,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Vaalia,2023-06-01,PREFERENCE,0,344.244756,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Vaalia,2023-06-01,PROMPTED_AWARENESS,0,344.244756,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Vaalia,2023-07-01,CONSIDERATION,0,305.501745,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Vaalia,2023-07-01,PREFERENCE,0,305.501745,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Vaalia,2023-07-01,PROMPTED_AWARENESS,0,305.501745,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Yakult,2023-04-01,CONSIDERATION,0,712.267365,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Yakult,2023-04-01,PREFERENCE,0,712.267365,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Yakult,2023-04-01,PROMPTED_AWARENESS,0,712.267365,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Yakult,2023-05-01,CONSIDERATION,0,989.12587,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Yakult,2023-05-01,PREFERENCE,0,989.12587,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Yakult,2023-05-01,PROMPTED_AWARENESS,0,989.12587,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Yakult,2023-06-01,CONSIDERATION,0,344.244756,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Yakult,2023-06-01,PREFERENCE,0,344.244756,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Yakult,2023-06-01,PROMPTED_AWARENESS,0,344.244756,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Yakult,2023-07-01,CONSIDERATION,0,305.501745,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Yakult,2023-07-01,PREFERENCE,0,305.501745,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix
+Yoghurt,Australia,Yakult,2023-07-01,PROMPTED_AWARENESS,0,305.501745,0,2023-08-01,NA,TRUE,FALSE,TRUE,leading_zero_prefix

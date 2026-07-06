@@ -1,0 +1,501 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Share of Search and Brand Health</title>
+    <link rel="stylesheet" href="assets/styles.css" />
+  </head>
+  <body>
+    <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+    <main>
+      <section class="slide title-slide" id="question">
+        <div class="slide-copy wide">
+          <p class="eyebrow">Tracksuit technical interview</p>
+          <h1>Can Search Data Complement Brand Tracking?</h1>
+          <p class="lead">
+            Internet search data is cheap, behavioral, and available at high
+            frequency. If it moves before brand-tracking outcomes, it may help
+            identify where brand health is changing before surveys fully catch
+            up.
+          </p>
+        </div>
+      </section>
+
+      <section class="slide brand-data-slide" id="data">
+        <h2>Tracksuit Brand Data</h2>
+        <div class="slide-copy brand-data-copy">
+          <p>
+            Monthly syndicated surveys of Australian category buyers. For each
+            category, roughly 200 qualified respondents answer brand-funnel
+            questions for the brands in that competitor set.
+          </p>
+          <p>
+            I use the three provided funnel metrics: prompted awareness,
+            consideration, and preference.
+          </p>
+          <div class="metric-row">
+            <div><span id="statCategories">--</span><small>categories</small></div>
+            <div><span id="statPairs">--</span><small>unique brand-category combinations</small></div>
+          </div>
+        </div>
+        <div class="chart-wrap brand-data-chart">
+          <svg id="tracksuit-brand-chart" aria-label="Whittaker's Chocolate brand tracking outcomes"></svg>
+        </div>
+      </section>
+
+      <section class="slide google-trends-slide" id="google-trends">
+        <h2>Share of Search from Google Trends</h2>
+        <div class="slide-copy google-method-copy">
+          <ul class="process-list">
+            <li>
+              <strong>Clean Search Terms</strong>
+              <span>
+                Resolve ambiguous brand terms before comparison.
+                <span class="term-cleaning-examples">
+                  Fruits &rarr; Fruits Hair<br />
+                  Monday &rarr; Monday Hair<br />
+                  Avène &rarr; Avene
+                </span>
+              </span>
+            </li>
+            <li>
+              <strong>Collect</strong>
+              Pull monthly Google Trends interest by brand and category.
+            </li>
+            <li>
+              <strong>Bridge</strong>
+              Use a reference brand to connect five-brand request batches on a
+              common scale.
+            </li>
+            <li>
+              <strong>Compute Share of Search</strong>
+              Divide brand interest by total category interest.
+              <math class="share-equation" display="block">
+                <mrow>
+                  <msub><mi>SoS</mi><mrow><mi>b</mi><mi>c</mi><mi>t</mi></mrow></msub>
+                  <mo>=</mo>
+                  <mfrac>
+                    <msub><mi>Search</mi><mrow><mi>b</mi><mi>c</mi><mi>t</mi></mrow></msub>
+                    <mrow>
+                      <munder><mo>&#x2211;</mo><mrow><mi>j</mi><mo>&#x2208;</mo><mi>c</mi></mrow></munder>
+                      <msub><mi>Search</mi><mrow><mi>j</mi><mi>c</mi><mi>t</mi></mrow></msub>
+                    </mrow>
+                  </mfrac>
+                </mrow>
+              </math>
+            </li>
+          </ul>
+        </div>
+        <div class="chart-wrap google-trends-chart">
+          <svg id="chocolate-share-chart" aria-label="Chocolate category share of search over time"></svg>
+        </div>
+      </section>
+
+      <section class="slide matrix-slide" id="panel-slide">
+        <div class="slide-copy matrix-header">
+          <h2>A Month × Brand × Category Panel</h2>
+          <p>
+            Link monthly Tracksuit outcomes to Google Trends share of search by
+            matching each brand-category pair to the same calendar month. Each
+            cell is one brand in one category in one month.
+          </p>
+          <p class="matrix-analysis-intro">This linkage enables three analyses.</p>
+          <ul class="process-list matrix-analysis-table">
+            <li>
+              <strong>Static</strong>
+              <span>Do higher-search brands have higher brand metrics?</span>
+            </li>
+            <li>
+              <strong>Dynamic</strong>
+              <span>Do search changes correlate with metric changes?</span>
+            </li>
+            <li>
+              <strong>Shocks</strong>
+              <span>Do large search moves lead later outcomes?</span>
+            </li>
+          </ul>
+        </div>
+        <div class="matrix-stage">
+          <canvas id="panelMatrix" width="1500" height="760" aria-label="Panel data matrix"></canvas>
+        </div>
+      </section>
+
+      <section class="slide static-method-slide" id="static-method">
+        <div class="slide-copy wide">
+          <h2>Static Correlation</h2>
+          <p class="method-question">
+            Do brands with higher share of search tend to have higher awareness,
+            consideration, and preference?
+          </p>
+          <div class="method-card-row">
+            <div>
+              <span>Noise Reduction</span>
+              To reduce noise, I average both survey outcomes and share of
+              search over the latest six months.
+            </div>
+            <div>
+              <span>Regression</span>
+              I estimate cross-sectional regressions of brand outcomes on
+              share of search.
+            </div>
+            <div>
+              <span>Inference</span>
+              Standard errors are clustered at the category level.
+            </div>
+          </div>
+          <div class="math-panel">
+            <div class="equation">
+              <math display="block">
+                <mrow>
+                  <msub><mtext>Awareness</mtext><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                  <mo>=</mo><mi>&#x03B1;</mi><mo>+</mo><mi>&#x03B2;</mi>
+                  <mi>log</mi><mo>(</mo>
+                  <msub><mtext>ShareSearch</mtext><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                  <mo>)</mo><mo>+</mo>
+                  <msub><mi>&#x03B5;</mi><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                </mrow>
+              </math>
+            </div>
+            <div class="equation">
+              <math display="block">
+                <mrow>
+                  <msub><mtext>Consideration</mtext><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                  <mo>=</mo><mi>&#x03B1;</mi><mo>+</mo><mi>&#x03B2;</mi>
+                  <mi>log</mi><mo>(</mo>
+                  <msub><mtext>ShareSearch</mtext><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                  <mo>)</mo><mo>+</mo>
+                  <msub><mi>&#x03B5;</mi><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                </mrow>
+              </math>
+            </div>
+            <div class="equation">
+              <math display="block">
+                <mrow>
+                  <msub><mtext>Preference</mtext><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                  <mo>=</mo><mi>&#x03B1;</mi><mo>+</mo><mi>&#x03B2;</mi>
+                  <mi>log</mi><mo>(</mo>
+                  <msub><mtext>ShareSearch</mtext><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                  <mo>)</mo><mo>+</mo>
+                  <msub><mi>&#x03B5;</mi><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                </mrow>
+              </math>
+            </div>
+          </div>
+          <div class="beta-callout">
+            <span>Interpretation</span>
+            <p>
+              β represents the difference in brand outcomes associated with a
+              proportional increase in share of search.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="static-morph-slide with-summary" id="static-morph-slide">
+        <div class="morph-snap-point morph-snap-awareness" aria-hidden="true"></div>
+        <div class="morph-snap-point morph-snap-consideration" aria-hidden="true"></div>
+        <div class="morph-snap-point morph-snap-preference" aria-hidden="true"></div>
+        <div class="morph-snap-point morph-snap-lines" aria-hidden="true"></div>
+        <div class="static-morph-sticky">
+          <div class="static-morph-copy">
+            <h2 id="staticMorphTitle">Prompted Awareness</h2>
+            <p id="staticMorphSubtitle">
+              Same axes, same brand-category points. As you scroll, the y-value
+              changes from awareness to consideration to preference.
+            </p>
+          </div>
+          <div class="static-morph-chart">
+            <svg id="static-morph"></svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide static-method-slide" id="dynamic-method">
+        <div class="slide-copy wide">
+          <h2>Dynamic Correlation</h2>
+          <p class="method-context">
+            Static differences are useful, but for a given brand the present
+            share of search is fixed. The actionable question is what happens
+            when a brand increases that share.
+          </p>
+          <p class="method-question">
+            Do year-over-year changes in share of search correlate with
+            year-over-year changes in brand metrics?
+          </p>
+          <div class="method-card-row">
+            <div>
+              <span>Noise Reduction</span>
+              I average both survey outcomes and share of search over six-month
+              windows.
+            </div>
+            <div>
+              <span>Change Measure</span>
+              I compare Oct 2024-Mar 2025 to the same six-month window one
+              year earlier: Oct 2023-Mar 2024.
+            </div>
+            <div>
+              <span>Inference</span>
+              Standard errors are clustered at the category level.
+            </div>
+          </div>
+          <div class="math-panel">
+            <div class="equation">
+              <math display="block">
+                <mrow>
+                  <mi>&#x0394;</mi><msub><mtext>Awareness</mtext><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                  <mo>=</mo><mi>&#x03B1;</mi><mo>+</mo><mi>&#x03B2;</mi>
+                  <mi>&#x0394;</mi><mi>log</mi><mo>(</mo>
+                  <msub><mtext>ShareSearch</mtext><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                  <mo>)</mo><mo>+</mo>
+                  <msub><mi>&#x03B5;</mi><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                </mrow>
+              </math>
+            </div>
+            <div class="equation">
+              <math display="block">
+                <mrow>
+                  <mi>&#x0394;</mi><msub><mtext>Consideration</mtext><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                  <mo>=</mo><mi>&#x03B1;</mi><mo>+</mo><mi>&#x03B2;</mi>
+                  <mi>&#x0394;</mi><mi>log</mi><mo>(</mo>
+                  <msub><mtext>ShareSearch</mtext><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                  <mo>)</mo><mo>+</mo>
+                  <msub><mi>&#x03B5;</mi><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                </mrow>
+              </math>
+            </div>
+            <div class="equation">
+              <math display="block">
+                <mrow>
+                  <mi>&#x0394;</mi><msub><mtext>Preference</mtext><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                  <mo>=</mo><mi>&#x03B1;</mi><mo>+</mo><mi>&#x03B2;</mi>
+                  <mi>&#x0394;</mi><mi>log</mi><mo>(</mo>
+                  <msub><mtext>ShareSearch</mtext><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                  <mo>)</mo><mo>+</mo>
+                  <msub><mi>&#x03B5;</mi><mrow><mi>b</mi><mi>c</mi></mrow></msub>
+                </mrow>
+              </math>
+            </div>
+          </div>
+          <div class="beta-callout">
+            <span>Interpretation</span>
+            <p>
+              β represents the expected change in the brand metric associated
+              with a proportional change in share of search.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="static-morph-slide with-summary" id="dynamic-morph-slide">
+        <div class="morph-snap-point morph-snap-awareness" aria-hidden="true"></div>
+        <div class="morph-snap-point morph-snap-consideration" aria-hidden="true"></div>
+        <div class="morph-snap-point morph-snap-preference" aria-hidden="true"></div>
+        <div class="morph-snap-point morph-snap-lines" aria-hidden="true"></div>
+        <div class="static-morph-sticky">
+          <div class="static-morph-copy">
+            <p class="eyebrow">Dynamic · Results</p>
+            <h2 id="dynamicMorphTitle">Prompted Awareness</h2>
+            <p id="dynamicMorphSubtitle">
+              Same axes, same brand-category points. As you scroll, the y-value
+              changes from awareness change to consideration change to preference change.
+            </p>
+          </div>
+          <div class="static-morph-chart">
+            <svg id="dynamic-morph"></svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide static-method-slide" id="event-method">
+        <div class="slide-copy wide event-method-copy">
+          <h2>Do Search Shocks Lead Brand Metrics?</h2>
+          <p class="method-question">
+            Can large search shocks help identify whether search moves before
+            brand-tracking outcomes?
+          </p>
+          <div class="method-card-row event-method-grid">
+            <div>
+              <span>Motivation</span>
+              Small share-of-search movements may be noise, but larger jumps
+              may reflect meaningful changes in brand activity or attention.
+            </div>
+            <div>
+              <span>Shock Definition</span>
+              Define a shock as the first brand-category month where the log of
+              six-month average share of search changes by at least 0.25.
+            </div>
+            <div>
+              <span>Stack Construction</span>
+              Each shock becomes a stack from month -6 to +12. Treated brands
+              are compared with same-category brands that never cross the shock
+              threshold.
+            </div>
+            <div>
+              <span>High-Dimensional Fixed Effects</span>
+              The model includes brand-by-stack fixed effects and stack-by-month
+              fixed effects, with standard errors clustered by stack.
+            </div>
+          </div>
+          <div class="math-panel event-math-panel">
+            <p class="equation-note">
+              Stacked event-study design following Cengiz, Dube, Lindner, and
+              Zipperer (QJE, 2019).
+            </p>
+            <div class="equation">
+              <math display="block">
+                <mrow>
+                  <msub><mi>Y</mi><mrow><mi>b</mi><mi>c</mi><mi>s</mi><mi>m</mi></mrow></msub>
+                  <mo>=</mo>
+                  <msub><mi>&#x03B1;</mi><mrow><mi>b</mi><mi>c</mi><mi>s</mi></mrow></msub>
+                  <mo>+</mo>
+                  <msub><mi>&#x03BB;</mi><mrow><mi>s</mi><mi>m</mi></mrow></msub>
+                  <mo>+</mo>
+                  <munder><mo>&#x2211;</mo><mrow><mi>k</mi><mo>&#x2260;</mo><mo>-</mo><mn>1</mn></mrow></munder>
+                  <msub><mi>&#x03B2;</mi><mi>k</mi></msub>
+                  <mn>1</mn><mo>[</mo><mi>m</mi><mo>=</mo><mi>k</mi><mo>]</mo>
+                  <mo>&#x00D7;</mo>
+                  <msub><mtext>Treated</mtext><mrow><mi>b</mi><mi>c</mi><mi>s</mi></mrow></msub>
+                  <mo>+</mo>
+                  <msub><mi>&#x03B5;</mi><mrow><mi>b</mi><mi>c</mi><mi>s</mi><mi>m</mi></mrow></msub>
+                </mrow>
+              </math>
+            </div>
+          </div>
+          <div class="beta-callout">
+            <span>Interpretation</span>
+            <p>
+              β<sub>k</sub> traces how brand outcomes move around the search
+              shock, relative to the month before the shock.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="case-study-scroll" id="case-study-slide">
+        <div class="morph-snap-point case-snap-single" aria-hidden="true"></div>
+        <div class="morph-snap-point case-snap-all" aria-hidden="true"></div>
+        <div class="case-study-sticky">
+          <div class="chart-copy">
+            <p class="eyebrow">Case study</p>
+            <h2 id="caseStudyTitle">Case Study: Cocobella Yoghurt</h2>
+            <p id="caseStudySubtitle"></p>
+          </div>
+          <div class="chart-wrap"><svg id="case-study"></svg></div>
+        </div>
+      </section>
+
+      <section class="slide" id="shock-list">
+        <div class="slide-copy compact">
+          <p class="eyebrow">Shock list</p>
+          <h2>Identified Share-of-Search Shocks</h2>
+          <p id="shockSummary">
+            Shocks are first brand-category months where the log of six-month
+            average share of search changes by at least 0.25.
+          </p>
+        </div>
+        <div class="table-panel">
+          <table id="shockTable"></table>
+        </div>
+      </section>
+
+      <section class="static-morph-slide two-step event-study-morph" id="event-study-positive-slide">
+        <div class="morph-snap-point morph-snap-awareness" aria-hidden="true"></div>
+        <div class="morph-snap-point morph-snap-consideration" aria-hidden="true"></div>
+        <div class="static-morph-sticky">
+          <div class="static-morph-copy">
+            <p class="eyebrow">Event-study results</p>
+            <h2>Positive Search Shocks Lead Brand Metrics</h2>
+          </div>
+          <div class="static-morph-chart">
+            <svg id="event-study-positive"></svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="static-morph-slide two-step event-study-morph" id="event-study-negative-slide">
+        <div class="morph-snap-point morph-snap-awareness" aria-hidden="true"></div>
+        <div class="morph-snap-point morph-snap-consideration" aria-hidden="true"></div>
+        <div class="static-morph-sticky">
+          <div class="static-morph-copy">
+            <p class="eyebrow">Event-study results</p>
+            <h2>Negative Search Shocks Do Not Move Later Metrics</h2>
+          </div>
+          <div class="static-morph-chart">
+            <svg id="event-study-negative"></svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" id="takeaways">
+        <div class="slide-copy wide">
+          <h2>Share of Search May Contain Useful Signal</h2>
+          <p class="lead takeaway-lead">
+            These results are preliminary and suggestive. They point to the
+            possibility that search may be a useful indicator of brand momentum
+            that appears later in survey metrics.
+          </p>
+          <div class="evidence-strip">
+            <div>
+              <span>Static</span>
+              <strong>+0.11 pp</strong>
+              <small>awareness per 1% higher share of search</small>
+            </div>
+            <div>
+              <span>Dynamic</span>
+              <strong>+0.02 pp</strong>
+              <small>awareness change per 1% higher search change</small>
+            </div>
+            <div>
+              <span>Positive Shocks</span>
+              <strong>+0.02 pp</strong>
+              <small>0.008 / (0.012 / 0.028) = 0.019 pp per 1% search lift</small>
+            </div>
+          </div>
+          <div class="takeaway-note">
+            <p>
+              Across static differences, year-over-year changes, and large
+              positive search shocks, the awareness estimates point in a similar
+              direction. That consistency is the useful signal: search looks
+              promising as an early indication, not as a standalone
+              replacement for brand tracking.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="slide" id="caveats">
+        <div class="slide-copy wide">
+          <h2>Limitations and Extensions</h2>
+          <ul class="caveat-list">
+            <li>
+              <strong>Search terms are imperfect.</strong>
+              Some brands are generic words, and some categories need
+              brand-category-specific intent that Google Trends may not isolate.
+            </li>
+            <li>
+              <strong>Reasons behind changes in share of search are ambiguous.</strong>
+              A spike may be good, bad, or simply news-driven.
+            </li>
+            <li>
+              <strong>Shock timing needs more context.</strong>
+              The event-study setup would be stronger if the shock dates could
+              be linked to campaign spend, distribution changes, product
+              launches, or earned-media events.
+            </li>
+            <li>
+              <strong>Where search has the most signal.</strong>
+              The search-brand relationship may differ across markets,
+              categories, and audience segments, so heterogeneity is central to
+              deciding when the signal is most useful.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+    </main>
+
+    <div id="tooltip" class="tooltip" role="status"></div>
+    <script src="assets/app.js"></script>
+  </body>
+</html>

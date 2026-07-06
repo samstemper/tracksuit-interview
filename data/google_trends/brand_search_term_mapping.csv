@@ -1,0 +1,457 @@
+raw_brand_name,search_term,changed,mapping_rationale
+a2 Milk,a2 Milk,False,Use raw brand name as search term.
+AAMI,AAMI,False,Use raw brand name as search term.
+ABC Listen,ABC Listen,False,Use raw brand name as search term.
+Activia,Activia,False,Use raw brand name as search term.
+Adairs,Adairs,False,Use raw brand name as search term.
+Adore,Adore Beauty,True,Disambiguate generic word.
+Adore Beauty,Adore Beauty,False,Use raw brand name as search term.
+Advanced Hair Studio,Advanced Hair Studio,False,Use raw brand name as search term.
+Aesop,Aesop,False,Use raw brand name as search term.
+Ajax,Ajax,False,Use raw brand name as search term.
+Allens,Allens,False,Use raw brand name as search term.
+Allpress Espresso,Allpress,True,Use the shorter consumer search phrase.
+Alpha-H,Alpha-H,False,Use raw brand name as search term.
+alya skin.,Alya Skin,True,Remove trailing punctuation and normalize case.
+Amazon,Amazon,False,Use raw brand name as search term.
+Apple Music,Apple Music,False,Use raw brand name as search term.
+Arnott’s,Arnott's,True,Normalize curly apostrophe.
+Ashley & Martin,Ashley and Martin,True,"Use raw brand name as search term. Replace ampersand with ""and""."
+Audible,Audible,False,Use raw brand name as search term.
+Avène,Avene,True,Use common non-accented search form.
+Axil,Axil,False,Use raw brand name as search term.
+AYAM,AYAM,False,Use raw brand name as search term.
+Bali,Bali,False,Use raw brand name as search term.
+Bangn Body,Bangn Body,False,Use raw brand name as search term.
+Barely Intimate,Barely Intimate,False,Use raw brand name as search term.
+Beach Road Naturals,Beach Road Naturals,False,Use raw brand name as search term.
+Bed Bath N’ Table,Bed Bath N Table,True,Normalize curly apostrophe.
+Bed Threads,Bed Threads,False,Use raw brand name as search term.
+Benzac,Benzac,False,Use raw brand name as search term.
+Bibigo,Bibigo,False,Use raw brand name as search term.
+Big W,Big W,False,Use raw brand name as search term.
+Bingle,Bingle,False,Use raw brand name as search term.
+BioGuano,BioGuano,False,Use raw brand name as search term.
+Biologi,Biologi,False,Use raw brand name as search term.
+Biome,Biome,False,Use raw brand name as search term.
+Biozet Attack,Biozet Attack,False,Use raw brand name as search term.
+Birkenhead Point,Birkenhead Point,False,Use raw brand name as search term.
+Bissell,Bissell,False,Use raw brand name as search term.
+Blue Frog Breakfast,Blue Frog Breakfast,False,Use raw brand name as search term.
+Bluesky,Bluesky,False,Use raw brand name as search term.
+BondiBoost,BondiBoost,False,Use raw brand name as search term.
+Bondi Sands,Bondi Sands,False,Use raw brand name as search term.
+Boodles,Boodles,False,Use raw brand name as search term.
+Boost Lab,Boost Lab,False,Use raw brand name as search term.
+Bosisto's,Bosisto's,False,Use raw brand name as search term.
+Bottlemart,Bottlemart,False,Use raw brand name as search term.
+Boulder,Boulder,False,Use raw brand name as search term.
+Brookfarm,Brookfarm,False,Use raw brand name as search term.
+Brosa,Brosa,False,Use raw brand name as search term.
+Brunnings,Brunnings,False,Use raw brand name as search term.
+Budget Direct,Budget Direct,False,Use raw brand name as search term.
+Bundaberg,Bundaberg,False,Use raw brand name as search term.
+Burst Health,Burst Health,False,Use raw brand name as search term.
+Burts,Burts,False,Use raw brand name as search term.
+BWS,BWS,False,Use raw brand name as search term.
+"Byron Bay, New South Wales",Byron Bay,True,Remove state qualifier.
+Cadbury,Cadbury,False,Use raw brand name as search term.
+Cafe 63,Cafe 63,False,Use raw brand name as search term.
+Calgon,Calgon,False,Use raw brand name as search term.
+Calibre,Calibre,False,Use raw brand name as search term.
+Campos,Campos,False,Use raw brand name as search term.
+Canesten,Canesten,False,Use raw brand name as search term.
+Carman's,Carman's,False,Use raw brand name as search term.
+Cashrewards,Cashrewards,False,Use raw brand name as search term.
+Castlery,Castlery,False,Use raw brand name as search term.
+Cellarbrations,Cellarbrations,False,Use raw brand name as search term.
+CeraVe,CeraVe,False,Use raw brand name as search term.
+Chadstone,Chadstone,False,Use raw brand name as search term.
+Chang's,Chang's,False,Use raw brand name as search term.
+Cheek Media Co.,Cheek Media,True,Remove company suffix.
+Chemist Warehouse,Chemist Warehouse,False,Use raw brand name as search term.
+Chobani,Chobani,False,Use raw brand name as search term.
+Chobani Fit,Chobani Fit,False,Use raw brand name as search term.
+Cleaver's Organic,Cleaver's Organic,False,Use raw brand name as search term.
+Cocobella,Cocobella,False,Use raw brand name as search term.
+Coffee Supreme,Coffee Supreme,False,Use raw brand name as search term.
+Cold Power,Cold Power,False,Use raw brand name as search term.
+Coles Finest,Coles Finest,False,Use raw brand name as search term.
+Coles Graze,Coles Graze,False,Use raw brand name as search term.
+Connor,Connor Clothing,True,Disambiguate generic name.
+Cotton On,Cotton On,False,Use raw brand name as search term.
+Country Road,Country Road,False,Use raw brand name as search term.
+Coyo,Coyo,False,Use raw brand name as search term.
+Cue,Cue Clothing,True,Disambiguate generic word.
+Cultiver,Cultiver,False,Use raw brand name as search term.
+Culture Kings,Culture Kings,False,Use raw brand name as search term.
+Dairy Farmers,Dairy Farmers,False,Use raw brand name as search term.
+Dan Murphy's,Dan Murphy's,False,Use raw brand name as search term.
+Danone,Danone,False,Use raw brand name as search term.
+Darrell Lea,Darrell Lea,False,Use raw brand name as search term.
+Darrell Lea Balls,Darrell Lea Balls,False,Use raw brand name as search term.
+Darrell Lea Bullets,Darrell Lea Bullets,False,Use raw brand name as search term.
+Darrell Lea Twists,Darrell Lea Twists,False,Use raw brand name as search term.
+David Jones,David Jones,False,Use raw brand name as search term.
+Decjuba,Decjuba,False,Use raw brand name as search term.
+Decor,Decor,False,Use raw brand name as search term.
+Depop,Depop,False,Use raw brand name as search term.
+Dettol,Dettol,False,Use raw brand name as search term.
+Deus Ex Machina,Deus Ex Machina,False,Use raw brand name as search term.
+DFO,DFO,False,Use raw brand name as search term.
+Doctors (e.g. GP),GP,True,Replace survey example label with searchable term.
+Doritos,Doritos,False,Use raw brand name as search term.
+Double ‘D’,Double D,True,Normalize curly quotes.
+Dove,Dove,False,Use raw brand name as search term.
+Dr Dennis Gross,Dr Dennis Gross,False,Use raw brand name as search term.
+Drunk Elephant,Drunk Elephant,False,Use raw brand name as search term.
+Dusk,Dusk,False,Use raw brand name as search term.
+Dynamo,Dynamo,False,Use raw brand name as search term.
+Dyson,Dyson,False,Use raw brand name as search term.
+Earth Choice,Earth Choice,False,Use raw brand name as search term.
+Earthwise,Earthwise,False,Use raw brand name as search term.
+EatClub,EatClub,False,Use raw brand name as search term.
+eBay,eBay,False,Use raw brand name as search term.
+Ecosa,Ecosa,False,Use raw brand name as search term.
+Ecostore,Ecostore,False,Use raw brand name as search term.
+Emma,Emma,False,Use raw brand name as search term.
+Emma Lewisham,Emma Lewisham,False,Use raw brand name as search term.
+endota,endota,False,Use raw brand name as search term.
+Entertainment,Entertainment Book,True,Disambiguate generic word.
+Epzen,Epzen,False,Use raw brand name as search term.
+Etsy,Etsy,False,Use raw brand name as search term.
+Eva,Eva,False,Use raw brand name as search term.
+Everten,Everten,False,Use raw brand name as search term.
+Fab,Fab,False,Use raw brand name as search term.
+Facebook,Facebook,False,Use raw brand name as search term.
+Facebook Marketplace,Facebook Marketplace,False,Use raw brand name as search term.
+Fantastic Furniture,Fantastic Furniture,False,Use raw brand name as search term.
+Farmer Jo,Farmer Jo,False,Use raw brand name as search term.
+Farm Grown Organic,Farm Grown Organic,False,Use raw brand name as search term.
+Farmhouse Gold,Farmhouse Gold,False,Use raw brand name as search term.
+Femfresh,Femfresh,False,Use raw brand name as search term.
+Ferrero,Ferrero,False,Use raw brand name as search term.
+First Choice,First Choice,False,Use raw brand name as search term.
+First Table,First Table,False,Use raw brand name as search term.
+FISHBOWL,FISHBOWL,False,Use raw brand name as search term.
+five:am organic,five:am organic,False,Use raw brand name as search term.
+Flora & Fauna,Flora and Fauna,True,"Use raw brand name as search term. Replace ampersand with ""and""."
+Foot Locker,Foot Locker,False,Use raw brand name as search term.
+Forever New,Forever New,False,Use raw brand name as search term.
+Frank Body,Frank Body,False,Use raw brand name as search term.
+frank green,frank green,False,Use raw brand name as search term.
+Freedom,Freedom Furniture,True,Disambiguate generic word.
+Freshness Fine Foods,Freshness Fine Foods,False,Use raw brand name as search term.
+Freshwater Farm,Freshwater Farm,False,Use raw brand name as search term.
+Fressko,Fressko,False,Use raw brand name as search term.
+Fruits,Fruits Hair,True,Disambiguate generic word.
+FUNDAY,FUNDAY,False,Use raw brand name as search term.
+Garden Basics,Garden Basics,False,Use raw brand name as search term.
+Garnier Fructis,Garnier Fructis,False,Use raw brand name as search term.
+Gazman,Gazman,False,Use raw brand name as search term.
+General Pants Co.,General Pants,True,Remove company suffix.
+Georgiemane,Georgiemane,False,Use raw brand name as search term.
+Gippsland Dairy,Gippsland Dairy,False,Use raw brand name as search term.
+Gloria Jeans,Gloria Jeans,False,Use raw brand name as search term.
+Glow Lab,Glow Lab,False,Use raw brand name as search term.
+Glue Store,Glue Store,False,Use raw brand name as search term.
+Go for Zero,Go for Zero,False,Use raw brand name as search term.
+Golden Wok,Golden Wok,False,Use raw brand name as search term.
+Gorman,Gorman,False,Use raw brand name as search term.
+Go-To,Go-To Skincare,True,Disambiguate from generic phrase.
+Go-to-skincare,Go-To Skincare,True,Normalize and disambiguate brand search.
+Grays,Grays,False,Use raw brand name as search term.
+Grill'd,Grill'd,False,Use raw brand name as search term.
+Groupon,Groupon,False,Use raw brand name as search term.
+Grown Alchemist,Grown Alchemist,False,Use raw brand name as search term.
+Gumtree,Gumtree,False,Use raw brand name as search term.
+Guzman y Gomez,Guzman y Gomez,False,Use raw brand name as search term.
+Hack,Triple J Hack,True,Disambiguate generic word.
+Hallenstein Brothers,Hallenstein Brothers,False,Use raw brand name as search term.
+Harbour Town,Harbour Town,False,Use raw brand name as search term.
+Haribo,Haribo,False,Use raw brand name as search term.
+Harry Brown,Harry Brown,False,Use raw brand name as search term.
+Hart & Soul,Hart and Soul,True,Use common searchable form with written-out ampersand.
+Health Lab,Health Lab,False,Use raw brand name as search term.
+Healthy Life,Healthy Life,False,Use raw brand name as search term.
+Helly Hansen,Helly Hansen,False,Use raw brand name as search term.
+Herbal Essences,Herbal Essences,False,Use raw brand name as search term.
+His Clinic,His Clinic,False,Use raw brand name as search term.
+Hong Kong Dim Sim Kitchen,Hong Kong Dim Sim Kitchen,False,Use raw brand name as search term.
+Hoover,Hoover,False,Use raw brand name as search term.
+House,House Kitchenware,True,Disambiguate generic retailer name.
+Hubbards,Hubbards,False,Use raw brand name as search term.
+Huddle,Huddle,False,Use raw brand name as search term.
+Hungry Jack's,Hungry Jack's,False,Use raw brand name as search term.
+Hydro Flask,Hydro Flask,False,Use raw brand name as search term.
+iHeartRadio,iHeartRadio,False,Use raw brand name as search term.
+Ikea,Ikea,False,Use raw brand name as search term.
+I Love Linen,I Love Linen,False,Use raw brand name as search term.
+Industrie,Industrie,False,Use raw brand name as search term.
+Industry Beans,Industry Beans,False,Use raw brand name as search term.
+Instagram,Instagram,False,Use raw brand name as search term.
+Irrewarra,Irrewarra,False,Use raw brand name as search term.
+Jack London,Jack London,False,Use raw brand name as search term.
+Jamaica Blue,Jamaica Blue,False,Use raw brand name as search term.
+JD Sports,JD Sports,False,Use raw brand name as search term.
+Johnson's,Johnson's,False,Use raw brand name as search term.
+Jordans,Jordans Cereal,True,Disambiguate generic surname/brand.
+Just Cook,Just Cook,False,Use raw brand name as search term.
+Kailis Brothers (KB),Kailis Brothers,True,Remove internal abbreviation.
+Kettle,Kettle,False,Use raw brand name as search term.
+KFC,KFC,False,Use raw brand name as search term.
+Kiehl's,Kiehl's,False,Use raw brand name as search term.
+Kikkoman,Kikkoman,False,Use raw brand name as search term.
+Kitchenware,Kitchenware Australia,True,Disambiguate pure category/generic term.
+Kitchen Warehouse,Kitchen Warehouse,False,Use raw brand name as search term.
+KitKat,KitKat,False,Use raw brand name as search term.
+Kmart,Kmart,False,Use raw brand name as search term.
+Koala,Koala,False,Use raw brand name as search term.
+Koala Eco,Koala Eco,False,Use raw brand name as search term.
+Koba,Koba,False,Use raw brand name as search term.
+Koh,Koh,False,Use raw brand name as search term.
+Kora Organics,Kora Organics,False,Use raw brand name as search term.
+Kärcher,Karcher,True,Use common non-accented search form.
+Krispy Kreme,Krispy Kreme,False,Use raw brand name as search term.
+La Roche-Posay,La Roche-Posay,False,Use raw brand name as search term.
+Lee Kum Kee,Lee Kum Kee,False,Use raw brand name as search term.
+Life Savers,Life Savers,False,Use raw brand name as search term.
+Lilydale,Lilydale,False,Use raw brand name as search term.
+Lindt,Lindt,False,Use raw brand name as search term.
+Liquorland,Liquorland,False,Use raw brand name as search term.
+Liquor Legends,Liquor Legends,False,Use raw brand name as search term.
+LiSTNR,LiSTNR,False,Use raw brand name as search term.
+Little Eco Shop,Little Eco Shop,False,Use raw brand name as search term.
+LoBros,LoBros,False,Use raw brand name as search term.
+Lounge Lovers,Lounge Lovers,False,Use raw brand name as search term.
+Lucent Globe,Lucent Globe,False,Use raw brand name as search term.
+Lucky Kitchen,Lucky Kitchen,False,Use raw brand name as search term.
+Macro,Macro,False,Use raw brand name as search term.
+Mad Mex,Mad Mex,False,Use raw brand name as search term.
+Maggi,Maggi,False,Use raw brand name as search term.
+Maltesers,Maltesers,False,Use raw brand name as search term.
+Mamamia,Mamamia,False,Use raw brand name as search term.
+Manscaped,Manscaped,False,Use raw brand name as search term.
+Marcs,Marcs,False,Use raw brand name as search term.
+"Margaret River Region, Western Australia",Margaret River,True,Remove formal region/state wording.
+Marion's Kitchen,Marion's Kitchen,False,Use raw brand name as search term.
+MasterFoods,MasterFoods,False,Use raw brand name as search term.
+McCormick,McCormick,False,Use raw brand name as search term.
+McDonalds,McDonalds,False,Use raw brand name as search term.
+MCoBeauty,MCoBeauty,False,Use raw brand name as search term.
+Mecca,Mecca,False,Use raw brand name as search term.
+Mecca Cosmetica,Mecca Cosmetica,False,Use raw brand name as search term.
+Men's Health Clinic,Men's Health Clinic,False,Use raw brand name as search term.
+Mingle,Mingle Seasoning,True,Disambiguate generic word.
+Minimax,Minimax,False,Use raw brand name as search term.
+M.J. Bale,MJ Bale,True,Use common search form.
+M&M's,M&M's,False,Use raw brand name as search term.
+MONDAY,Monday Hair,True,Disambiguate from weekday searches.
+Morning Sun,Morning Sun,False,Use raw brand name as search term.
+Mosh,Mosh,False,Use raw brand name as search term.
+Mr Chen's,Mr Chen's,False,Use raw brand name as search term.
+Myer,Myer,False,Use raw brand name as search term.
+My Soda,My Soda,False,Use raw brand name as search term.
+Naked Life,Naked Life,False,Use raw brand name as search term.
+Nakula,Nakula,False,Use raw brand name as search term.
+Nestlé,Nestle,True,Use common non-accented search form.
+Neutrog,Neutrog,False,Use raw brand name as search term.
+Nexba,Nexba,False,Use raw brand name as search term.
+Nick Scali,Nick Scali,False,Use raw brand name as search term.
+Nine,Nine News,True,Disambiguate media brand search.
+Noa,Noa,False,Use raw brand name as search term.
+"Noosa, Queensland",Noosa,True,Remove state qualifier.
+Norco,Norco,False,Use raw brand name as search term.
+Nourished Life,Nourished Life,False,Use raw brand name as search term.
+NRMA,NRMA,False,Use raw brand name as search term.
+Obento,Obento,False,Use raw brand name as search term.
+OC Naturals,OC Naturals,False,Use raw brand name as search term.
+OGX,OGX,False,Use raw brand name as search term.
+Old El Paso,Old El Paso,False,Use raw brand name as search term.
+Old Gold,Old Gold,False,Use raw brand name as search term.
+Olina's Bakehouse,Olina's Bakehouse,False,Use raw brand name as search term.
+OMO,OMO,False,Use raw brand name as search term.
+ONA Coffee,ONA Coffee,False,Use raw brand name as search term.
+Oporto,Oporto,False,Use raw brand name as search term.
+Oreo,Oreo,False,Use raw brand name as search term.
+Organic Choice,Organic Choice,False,Use raw brand name as search term.
+Owala,Owala,False,Use raw brand name as search term.
+Oxford,Oxford Shop,True,Disambiguate generic word.
+Ozsale,Ozsale,False,Use raw brand name as search term.
+Pablo & Rusty's,Pablo and Rusty's,True,"Use raw brand name as search term. Replace ampersand with ""and""."
+Paddy Pallin,Paddy Pallin,False,Use raw brand name as search term.
+Padre Coffee,Padre Coffee,False,Use raw brand name as search term.
+Palmolive,Palmolive,False,Use raw brand name as search term.
+Pandaroo,Pandaroo,False,Use raw brand name as search term.
+Pascall,Pascall,False,Use raw brand name as search term.
+Paula's Choice,Paula's Choice,False,Use raw brand name as search term.
+Pauls,Pauls,False,Use raw brand name as search term.
+Pedestrian,Pedestrian,False,Use raw brand name as search term.
+Peter Jackson,Peter Jackson,False,Use raw brand name as search term.
+Peter's of Kensington,Peter's of Kensington,False,Use raw brand name as search term.
+Pillow Talk,Pillow Talk,False,Use raw brand name as search term.
+Pilot,Pilot,False,Use raw brand name as search term.
+Pine O Cleen,Pine O Cleen,False,Use raw brand name as search term.
+Pinterest,Pinterest,False,Use raw brand name as search term.
+Pleasant State,Pleasant State,False,Use raw brand name as search term.
+Pods,Pods,False,Use raw brand name as search term.
+Politix,Politix,False,Use raw brand name as search term.
+"Port Douglas, Queensland",Port Douglas,True,Remove state qualifier.
+Portmans,Portmans,False,Use raw brand name as search term.
+PowerFeed,PowerFeed,False,Use raw brand name as search term.
+Proper Crisps,Proper Crisps,False,Use raw brand name as search term.
+Proud Mary's,Proud Mary's,False,Use raw brand name as search term.
+PURA,PURA,False,Use raw brand name as search term.
+Pure Delish,Pure Delish,False,Use raw brand name as search term.
+PUSHAS,PUSHAS,False,Use raw brand name as search term.
+QR8 Mediskin,QR8 Mediskin,False,Use raw brand name as search term.
+RACQ,RACQ,False,Use raw brand name as search term.
+Radiant,Radiant,False,Use raw brand name as search term.
+Rationale,Rationale,False,Use raw brand name as search term.
+RedBalloon,RedBalloon,False,Use raw brand name as search term.
+Reddit,Reddit,False,Use raw brand name as search term.
+RedNote,RedNote,False,Use raw brand name as search term.
+Red Rock Deli,Red Rock Deli,False,Use raw brand name as search term.
+Red Rooster,Red Rooster,False,Use raw brand name as search term.
+Remedy,Remedy,False,Use raw brand name as search term.
+Ren Skincare,Ren Skincare,False,Use raw brand name as search term.
+Ārepa,Arepa,True,Use common non-accented search form.
+Replens,Replens,False,Use raw brand name as search term.
+Review,Review Clothing,True,Disambiguate generic word.
+Revolution,Revolution,False,Use raw brand name as search term.
+Richgro,Richgro,False,Use raw brand name as search term.
+Ritz,Ritz,False,Use raw brand name as search term.
+R.M.Williams,RM Williams,True,Use common search form.
+Rodd & Gunn,Rodd and Gunn,True,"Use raw brand name as search term. Replace ampersand with ""and""."
+Roll'd,Roll'd,False,Use raw brand name as search term.
+Roll’d,Roll'd,True,Normalize curly apostrophe.
+ROLLiN' Insurance,ROLLiN' Insurance,False,Use raw brand name as search term.
+Rosemary Health,Rosemary Health,False,Use raw brand name as search term.
+Rumble Coffee Roasters,Rumble Coffee Roasters,False,Use raw brand name as search term.
+Sakata,Sakata,False,Use raw brand name as search term.
+Salvos Stores,Salvos Stores,False,Use raw brand name as search term.
+Sample Coffee,Sample Coffee,False,Use raw brand name as search term.
+Schnitz,Schnitz,False,Use raw brand name as search term.
+Schwartz Media,Schwartz Media,False,Use raw brand name as search term.
+Scotts,Scotts,False,Use raw brand name as search term.
+Seasol,Seasol,False,Use raw brand name as search term.
+Seed Heritage,Seed Heritage,False,Use raw brand name as search term.
+Seven Miles,Seven Miles,False,Use raw brand name as search term.
+Shameless Media,Shameless Media,False,Use raw brand name as search term.
+Shark,Shark,False,Use raw brand name as search term.
+Sheet Society,Sheet Society,False,Use raw brand name as search term.
+Sheridan,Sheridan,False,Use raw brand name as search term.
+Shine,Shine,False,Use raw brand name as search term.
+Shop Naturally,Shop Naturally,False,Use raw brand name as search term.
+Simple Online Doctor,Simple Online Doctor,False,Use raw brand name as search term.
+Single O,Single O,False,Use raw brand name as search term.
+SipnSave,SipnSave,False,Use raw brand name as search term.
+SkinCeuticals,SkinCeuticals,False,Use raw brand name as search term.
+Skipper (formerly Tirtyl),Skipper,True,Use the current brand name as the search term.
+Skittles,Skittles,False,Use raw brand name as search term.
+Sleeping Duck,Sleeping Duck,False,Use raw brand name as search term.
+SleepMaker,SleepMaker,False,Use raw brand name as search term.
+Sleepyhead,Sleepyhead,False,Use raw brand name as search term.
+Smash,Smash,False,Use raw brand name as search term.
+Smith's,Smith's,False,Use raw brand name as search term.
+Snacka Changi,Snacka Changi,False,Use raw brand name as search term.
+Snapchat,Snapchat,False,Use raw brand name as search term.
+Snooze,Snooze,False,Use raw brand name as search term.
+Soap & Glory,Soap and Glory,True,"Use raw brand name as search term. Replace ampersand with ""and""."
+Software,Software Skincare,True,Disambiguate from software searches.
+Sol de Janeiro,Sol de Janeiro,False,Use raw brand name as search term.
+Sonoma Bakery,Sonoma Bakery,False,Use raw brand name as search term.
+SORTED.,Sorted Drinks,True,Remove punctuation and disambiguate beverage brand.
+Soul Origin,Soul Origin,False,Use raw brand name as search term.
+SoundCloud,SoundCloud,False,Use raw brand name as search term.
+Sour Patch,Sour Patch,False,Use raw brand name as search term.
+Spotify,Spotify,False,Use raw brand name as search term.
+Stagger,Stagger,False,Use raw brand name as search term.
+ST. ALI,St Ali,True,Use common search form.
+Stanley,Stanley,False,Use raw brand name as search term.
+Starbucks,Starbucks,False,Use raw brand name as search term.
+Stateside Sports,Stateside Sports,False,Use raw brand name as search term.
+Subway,Subway,False,Use raw brand name as search term.
+Sukin,Sukin,False,Use raw brand name as search term.
+Summer’s Eve,Summer's Eve,True,Normalize curly apostrophe.
+Suncorp,Suncorp,False,Use raw brand name as search term.
+Sundae Body,Sundae Body,False,Use raw brand name as search term.
+Sunsilk,Sunsilk,False,Use raw brand name as search term.
+Suntory Boss Coffee,Suntory Boss Coffee,False,Use raw brand name as search term.
+Superdry,Superdry,False,Use raw brand name as search term.
+Surf Dive 'n Ski,Surf Dive 'n Ski,False,Use raw brand name as search term.
+Swanndri,Swanndri,False,Use raw brand name as search term.
+SXM Podcasts,SXM Podcasts,False,Use raw brand name as search term.
+Taco Bell,Taco Bell,False,Use raw brand name as search term.
+Tamar Valley,Tamar Valley,False,Use raw brand name as search term.
+Target,Target,False,Use raw brand name as search term.
+Tarocash,Tarocash,False,Use raw brand name as search term.
+Tasmania,Tasmania,False,Use raw brand name as search term.
+tbh Skincare,tbh Skincare,False,Use raw brand name as search term.
+Temple & Webster,Temple and Webster,True,"Use raw brand name as search term. Replace ampersand with ""and""."
+Thanks To Nature,Thanks To Nature,False,Use raw brand name as search term.
+Thankyou,Thankyou,False,Use raw brand name as search term.
+The Archive Place,The Archive Place,False,Use raw brand name as search term.
+The Body Shop,The Body Shop,False,Use raw brand name as search term.
+The Bottle-O,The Bottle-O,False,Use raw brand name as search term.
+The Coffee Club,The Coffee Club,False,Use raw brand name as search term.
+The Daily Aus,The Daily Aus,False,Use raw brand name as search term.
+The DOM,The DOM,False,Use raw brand name as search term.
+The Guardian,The Guardian,False,Use raw brand name as search term.
+The Hairy Pill,The Hairy Pill,False,Use raw brand name as search term.
+The Iconic,The Iconic,False,Use raw brand name as search term.
+The Inkey List,The Inkey List,False,Use raw brand name as search term.
+The Natural Confectionery Co.,Natural Confectionery Company,True,Use common consumer search phrase.
+The Ordinary,The Ordinary,False,Use raw brand name as search term.
+THE OUTNET,THE OUTNET,False,Use raw brand name as search term.
+The Secret Skincare,The Secret Skincare,False,Use raw brand name as search term.
+Thirstycamel,Thirstycamel,False,Use raw brand name as search term.
+Thomas Cook,Thomas Cook,False,Use raw brand name as search term.
+Threads,Threads,False,Use raw brand name as search term.
+TikTok,TikTok,False,Use raw brand name as search term.
+Tineco,Tineco,False,Use raw brand name as search term.
+Toblerone,Toblerone,False,Use raw brand name as search term.
+Toby's Estate,Toby's Estate,False,Use raw brand name as search term.
+Tommi,Tommi,False,Use raw brand name as search term.
+Tony's Chocolonely,Tony's Chocolonely,False,Use raw brand name as search term.
+Tradingpost,Tradingpost,False,Use raw brand name as search term.
+Twitch,Twitch,False,Use raw brand name as search term.
+Twitter,Twitter,False,Use raw brand name as search term.
+Tyrells,Tyrells,False,Use raw brand name as search term.
+Ultimate,Ultimate Yoghurt,True,Disambiguate generic word.
+Ultra Violette,Ultra Violette,False,Use raw brand name as search term.
+Uncle Tobys,Uncle Tobys,False,Use raw brand name as search term.
+Undo This Mess,Undo This Mess,False,Use raw brand name as search term.
+Urban Eats,Urban Eats,False,Use raw brand name as search term.
+Urban Wear,Urban Wear,False,Use raw brand name as search term.
+Vaalia,Vaalia,False,Use raw brand name as search term.
+Vagisil,Vagisil,False,Use raw brand name as search term.
+Vax,Vax,False,Use raw brand name as search term.
+Veneziano Coffee Roasters,Veneziano Coffee Roasters,False,Use raw brand name as search term.
+Veronika Maine,Veronika Maine,False,Use raw brand name as search term.
+Victoria's Basement,Victoria's Basement,False,Use raw brand name as search term.
+Visit Noosa,Visit Noosa,False,Use raw brand name as search term.
+Vitasoy,Vitasoy,False,Use raw brand name as search term.
+Vittoria Coffee,Vittoria Coffee,False,Use raw brand name as search term.
+Vush,Vush,False,Use raw brand name as search term.
+Waterdrop,Waterdrop,False,Use raw brand name as search term.
+Well Naturally,Well Naturally,False,Use raw brand name as search term.
+West Elm,West Elm,False,Use raw brand name as search term.
+Westfield,Westfield,False,Use raw brand name as search term.
+White King,White King,False,Use raw brand name as search term.
+Whittaker's,Whittaker's,False,Use raw brand name as search term.
+Witchery,Witchery,False,Use raw brand name as search term.
+Wondery,Wondery,False,Use raw brand name as search term.
+Woolite,Woolite,False,Use raw brand name as search term.
+X,X,False,Use raw brand name as search term.
+Yakult,Yakult,False,Use raw brand name as search term.
+Yates,Yates,False,Use raw brand name as search term.
+yd.,yd,True,Remove trailing punctuation.
+Yeti,Yeti,False,Use raw brand name as search term.
+YoPro,YoPro,False,Use raw brand name as search term.
+Youi,Youi,False,Use raw brand name as search term.
+YouTube,YouTube,False,Use raw brand name as search term.
+Zambrero,Zambrero,False,Use raw brand name as search term.
+Zarraffa's,Zarraffa's,False,Use raw brand name as search term.
+Zero Co,Zero Co,False,Use raw brand name as search term.
+Zymil,Zymil,False,Use raw brand name as search term.

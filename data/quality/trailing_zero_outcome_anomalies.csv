@@ -1,0 +1,4 @@
+category_name,brand_name,zero_tail_start_month,last_nonzero_month_before_zero_tail,last_month,zero_tail_months,prompted_awareness_before_zero_tail,matches_trailing_pattern,prompted_awareness_before_zero_tail_threshold
+Holiday Destinations,Visit Noosa,2023-10-01,2023-09-01,2025-03-01,18,0.49979122226999995,TRUE,0.1
+Skincare (Female Only),Aesop,2024-03-01,2024-02-01,2025-03-01,13,0.4854748406240001,TRUE,0.1
+Skincare (Female Only),endota,2024-03-01,2024-02-01,2025-03-01,13,0.38336785441,TRUE,0.1
