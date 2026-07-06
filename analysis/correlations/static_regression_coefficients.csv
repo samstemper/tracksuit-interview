@@ -1,0 +1,7 @@
+std_question,outcome_label,estimate,std_error,statistic,p_value,n,n_clusters,analysis,window_start,window_end,label
+CONSIDERATION,Consideration,0.08364415580658294,0.006564118788495847,12.7426328653857,3.592237567538005e-17,432,50,static_six_month_average,2024-10-01,2025-03-01,"b = 0.084***
+(0.007)"
+PREFERENCE,Preference,0.042350622098022074,0.003989597661501461,10.615261410115142,2.6722354772180174e-14,432,50,static_six_month_average,2024-10-01,2025-03-01,"b = 0.042***
+(0.004)"
+PROMPTED_AWARENESS,Prompted awareness,0.1105422574909952,0.007956673512027595,13.893024179501085,1.280070172997373e-18,432,50,static_six_month_average,2024-10-01,2025-03-01,"b = 0.111***
+(0.008)"

@@ -1,0 +1,51 @@
+raw_category_name,bridge_brand,bridge_search_term,bridge_sort_key,n_brands,selection_rule,calibration_min_interest,calibration_median_interest,calibration_mean_interest,calibration_n_observations,calibration_n_request_chunks
+Asian Foods & Condiments,AYAM,AYAM,ayam,16,highest minimum monthly interest in calibration pull,30.0,41.0,42.15506329113924,316,4
+Audio Content,YouTube,YouTube,youtube,12,highest minimum monthly interest in calibration pull,64.0,76.0,76.36708860759494,237,3
+Body Care,Dove,Dove,dove,13,highest minimum monthly interest in calibration pull,43.0,59.0,62.59493670886076,237,3
+Breakfast or Health Foods,Uncle Tobys,Uncle Tobys,uncletobys,12,highest minimum monthly interest in calibration pull,33.0,60.0,59.32911392405063,237,3
+Cafes,Starbucks,Starbucks,starbucks,7,highest minimum monthly interest in calibration pull,42.0,68.0,69.30379746835443,158,2
+Car Insurance,Suncorp,Suncorp,suncorp,10,highest minimum monthly interest in calibration pull,53.0,74.0,75.68776371308017,237,3
+"Chips, Crisps, Crackers",Kettle,Kettle,kettle,7,highest minimum monthly interest in calibration pull,40.0,65.0,65.9367088607595,158,2
+Chocolate,Cadbury,Cadbury,cadbury,7,highest minimum monthly interest in calibration pull,26.0,39.0,42.86075949367088,158,2
+Chocolate & Confectionery,Cadbury,Cadbury,cadbury,7,highest minimum monthly interest in calibration pull,26.0,39.0,42.848101265822784,158,2
+Chocolate bars and blocks,Cadbury,Cadbury,cadbury,9,highest minimum monthly interest in calibration pull,26.0,39.0,42.848101265822784,158,2
+Chocolate confectionery,Pods,Pods,pods,8,highest minimum monthly interest in calibration pull,61.0,76.0,76.63291139240506,158,2
+Coffee,Campos,Campos,campos,18,highest minimum monthly interest in calibration pull,44.0,66.0,66.6379746835443,395,5
+"Coupons, Discounts and Vouchers",Groupon,Groupon,groupon,6,highest minimum monthly interest in calibration pull,11.0,21.0,25.164556962025316,158,2
+"Crumbs, Coatings and Sauces",Maggi,Maggi,maggi,6,highest minimum monthly interest in calibration pull,49.0,67.0,67.74683544303798,158,2
+Department Stores,Kmart,Kmart,kmart,6,highest minimum monthly interest in calibration pull,54.0,68.0,70.75316455696202,158,2
+Eco Products,Adore,Adore Beauty,adore,6,highest minimum monthly interest in calibration pull,42.0,67.0,67.90506329113924,158,2
+Fast Food,KFC,KFC,kfc,15,highest minimum monthly interest in calibration pull,61.0,73.0,73.9113924050633,316,4
+Female Fashion,Country Road,Country Road,countryroad,11,highest minimum monthly interest in calibration pull,41.0,62.0,64.44303797468355,237,3
+Female Skincare,Rationale,Rationale,rationale,8,highest minimum monthly interest in calibration pull,37.0,66.0,67.74683544303798,158,2
+Feminine Hygiene Products (Female Only),Canesten,Canesten,canesten,7,highest minimum monthly interest in calibration pull,72.0,85.0,85.79746835443038,158,2
+Floor Cleaning Appliances,Shark,Shark,shark,7,highest minimum monthly interest in calibration pull,32.0,43.0,46.65822784810127,158,2
+Fresh Meat & Poultry,Lilydale,Lilydale,lilydale,6,highest minimum monthly interest in calibration pull,55.0,77.0,78.50632911392405,158,2
+Fresh Milk (Dairy),Pauls,Pauls,pauls,7,highest minimum monthly interest in calibration pull,61.0,74.0,75.15189873417721,158,2
+Furniture & Homeware,Ikea,Ikea,ikea,11,highest minimum monthly interest in calibration pull,49.0,65.0,67.79746835443038,237,3
+Garden Care,Yates,Yates,yates,9,highest minimum monthly interest in calibration pull,51.0,65.5,66.67721518987342,158,2
+Haircare,Sukin,Sukin,sukin,14,highest minimum monthly interest in calibration pull,43.0,58.0,59.44303797468354,316,4
+Health & Beauty Retailers,Chemist Warehouse,Chemist Warehouse,chemistwarehouse,6,highest minimum monthly interest in calibration pull,41.0,61.0,60.58227848101266,158,2
+Healthy Beverages,Bundaberg,Bundaberg,bundaberg,8,highest minimum monthly interest in calibration pull,53.0,72.0,72.5632911392405,158,2
+Holiday Destinations,Tasmania,Tasmania,tasmania,7,highest minimum monthly interest in calibration pull,50.0,63.0,63.46835443037975,158,2
+Homeware,Koala,Koala,koala,12,highest minimum monthly interest in calibration pull,38.0,48.0,50.25316455696203,237,3
+Household Cleaners (Indoor),White King,White King,whiteking,17,highest minimum monthly interest in current completed pull,8.0,42.5,41.594937,316,4
+Kitchenware Retailers,Myer,Myer,myer,8,highest minimum monthly interest in calibration pull,36.0,49.0,53.10126582278481,158,2
+Laundry Care,Fab,Fab,fab,14,highest minimum monthly interest in calibration pull,55.0,79.5,79.57594936708861,316,4
+Liquor Retailer,BWS,BWS,bws,11,highest minimum monthly interest in calibration pull,32.0,44.0,47.037974683544306,237,3
+"Mattresses, beds, and pillows",Ikea,Ikea,ikea,10,highest minimum monthly interest in calibration pull,53.0,64.0,67.53164556962025,237,3
+Men's Clothing (Male Only),Cotton On,Cotton On,cottonon,12,highest minimum monthly interest in calibration pull,48.0,61.0,64.0886075949367,237,3
+Men's Online Health Providers,Doctors (e.g. GP),GP,doctorseggp,13,highest minimum monthly interest in calibration pull,36.0,60.0,60.029535864978904,237,3
+News or Media Sources,Nine,Nine News,nine,7,highest minimum monthly interest in calibration pull,19.0,43.0,48.55696202531646,158,2
+Online Market Places,Amazon,Amazon,amazon,8,highest minimum monthly interest in calibration pull,44.0,70.0,69.15822784810126,158,2
+Online Outlet Retailer,David Jones,David Jones,davidjones,6,highest minimum monthly interest in calibration pull,27.0,50.0,52.16455696202531,158,2
+Outdoor Apparel,Country Road,Country Road,countryroad,12,highest minimum monthly interest in calibration pull,41.0,62.0,64.43459915611814,237,3
+Packaged Snacks,Cadbury,Cadbury,cadbury,10,highest minimum monthly interest in calibration pull,26.0,39.0,42.848101265822784,237,3
+Retail Establishments,Myer,Myer,myer,8,highest minimum monthly interest in calibration pull,36.0,49.0,53.11392405063291,158,2
+Reusable Bottles,Smash,Smash,smash,9,highest minimum monthly interest in calibration pull,30.0,41.0,40.65822784810127,158,2
+Skincare,Avène,Avene,avene,9,highest minimum monthly interest in current completed pull,7.0,38.5,38.626582,158,2
+Skincare (Female Only),Mecca,Mecca,mecca,28,highest minimum monthly interest in calibration pull,29.0,51.0,51.27124773960217,553,7
+Social Media Platforms,X,X,x,12,highest minimum monthly interest in current completed pull,19.0,57.0,53.291139,237,3
+Streetwear,JD Sports,JD Sports,jdsports,7,highest minimum monthly interest in calibration pull,30.0,58.0,59.46835443037975,158,2
+Sugar confectionery,Allens,Allens,allens,12,highest minimum monthly interest in calibration pull,37.0,55.0,55.177215189873415,237,3
+Yoghurt,Yakult,Yakult,yakult,16,highest minimum monthly interest in calibration pull,19.0,60.0,58.85126582278481,316,4

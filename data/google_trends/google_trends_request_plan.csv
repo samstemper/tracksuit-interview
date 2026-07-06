@@ -1,0 +1,593 @@
+request_id,raw_category_name,bridge_brand,bridge_search_term,chunk_index,term_position,raw_brand_name,term,term_role,timeframe,geo
+cat_01__asian_foods_condiments__chunk_01,Asian Foods & Condiments,AYAM,AYAM,1,0,AYAM,AYAM,bridge,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_01,Asian Foods & Condiments,AYAM,AYAM,1,1,Bibigo,Bibigo,brand,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_01,Asian Foods & Condiments,AYAM,AYAM,1,2,Chang's,Chang's,brand,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_01,Asian Foods & Condiments,AYAM,AYAM,1,3,Golden Wok,Golden Wok,brand,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_01,Asian Foods & Condiments,AYAM,AYAM,1,4,Hong Kong Dim Sim Kitchen,Hong Kong Dim Sim Kitchen,brand,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_02,Asian Foods & Condiments,AYAM,AYAM,2,0,AYAM,AYAM,bridge,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_02,Asian Foods & Condiments,AYAM,AYAM,2,1,Just Cook,Just Cook,brand,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_02,Asian Foods & Condiments,AYAM,AYAM,2,2,Kailis Brothers (KB),Kailis Brothers,brand,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_02,Asian Foods & Condiments,AYAM,AYAM,2,3,Kikkoman,Kikkoman,brand,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_02,Asian Foods & Condiments,AYAM,AYAM,2,4,Lee Kum Kee,Lee Kum Kee,brand,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_03,Asian Foods & Condiments,AYAM,AYAM,3,0,AYAM,AYAM,bridge,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_03,Asian Foods & Condiments,AYAM,AYAM,3,1,Lucky Kitchen,Lucky Kitchen,brand,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_03,Asian Foods & Condiments,AYAM,AYAM,3,2,Marion's Kitchen,Marion's Kitchen,brand,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_03,Asian Foods & Condiments,AYAM,AYAM,3,3,Mr Chen's,Mr Chen's,brand,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_03,Asian Foods & Condiments,AYAM,AYAM,3,4,Obento,Obento,brand,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_04,Asian Foods & Condiments,AYAM,AYAM,4,0,AYAM,AYAM,bridge,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_04,Asian Foods & Condiments,AYAM,AYAM,4,1,Pandaroo,Pandaroo,brand,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_04,Asian Foods & Condiments,AYAM,AYAM,4,2,Roll’d,Roll'd,brand,2020-01-01 2026-07-05,AU
+cat_01__asian_foods_condiments__chunk_04,Asian Foods & Condiments,AYAM,AYAM,4,3,Urban Eats,Urban Eats,brand,2020-01-01 2026-07-05,AU
+cat_02__audio_content__chunk_01,Audio Content,YouTube,YouTube,1,0,YouTube,YouTube,bridge,2020-01-01 2026-07-05,AU
+cat_02__audio_content__chunk_01,Audio Content,YouTube,YouTube,1,1,ABC Listen,ABC Listen,brand,2020-01-01 2026-07-05,AU
+cat_02__audio_content__chunk_01,Audio Content,YouTube,YouTube,1,2,Apple Music,Apple Music,brand,2020-01-01 2026-07-05,AU
+cat_02__audio_content__chunk_01,Audio Content,YouTube,YouTube,1,3,Audible,Audible,brand,2020-01-01 2026-07-05,AU
+cat_02__audio_content__chunk_01,Audio Content,YouTube,YouTube,1,4,iHeartRadio,iHeartRadio,brand,2020-01-01 2026-07-05,AU
+cat_02__audio_content__chunk_02,Audio Content,YouTube,YouTube,2,0,YouTube,YouTube,bridge,2020-01-01 2026-07-05,AU
+cat_02__audio_content__chunk_02,Audio Content,YouTube,YouTube,2,1,LiSTNR,LiSTNR,brand,2020-01-01 2026-07-05,AU
+cat_02__audio_content__chunk_02,Audio Content,YouTube,YouTube,2,2,Mamamia,Mamamia,brand,2020-01-01 2026-07-05,AU
+cat_02__audio_content__chunk_02,Audio Content,YouTube,YouTube,2,3,Schwartz Media,Schwartz Media,brand,2020-01-01 2026-07-05,AU
+cat_02__audio_content__chunk_02,Audio Content,YouTube,YouTube,2,4,SoundCloud,SoundCloud,brand,2020-01-01 2026-07-05,AU
+cat_02__audio_content__chunk_03,Audio Content,YouTube,YouTube,3,0,YouTube,YouTube,bridge,2020-01-01 2026-07-05,AU
+cat_02__audio_content__chunk_03,Audio Content,YouTube,YouTube,3,1,Spotify,Spotify,brand,2020-01-01 2026-07-05,AU
+cat_02__audio_content__chunk_03,Audio Content,YouTube,YouTube,3,2,SXM Podcasts,SXM Podcasts,brand,2020-01-01 2026-07-05,AU
+cat_02__audio_content__chunk_03,Audio Content,YouTube,YouTube,3,3,Wondery,Wondery,brand,2020-01-01 2026-07-05,AU
+cat_03__body_care__chunk_01,Body Care,Dove,Dove,1,0,Dove,Dove,bridge,2020-01-01 2026-07-05,AU
+cat_03__body_care__chunk_01,Body Care,Dove,Dove,1,1,Beach Road Naturals,Beach Road Naturals,brand,2020-01-01 2026-07-05,AU
+cat_03__body_care__chunk_01,Body Care,Dove,Dove,1,2,Bosisto's,Bosisto's,brand,2020-01-01 2026-07-05,AU
+cat_03__body_care__chunk_01,Body Care,Dove,Dove,1,3,Epzen,Epzen,brand,2020-01-01 2026-07-05,AU
+cat_03__body_care__chunk_01,Body Care,Dove,Dove,1,4,Freshwater Farm,Freshwater Farm,brand,2020-01-01 2026-07-05,AU
+cat_03__body_care__chunk_02,Body Care,Dove,Dove,2,0,Dove,Dove,bridge,2020-01-01 2026-07-05,AU
+cat_03__body_care__chunk_02,Body Care,Dove,Dove,2,1,Glow Lab,Glow Lab,brand,2020-01-01 2026-07-05,AU
+cat_03__body_care__chunk_02,Body Care,Dove,Dove,2,2,Johnson's,Johnson's,brand,2020-01-01 2026-07-05,AU
+cat_03__body_care__chunk_02,Body Care,Dove,Dove,2,3,My Soda,My Soda,brand,2020-01-01 2026-07-05,AU
+cat_03__body_care__chunk_02,Body Care,Dove,Dove,2,4,OC Naturals,OC Naturals,brand,2020-01-01 2026-07-05,AU
+cat_03__body_care__chunk_03,Body Care,Dove,Dove,3,0,Dove,Dove,bridge,2020-01-01 2026-07-05,AU
+cat_03__body_care__chunk_03,Body Care,Dove,Dove,3,1,Palmolive,Palmolive,brand,2020-01-01 2026-07-05,AU
+cat_03__body_care__chunk_03,Body Care,Dove,Dove,3,2,Sukin,Sukin,brand,2020-01-01 2026-07-05,AU
+cat_03__body_care__chunk_03,Body Care,Dove,Dove,3,3,Sundae Body,Sundae Body,brand,2020-01-01 2026-07-05,AU
+cat_03__body_care__chunk_03,Body Care,Dove,Dove,3,4,Thankyou,Thankyou,brand,2020-01-01 2026-07-05,AU
+cat_04__breakfast_or_health_foods__chunk_01,Breakfast or Health Foods,Uncle Tobys,Uncle Tobys,1,0,Uncle Tobys,Uncle Tobys,bridge,2020-01-01 2026-07-05,AU
+cat_04__breakfast_or_health_foods__chunk_01,Breakfast or Health Foods,Uncle Tobys,Uncle Tobys,1,1,Blue Frog Breakfast,Blue Frog Breakfast,brand,2020-01-01 2026-07-05,AU
+cat_04__breakfast_or_health_foods__chunk_01,Breakfast or Health Foods,Uncle Tobys,Uncle Tobys,1,2,Brookfarm,Brookfarm,brand,2020-01-01 2026-07-05,AU
+cat_04__breakfast_or_health_foods__chunk_01,Breakfast or Health Foods,Uncle Tobys,Uncle Tobys,1,3,Carman's,Carman's,brand,2020-01-01 2026-07-05,AU
+cat_04__breakfast_or_health_foods__chunk_01,Breakfast or Health Foods,Uncle Tobys,Uncle Tobys,1,4,Farmer Jo,Farmer Jo,brand,2020-01-01 2026-07-05,AU
+cat_04__breakfast_or_health_foods__chunk_02,Breakfast or Health Foods,Uncle Tobys,Uncle Tobys,2,0,Uncle Tobys,Uncle Tobys,bridge,2020-01-01 2026-07-05,AU
+cat_04__breakfast_or_health_foods__chunk_02,Breakfast or Health Foods,Uncle Tobys,Uncle Tobys,2,1,Freshness Fine Foods,Freshness Fine Foods,brand,2020-01-01 2026-07-05,AU
+cat_04__breakfast_or_health_foods__chunk_02,Breakfast or Health Foods,Uncle Tobys,Uncle Tobys,2,2,Hubbards,Hubbards,brand,2020-01-01 2026-07-05,AU
+cat_04__breakfast_or_health_foods__chunk_02,Breakfast or Health Foods,Uncle Tobys,Uncle Tobys,2,3,Irrewarra,Irrewarra,brand,2020-01-01 2026-07-05,AU
+cat_04__breakfast_or_health_foods__chunk_02,Breakfast or Health Foods,Uncle Tobys,Uncle Tobys,2,4,Jordans,Jordans Cereal,brand,2020-01-01 2026-07-05,AU
+cat_04__breakfast_or_health_foods__chunk_03,Breakfast or Health Foods,Uncle Tobys,Uncle Tobys,3,0,Uncle Tobys,Uncle Tobys,bridge,2020-01-01 2026-07-05,AU
+cat_04__breakfast_or_health_foods__chunk_03,Breakfast or Health Foods,Uncle Tobys,Uncle Tobys,3,1,Morning Sun,Morning Sun,brand,2020-01-01 2026-07-05,AU
+cat_04__breakfast_or_health_foods__chunk_03,Breakfast or Health Foods,Uncle Tobys,Uncle Tobys,3,2,Pure Delish,Pure Delish,brand,2020-01-01 2026-07-05,AU
+cat_04__breakfast_or_health_foods__chunk_03,Breakfast or Health Foods,Uncle Tobys,Uncle Tobys,3,3,Sonoma Bakery,Sonoma Bakery,brand,2020-01-01 2026-07-05,AU
+cat_05__cafes__chunk_01,Cafes,Starbucks,Starbucks,1,0,Starbucks,Starbucks,bridge,2020-01-01 2026-07-05,AU
+cat_05__cafes__chunk_01,Cafes,Starbucks,Starbucks,1,1,Cafe 63,Cafe 63,brand,2020-01-01 2026-07-05,AU
+cat_05__cafes__chunk_01,Cafes,Starbucks,Starbucks,1,2,Gloria Jeans,Gloria Jeans,brand,2020-01-01 2026-07-05,AU
+cat_05__cafes__chunk_01,Cafes,Starbucks,Starbucks,1,3,Jamaica Blue,Jamaica Blue,brand,2020-01-01 2026-07-05,AU
+cat_05__cafes__chunk_01,Cafes,Starbucks,Starbucks,1,4,Krispy Kreme,Krispy Kreme,brand,2020-01-01 2026-07-05,AU
+cat_05__cafes__chunk_02,Cafes,Starbucks,Starbucks,2,0,Starbucks,Starbucks,bridge,2020-01-01 2026-07-05,AU
+cat_05__cafes__chunk_02,Cafes,Starbucks,Starbucks,2,1,The Coffee Club,The Coffee Club,brand,2020-01-01 2026-07-05,AU
+cat_05__cafes__chunk_02,Cafes,Starbucks,Starbucks,2,2,Zarraffa's,Zarraffa's,brand,2020-01-01 2026-07-05,AU
+cat_06__car_insurance__chunk_01,Car Insurance,Suncorp,Suncorp,1,0,Suncorp,Suncorp,bridge,2020-01-01 2026-07-05,AU
+cat_06__car_insurance__chunk_01,Car Insurance,Suncorp,Suncorp,1,1,AAMI,AAMI,brand,2020-01-01 2026-07-05,AU
+cat_06__car_insurance__chunk_01,Car Insurance,Suncorp,Suncorp,1,2,Bingle,Bingle,brand,2020-01-01 2026-07-05,AU
+cat_06__car_insurance__chunk_01,Car Insurance,Suncorp,Suncorp,1,3,Budget Direct,Budget Direct,brand,2020-01-01 2026-07-05,AU
+cat_06__car_insurance__chunk_01,Car Insurance,Suncorp,Suncorp,1,4,Huddle,Huddle,brand,2020-01-01 2026-07-05,AU
+cat_06__car_insurance__chunk_02,Car Insurance,Suncorp,Suncorp,2,0,Suncorp,Suncorp,bridge,2020-01-01 2026-07-05,AU
+cat_06__car_insurance__chunk_02,Car Insurance,Suncorp,Suncorp,2,1,Koba,Koba,brand,2020-01-01 2026-07-05,AU
+cat_06__car_insurance__chunk_02,Car Insurance,Suncorp,Suncorp,2,2,NRMA,NRMA,brand,2020-01-01 2026-07-05,AU
+cat_06__car_insurance__chunk_02,Car Insurance,Suncorp,Suncorp,2,3,RACQ,RACQ,brand,2020-01-01 2026-07-05,AU
+cat_06__car_insurance__chunk_02,Car Insurance,Suncorp,Suncorp,2,4,ROLLiN' Insurance,ROLLiN' Insurance,brand,2020-01-01 2026-07-05,AU
+cat_06__car_insurance__chunk_03,Car Insurance,Suncorp,Suncorp,3,0,Suncorp,Suncorp,bridge,2020-01-01 2026-07-05,AU
+cat_06__car_insurance__chunk_03,Car Insurance,Suncorp,Suncorp,3,1,Youi,Youi,brand,2020-01-01 2026-07-05,AU
+cat_07__chips_crisps_crackers__chunk_01,"Chips, Crisps, Crackers",Kettle,Kettle,1,0,Kettle,Kettle,bridge,2020-01-01 2026-07-05,AU
+cat_07__chips_crisps_crackers__chunk_01,"Chips, Crisps, Crackers",Kettle,Kettle,1,1,Boulder,Boulder,brand,2020-01-01 2026-07-05,AU
+cat_07__chips_crisps_crackers__chunk_01,"Chips, Crisps, Crackers",Kettle,Kettle,1,2,Burts,Burts,brand,2020-01-01 2026-07-05,AU
+cat_07__chips_crisps_crackers__chunk_01,"Chips, Crisps, Crackers",Kettle,Kettle,1,3,Proper Crisps,Proper Crisps,brand,2020-01-01 2026-07-05,AU
+cat_07__chips_crisps_crackers__chunk_01,"Chips, Crisps, Crackers",Kettle,Kettle,1,4,Red Rock Deli,Red Rock Deli,brand,2020-01-01 2026-07-05,AU
+cat_07__chips_crisps_crackers__chunk_02,"Chips, Crisps, Crackers",Kettle,Kettle,2,0,Kettle,Kettle,bridge,2020-01-01 2026-07-05,AU
+cat_07__chips_crisps_crackers__chunk_02,"Chips, Crisps, Crackers",Kettle,Kettle,2,1,Snacka Changi,Snacka Changi,brand,2020-01-01 2026-07-05,AU
+cat_07__chips_crisps_crackers__chunk_02,"Chips, Crisps, Crackers",Kettle,Kettle,2,2,Tyrells,Tyrells,brand,2020-01-01 2026-07-05,AU
+cat_08__chocolate__chunk_01,Chocolate,Cadbury,Cadbury,1,0,Cadbury,Cadbury,bridge,2020-01-01 2026-07-05,AU
+cat_08__chocolate__chunk_01,Chocolate,Cadbury,Cadbury,1,1,Darrell Lea,Darrell Lea,brand,2020-01-01 2026-07-05,AU
+cat_08__chocolate__chunk_01,Chocolate,Cadbury,Cadbury,1,2,Ferrero,Ferrero,brand,2020-01-01 2026-07-05,AU
+cat_08__chocolate__chunk_01,Chocolate,Cadbury,Cadbury,1,3,Lindt,Lindt,brand,2020-01-01 2026-07-05,AU
+cat_08__chocolate__chunk_01,Chocolate,Cadbury,Cadbury,1,4,Nestlé,Nestle,brand,2020-01-01 2026-07-05,AU
+cat_08__chocolate__chunk_02,Chocolate,Cadbury,Cadbury,2,0,Cadbury,Cadbury,bridge,2020-01-01 2026-07-05,AU
+cat_08__chocolate__chunk_02,Chocolate,Cadbury,Cadbury,2,1,Tony's Chocolonely,Tony's Chocolonely,brand,2020-01-01 2026-07-05,AU
+cat_08__chocolate__chunk_02,Chocolate,Cadbury,Cadbury,2,2,Whittaker's,Whittaker's,brand,2020-01-01 2026-07-05,AU
+cat_09__chocolate_confectionery__chunk_01,Chocolate & Confectionery,Cadbury,Cadbury,1,0,Cadbury,Cadbury,bridge,2020-01-01 2026-07-05,AU
+cat_09__chocolate_confectionery__chunk_01,Chocolate & Confectionery,Cadbury,Cadbury,1,1,Allens,Allens,brand,2020-01-01 2026-07-05,AU
+cat_09__chocolate_confectionery__chunk_01,Chocolate & Confectionery,Cadbury,Cadbury,1,2,Boodles,Boodles,brand,2020-01-01 2026-07-05,AU
+cat_09__chocolate_confectionery__chunk_01,Chocolate & Confectionery,Cadbury,Cadbury,1,3,Darrell Lea,Darrell Lea,brand,2020-01-01 2026-07-05,AU
+cat_09__chocolate_confectionery__chunk_01,Chocolate & Confectionery,Cadbury,Cadbury,1,4,KitKat,KitKat,brand,2020-01-01 2026-07-05,AU
+cat_09__chocolate_confectionery__chunk_02,Chocolate & Confectionery,Cadbury,Cadbury,2,0,Cadbury,Cadbury,bridge,2020-01-01 2026-07-05,AU
+cat_09__chocolate_confectionery__chunk_02,Chocolate & Confectionery,Cadbury,Cadbury,2,1,Lindt,Lindt,brand,2020-01-01 2026-07-05,AU
+cat_09__chocolate_confectionery__chunk_02,Chocolate & Confectionery,Cadbury,Cadbury,2,2,The Natural Confectionery Co.,Natural Confectionery Company,brand,2020-01-01 2026-07-05,AU
+cat_10__chocolate_bars_and_blocks__chunk_01,Chocolate bars and blocks,Cadbury,Cadbury,1,0,Cadbury,Cadbury,bridge,2020-01-01 2026-07-05,AU
+cat_10__chocolate_bars_and_blocks__chunk_01,Chocolate bars and blocks,Cadbury,Cadbury,1,1,Darrell Lea,Darrell Lea,brand,2020-01-01 2026-07-05,AU
+cat_10__chocolate_bars_and_blocks__chunk_01,Chocolate bars and blocks,Cadbury,Cadbury,1,2,KitKat,KitKat,brand,2020-01-01 2026-07-05,AU
+cat_10__chocolate_bars_and_blocks__chunk_01,Chocolate bars and blocks,Cadbury,Cadbury,1,3,Life Savers,Life Savers,brand,2020-01-01 2026-07-05,AU
+cat_10__chocolate_bars_and_blocks__chunk_01,Chocolate bars and blocks,Cadbury,Cadbury,1,4,Lindt,Lindt,brand,2020-01-01 2026-07-05,AU
+cat_10__chocolate_bars_and_blocks__chunk_02,Chocolate bars and blocks,Cadbury,Cadbury,2,0,Cadbury,Cadbury,bridge,2020-01-01 2026-07-05,AU
+cat_10__chocolate_bars_and_blocks__chunk_02,Chocolate bars and blocks,Cadbury,Cadbury,2,1,Old Gold,Old Gold,brand,2020-01-01 2026-07-05,AU
+cat_10__chocolate_bars_and_blocks__chunk_02,Chocolate bars and blocks,Cadbury,Cadbury,2,2,Toblerone,Toblerone,brand,2020-01-01 2026-07-05,AU
+cat_10__chocolate_bars_and_blocks__chunk_02,Chocolate bars and blocks,Cadbury,Cadbury,2,3,Tony's Chocolonely,Tony's Chocolonely,brand,2020-01-01 2026-07-05,AU
+cat_10__chocolate_bars_and_blocks__chunk_02,Chocolate bars and blocks,Cadbury,Cadbury,2,4,Whittaker's,Whittaker's,brand,2020-01-01 2026-07-05,AU
+cat_11__chocolate_confectionery__chunk_01,Chocolate confectionery,Pods,Pods,1,0,Pods,Pods,bridge,2020-01-01 2026-07-05,AU
+cat_11__chocolate_confectionery__chunk_01,Chocolate confectionery,Pods,Pods,1,1,Allens,Allens,brand,2020-01-01 2026-07-05,AU
+cat_11__chocolate_confectionery__chunk_01,Chocolate confectionery,Pods,Pods,1,2,Cadbury,Cadbury,brand,2020-01-01 2026-07-05,AU
+cat_11__chocolate_confectionery__chunk_01,Chocolate confectionery,Pods,Pods,1,3,Darrell Lea Balls,Darrell Lea Balls,brand,2020-01-01 2026-07-05,AU
+cat_11__chocolate_confectionery__chunk_01,Chocolate confectionery,Pods,Pods,1,4,Darrell Lea Bullets,Darrell Lea Bullets,brand,2020-01-01 2026-07-05,AU
+cat_11__chocolate_confectionery__chunk_02,Chocolate confectionery,Pods,Pods,2,0,Pods,Pods,bridge,2020-01-01 2026-07-05,AU
+cat_11__chocolate_confectionery__chunk_02,Chocolate confectionery,Pods,Pods,2,1,Darrell Lea Twists,Darrell Lea Twists,brand,2020-01-01 2026-07-05,AU
+cat_11__chocolate_confectionery__chunk_02,Chocolate confectionery,Pods,Pods,2,2,Maltesers,Maltesers,brand,2020-01-01 2026-07-05,AU
+cat_11__chocolate_confectionery__chunk_02,Chocolate confectionery,Pods,Pods,2,3,M&M's,M&M's,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_01,Coffee,Campos,Campos,1,0,Campos,Campos,bridge,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_01,Coffee,Campos,Campos,1,1,Allpress Espresso,Allpress,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_01,Coffee,Campos,Campos,1,2,Axil,Axil,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_01,Coffee,Campos,Campos,1,3,Coffee Supreme,Coffee Supreme,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_01,Coffee,Campos,Campos,1,4,Industry Beans,Industry Beans,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_02,Coffee,Campos,Campos,2,0,Campos,Campos,bridge,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_02,Coffee,Campos,Campos,2,1,ONA Coffee,ONA Coffee,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_02,Coffee,Campos,Campos,2,2,Pablo & Rusty's,Pablo and Rusty's,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_02,Coffee,Campos,Campos,2,3,Padre Coffee,Padre Coffee,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_02,Coffee,Campos,Campos,2,4,Proud Mary's,Proud Mary's,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_03,Coffee,Campos,Campos,3,0,Campos,Campos,bridge,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_03,Coffee,Campos,Campos,3,1,Rumble Coffee Roasters,Rumble Coffee Roasters,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_03,Coffee,Campos,Campos,3,2,Sample Coffee,Sample Coffee,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_03,Coffee,Campos,Campos,3,3,Seven Miles,Seven Miles,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_03,Coffee,Campos,Campos,3,4,Single O,Single O,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_04,Coffee,Campos,Campos,4,0,Campos,Campos,bridge,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_04,Coffee,Campos,Campos,4,1,ST. ALI,St Ali,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_04,Coffee,Campos,Campos,4,2,Suntory Boss Coffee,Suntory Boss Coffee,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_04,Coffee,Campos,Campos,4,3,Toby's Estate,Toby's Estate,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_04,Coffee,Campos,Campos,4,4,Veneziano Coffee Roasters,Veneziano Coffee Roasters,brand,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_05,Coffee,Campos,Campos,5,0,Campos,Campos,bridge,2020-01-01 2026-07-05,AU
+cat_12__coffee__chunk_05,Coffee,Campos,Campos,5,1,Vittoria Coffee,Vittoria Coffee,brand,2020-01-01 2026-07-05,AU
+cat_13__coupons_discounts_and_vouchers__chunk_01,"Coupons, Discounts and Vouchers",Groupon,Groupon,1,0,Groupon,Groupon,bridge,2020-01-01 2026-07-05,AU
+cat_13__coupons_discounts_and_vouchers__chunk_01,"Coupons, Discounts and Vouchers",Groupon,Groupon,1,1,Cashrewards,Cashrewards,brand,2020-01-01 2026-07-05,AU
+cat_13__coupons_discounts_and_vouchers__chunk_01,"Coupons, Discounts and Vouchers",Groupon,Groupon,1,2,EatClub,EatClub,brand,2020-01-01 2026-07-05,AU
+cat_13__coupons_discounts_and_vouchers__chunk_01,"Coupons, Discounts and Vouchers",Groupon,Groupon,1,3,Entertainment,Entertainment Book,brand,2020-01-01 2026-07-05,AU
+cat_13__coupons_discounts_and_vouchers__chunk_01,"Coupons, Discounts and Vouchers",Groupon,Groupon,1,4,First Table,First Table,brand,2020-01-01 2026-07-05,AU
+cat_13__coupons_discounts_and_vouchers__chunk_02,"Coupons, Discounts and Vouchers",Groupon,Groupon,2,0,Groupon,Groupon,bridge,2020-01-01 2026-07-05,AU
+cat_13__coupons_discounts_and_vouchers__chunk_02,"Coupons, Discounts and Vouchers",Groupon,Groupon,2,1,RedBalloon,RedBalloon,brand,2020-01-01 2026-07-05,AU
+cat_14__crumbs_coatings_and_sauces__chunk_01,"Crumbs, Coatings and Sauces",Maggi,Maggi,1,0,Maggi,Maggi,bridge,2020-01-01 2026-07-05,AU
+cat_14__crumbs_coatings_and_sauces__chunk_01,"Crumbs, Coatings and Sauces",Maggi,Maggi,1,1,Hart & Soul,Hart and Soul,brand,2020-01-01 2026-07-05,AU
+cat_14__crumbs_coatings_and_sauces__chunk_01,"Crumbs, Coatings and Sauces",Maggi,Maggi,1,2,MasterFoods,MasterFoods,brand,2020-01-01 2026-07-05,AU
+cat_14__crumbs_coatings_and_sauces__chunk_01,"Crumbs, Coatings and Sauces",Maggi,Maggi,1,3,McCormick,McCormick,brand,2020-01-01 2026-07-05,AU
+cat_14__crumbs_coatings_and_sauces__chunk_01,"Crumbs, Coatings and Sauces",Maggi,Maggi,1,4,Mingle,Mingle Seasoning,brand,2020-01-01 2026-07-05,AU
+cat_14__crumbs_coatings_and_sauces__chunk_02,"Crumbs, Coatings and Sauces",Maggi,Maggi,2,0,Maggi,Maggi,bridge,2020-01-01 2026-07-05,AU
+cat_14__crumbs_coatings_and_sauces__chunk_02,"Crumbs, Coatings and Sauces",Maggi,Maggi,2,1,Old El Paso,Old El Paso,brand,2020-01-01 2026-07-05,AU
+cat_15__department_stores__chunk_01,Department Stores,Kmart,Kmart,1,0,Kmart,Kmart,bridge,2020-01-01 2026-07-05,AU
+cat_15__department_stores__chunk_01,Department Stores,Kmart,Kmart,1,1,Big W,Big W,brand,2020-01-01 2026-07-05,AU
+cat_15__department_stores__chunk_01,Department Stores,Kmart,Kmart,1,2,David Jones,David Jones,brand,2020-01-01 2026-07-05,AU
+cat_15__department_stores__chunk_01,Department Stores,Kmart,Kmart,1,3,Myer,Myer,brand,2020-01-01 2026-07-05,AU
+cat_15__department_stores__chunk_01,Department Stores,Kmart,Kmart,1,4,Salvos Stores,Salvos Stores,brand,2020-01-01 2026-07-05,AU
+cat_15__department_stores__chunk_02,Department Stores,Kmart,Kmart,2,0,Kmart,Kmart,bridge,2020-01-01 2026-07-05,AU
+cat_15__department_stores__chunk_02,Department Stores,Kmart,Kmart,2,1,Target,Target,brand,2020-01-01 2026-07-05,AU
+cat_16__eco_products__chunk_01,Eco Products,Adore,Adore Beauty,1,0,Adore,Adore Beauty,bridge,2020-01-01 2026-07-05,AU
+cat_16__eco_products__chunk_01,Eco Products,Adore,Adore Beauty,1,1,Biome,Biome,brand,2020-01-01 2026-07-05,AU
+cat_16__eco_products__chunk_01,Eco Products,Adore,Adore Beauty,1,2,Flora & Fauna,Flora and Fauna,brand,2020-01-01 2026-07-05,AU
+cat_16__eco_products__chunk_01,Eco Products,Adore,Adore Beauty,1,3,Go for Zero,Go for Zero,brand,2020-01-01 2026-07-05,AU
+cat_16__eco_products__chunk_01,Eco Products,Adore,Adore Beauty,1,4,Healthy Life,Healthy Life,brand,2020-01-01 2026-07-05,AU
+cat_16__eco_products__chunk_02,Eco Products,Adore,Adore Beauty,2,0,Adore,Adore Beauty,bridge,2020-01-01 2026-07-05,AU
+cat_16__eco_products__chunk_02,Eco Products,Adore,Adore Beauty,2,1,Little Eco Shop,Little Eco Shop,brand,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_01,Fast Food,KFC,KFC,1,0,KFC,KFC,bridge,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_01,Fast Food,KFC,KFC,1,1,FISHBOWL,FISHBOWL,brand,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_01,Fast Food,KFC,KFC,1,2,Grill'd,Grill'd,brand,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_01,Fast Food,KFC,KFC,1,3,Guzman y Gomez,Guzman y Gomez,brand,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_01,Fast Food,KFC,KFC,1,4,Hungry Jack's,Hungry Jack's,brand,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_02,Fast Food,KFC,KFC,2,0,KFC,KFC,bridge,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_02,Fast Food,KFC,KFC,2,1,Mad Mex,Mad Mex,brand,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_02,Fast Food,KFC,KFC,2,2,McDonalds,McDonalds,brand,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_02,Fast Food,KFC,KFC,2,3,Oporto,Oporto,brand,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_02,Fast Food,KFC,KFC,2,4,Red Rooster,Red Rooster,brand,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_03,Fast Food,KFC,KFC,3,0,KFC,KFC,bridge,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_03,Fast Food,KFC,KFC,3,1,Roll'd,Roll'd,brand,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_03,Fast Food,KFC,KFC,3,2,Schnitz,Schnitz,brand,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_03,Fast Food,KFC,KFC,3,3,Soul Origin,Soul Origin,brand,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_03,Fast Food,KFC,KFC,3,4,Subway,Subway,brand,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_04,Fast Food,KFC,KFC,4,0,KFC,KFC,bridge,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_04,Fast Food,KFC,KFC,4,1,Taco Bell,Taco Bell,brand,2020-01-01 2026-07-05,AU
+cat_17__fast_food__chunk_04,Fast Food,KFC,KFC,4,2,Zambrero,Zambrero,brand,2020-01-01 2026-07-05,AU
+cat_18__female_fashion__chunk_01,Female Fashion,Country Road,Country Road,1,0,Country Road,Country Road,bridge,2020-01-01 2026-07-05,AU
+cat_18__female_fashion__chunk_01,Female Fashion,Country Road,Country Road,1,1,Cue,Cue Clothing,brand,2020-01-01 2026-07-05,AU
+cat_18__female_fashion__chunk_01,Female Fashion,Country Road,Country Road,1,2,Decjuba,Decjuba,brand,2020-01-01 2026-07-05,AU
+cat_18__female_fashion__chunk_01,Female Fashion,Country Road,Country Road,1,3,Forever New,Forever New,brand,2020-01-01 2026-07-05,AU
+cat_18__female_fashion__chunk_01,Female Fashion,Country Road,Country Road,1,4,Gorman,Gorman,brand,2020-01-01 2026-07-05,AU
+cat_18__female_fashion__chunk_02,Female Fashion,Country Road,Country Road,2,0,Country Road,Country Road,bridge,2020-01-01 2026-07-05,AU
+cat_18__female_fashion__chunk_02,Female Fashion,Country Road,Country Road,2,1,Marcs,Marcs,brand,2020-01-01 2026-07-05,AU
+cat_18__female_fashion__chunk_02,Female Fashion,Country Road,Country Road,2,2,Portmans,Portmans,brand,2020-01-01 2026-07-05,AU
+cat_18__female_fashion__chunk_02,Female Fashion,Country Road,Country Road,2,3,Review,Review Clothing,brand,2020-01-01 2026-07-05,AU
+cat_18__female_fashion__chunk_02,Female Fashion,Country Road,Country Road,2,4,Seed Heritage,Seed Heritage,brand,2020-01-01 2026-07-05,AU
+cat_18__female_fashion__chunk_03,Female Fashion,Country Road,Country Road,3,0,Country Road,Country Road,bridge,2020-01-01 2026-07-05,AU
+cat_18__female_fashion__chunk_03,Female Fashion,Country Road,Country Road,3,1,Veronika Maine,Veronika Maine,brand,2020-01-01 2026-07-05,AU
+cat_18__female_fashion__chunk_03,Female Fashion,Country Road,Country Road,3,2,Witchery,Witchery,brand,2020-01-01 2026-07-05,AU
+cat_19__female_skincare__chunk_01,Female Skincare,Rationale,Rationale,1,0,Rationale,Rationale,bridge,2020-01-01 2026-07-05,AU
+cat_19__female_skincare__chunk_01,Female Skincare,Rationale,Rationale,1,1,Alpha-H,Alpha-H,brand,2020-01-01 2026-07-05,AU
+cat_19__female_skincare__chunk_01,Female Skincare,Rationale,Rationale,1,2,Biologi,Biologi,brand,2020-01-01 2026-07-05,AU
+cat_19__female_skincare__chunk_01,Female Skincare,Rationale,Rationale,1,3,Emma Lewisham,Emma Lewisham,brand,2020-01-01 2026-07-05,AU
+cat_19__female_skincare__chunk_01,Female Skincare,Rationale,Rationale,1,4,Go-to-skincare,Go-To Skincare,brand,2020-01-01 2026-07-05,AU
+cat_19__female_skincare__chunk_02,Female Skincare,Rationale,Rationale,2,0,Rationale,Rationale,bridge,2020-01-01 2026-07-05,AU
+cat_19__female_skincare__chunk_02,Female Skincare,Rationale,Rationale,2,1,Grown Alchemist,Grown Alchemist,brand,2020-01-01 2026-07-05,AU
+cat_19__female_skincare__chunk_02,Female Skincare,Rationale,Rationale,2,2,Kora Organics,Kora Organics,brand,2020-01-01 2026-07-05,AU
+cat_19__female_skincare__chunk_02,Female Skincare,Rationale,Rationale,2,3,Ren Skincare,Ren Skincare,brand,2020-01-01 2026-07-05,AU
+cat_20__feminine_hygiene_products_female_only__chunk_01,Feminine Hygiene Products (Female Only),Canesten,Canesten,1,0,Canesten,Canesten,bridge,2020-01-01 2026-07-05,AU
+cat_20__feminine_hygiene_products_female_only__chunk_01,Feminine Hygiene Products (Female Only),Canesten,Canesten,1,1,Barely Intimate,Barely Intimate,brand,2020-01-01 2026-07-05,AU
+cat_20__feminine_hygiene_products_female_only__chunk_01,Feminine Hygiene Products (Female Only),Canesten,Canesten,1,2,Femfresh,Femfresh,brand,2020-01-01 2026-07-05,AU
+cat_20__feminine_hygiene_products_female_only__chunk_01,Feminine Hygiene Products (Female Only),Canesten,Canesten,1,3,Replens,Replens,brand,2020-01-01 2026-07-05,AU
+cat_20__feminine_hygiene_products_female_only__chunk_01,Feminine Hygiene Products (Female Only),Canesten,Canesten,1,4,Summer’s Eve,Summer's Eve,brand,2020-01-01 2026-07-05,AU
+cat_20__feminine_hygiene_products_female_only__chunk_02,Feminine Hygiene Products (Female Only),Canesten,Canesten,2,0,Canesten,Canesten,bridge,2020-01-01 2026-07-05,AU
+cat_20__feminine_hygiene_products_female_only__chunk_02,Feminine Hygiene Products (Female Only),Canesten,Canesten,2,1,Vagisil,Vagisil,brand,2020-01-01 2026-07-05,AU
+cat_20__feminine_hygiene_products_female_only__chunk_02,Feminine Hygiene Products (Female Only),Canesten,Canesten,2,2,Vush,Vush,brand,2020-01-01 2026-07-05,AU
+cat_21__floor_cleaning_appliances__chunk_01,Floor Cleaning Appliances,Shark,Shark,1,0,Shark,Shark,bridge,2020-01-01 2026-07-05,AU
+cat_21__floor_cleaning_appliances__chunk_01,Floor Cleaning Appliances,Shark,Shark,1,1,Bissell,Bissell,brand,2020-01-01 2026-07-05,AU
+cat_21__floor_cleaning_appliances__chunk_01,Floor Cleaning Appliances,Shark,Shark,1,2,Dyson,Dyson,brand,2020-01-01 2026-07-05,AU
+cat_21__floor_cleaning_appliances__chunk_01,Floor Cleaning Appliances,Shark,Shark,1,3,Hoover,Hoover,brand,2020-01-01 2026-07-05,AU
+cat_21__floor_cleaning_appliances__chunk_01,Floor Cleaning Appliances,Shark,Shark,1,4,Kärcher,Karcher,brand,2020-01-01 2026-07-05,AU
+cat_21__floor_cleaning_appliances__chunk_02,Floor Cleaning Appliances,Shark,Shark,2,0,Shark,Shark,bridge,2020-01-01 2026-07-05,AU
+cat_21__floor_cleaning_appliances__chunk_02,Floor Cleaning Appliances,Shark,Shark,2,1,Tineco,Tineco,brand,2020-01-01 2026-07-05,AU
+cat_21__floor_cleaning_appliances__chunk_02,Floor Cleaning Appliances,Shark,Shark,2,2,Vax,Vax,brand,2020-01-01 2026-07-05,AU
+cat_22__fresh_meat_poultry__chunk_01,Fresh Meat & Poultry,Lilydale,Lilydale,1,0,Lilydale,Lilydale,bridge,2020-01-01 2026-07-05,AU
+cat_22__fresh_meat_poultry__chunk_01,Fresh Meat & Poultry,Lilydale,Lilydale,1,1,Cleaver's Organic,Cleaver's Organic,brand,2020-01-01 2026-07-05,AU
+cat_22__fresh_meat_poultry__chunk_01,Fresh Meat & Poultry,Lilydale,Lilydale,1,2,Coles Finest,Coles Finest,brand,2020-01-01 2026-07-05,AU
+cat_22__fresh_meat_poultry__chunk_01,Fresh Meat & Poultry,Lilydale,Lilydale,1,3,Coles Graze,Coles Graze,brand,2020-01-01 2026-07-05,AU
+cat_22__fresh_meat_poultry__chunk_01,Fresh Meat & Poultry,Lilydale,Lilydale,1,4,Farm Grown Organic,Farm Grown Organic,brand,2020-01-01 2026-07-05,AU
+cat_22__fresh_meat_poultry__chunk_02,Fresh Meat & Poultry,Lilydale,Lilydale,2,0,Lilydale,Lilydale,bridge,2020-01-01 2026-07-05,AU
+cat_22__fresh_meat_poultry__chunk_02,Fresh Meat & Poultry,Lilydale,Lilydale,2,1,Macro,Macro,brand,2020-01-01 2026-07-05,AU
+cat_23__fresh_milk_dairy__chunk_01,Fresh Milk (Dairy),Pauls,Pauls,1,0,Pauls,Pauls,bridge,2020-01-01 2026-07-05,AU
+cat_23__fresh_milk_dairy__chunk_01,Fresh Milk (Dairy),Pauls,Pauls,1,1,a2 Milk,a2 Milk,brand,2020-01-01 2026-07-05,AU
+cat_23__fresh_milk_dairy__chunk_01,Fresh Milk (Dairy),Pauls,Pauls,1,2,Dairy Farmers,Dairy Farmers,brand,2020-01-01 2026-07-05,AU
+cat_23__fresh_milk_dairy__chunk_01,Fresh Milk (Dairy),Pauls,Pauls,1,3,Farmhouse Gold,Farmhouse Gold,brand,2020-01-01 2026-07-05,AU
+cat_23__fresh_milk_dairy__chunk_01,Fresh Milk (Dairy),Pauls,Pauls,1,4,Norco,Norco,brand,2020-01-01 2026-07-05,AU
+cat_23__fresh_milk_dairy__chunk_02,Fresh Milk (Dairy),Pauls,Pauls,2,0,Pauls,Pauls,bridge,2020-01-01 2026-07-05,AU
+cat_23__fresh_milk_dairy__chunk_02,Fresh Milk (Dairy),Pauls,Pauls,2,1,PURA,PURA,brand,2020-01-01 2026-07-05,AU
+cat_23__fresh_milk_dairy__chunk_02,Fresh Milk (Dairy),Pauls,Pauls,2,2,Zymil,Zymil,brand,2020-01-01 2026-07-05,AU
+cat_24__furniture_homeware__chunk_01,Furniture & Homeware,Ikea,Ikea,1,0,Ikea,Ikea,bridge,2020-01-01 2026-07-05,AU
+cat_24__furniture_homeware__chunk_01,Furniture & Homeware,Ikea,Ikea,1,1,Brosa,Brosa,brand,2020-01-01 2026-07-05,AU
+cat_24__furniture_homeware__chunk_01,Furniture & Homeware,Ikea,Ikea,1,2,Castlery,Castlery,brand,2020-01-01 2026-07-05,AU
+cat_24__furniture_homeware__chunk_01,Furniture & Homeware,Ikea,Ikea,1,3,Ecosa,Ecosa,brand,2020-01-01 2026-07-05,AU
+cat_24__furniture_homeware__chunk_01,Furniture & Homeware,Ikea,Ikea,1,4,Fantastic Furniture,Fantastic Furniture,brand,2020-01-01 2026-07-05,AU
+cat_24__furniture_homeware__chunk_02,Furniture & Homeware,Ikea,Ikea,2,0,Ikea,Ikea,bridge,2020-01-01 2026-07-05,AU
+cat_24__furniture_homeware__chunk_02,Furniture & Homeware,Ikea,Ikea,2,1,Freedom,Freedom Furniture,brand,2020-01-01 2026-07-05,AU
+cat_24__furniture_homeware__chunk_02,Furniture & Homeware,Ikea,Ikea,2,2,Koala,Koala,brand,2020-01-01 2026-07-05,AU
+cat_24__furniture_homeware__chunk_02,Furniture & Homeware,Ikea,Ikea,2,3,Lounge Lovers,Lounge Lovers,brand,2020-01-01 2026-07-05,AU
+cat_24__furniture_homeware__chunk_02,Furniture & Homeware,Ikea,Ikea,2,4,Nick Scali,Nick Scali,brand,2020-01-01 2026-07-05,AU
+cat_24__furniture_homeware__chunk_03,Furniture & Homeware,Ikea,Ikea,3,0,Ikea,Ikea,bridge,2020-01-01 2026-07-05,AU
+cat_24__furniture_homeware__chunk_03,Furniture & Homeware,Ikea,Ikea,3,1,Temple & Webster,Temple and Webster,brand,2020-01-01 2026-07-05,AU
+cat_24__furniture_homeware__chunk_03,Furniture & Homeware,Ikea,Ikea,3,2,West Elm,West Elm,brand,2020-01-01 2026-07-05,AU
+cat_25__garden_care__chunk_01,Garden Care,Yates,Yates,1,0,Yates,Yates,bridge,2020-01-01 2026-07-05,AU
+cat_25__garden_care__chunk_01,Garden Care,Yates,Yates,1,1,BioGuano,BioGuano,brand,2020-01-01 2026-07-05,AU
+cat_25__garden_care__chunk_01,Garden Care,Yates,Yates,1,2,Brunnings,Brunnings,brand,2020-01-01 2026-07-05,AU
+cat_25__garden_care__chunk_01,Garden Care,Yates,Yates,1,3,Garden Basics,Garden Basics,brand,2020-01-01 2026-07-05,AU
+cat_25__garden_care__chunk_01,Garden Care,Yates,Yates,1,4,Neutrog,Neutrog,brand,2020-01-01 2026-07-05,AU
+cat_25__garden_care__chunk_02,Garden Care,Yates,Yates,2,0,Yates,Yates,bridge,2020-01-01 2026-07-05,AU
+cat_25__garden_care__chunk_02,Garden Care,Yates,Yates,2,1,PowerFeed,PowerFeed,brand,2020-01-01 2026-07-05,AU
+cat_25__garden_care__chunk_02,Garden Care,Yates,Yates,2,2,Richgro,Richgro,brand,2020-01-01 2026-07-05,AU
+cat_25__garden_care__chunk_02,Garden Care,Yates,Yates,2,3,Scotts,Scotts,brand,2020-01-01 2026-07-05,AU
+cat_25__garden_care__chunk_02,Garden Care,Yates,Yates,2,4,Seasol,Seasol,brand,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_01,Haircare,Sukin,Sukin,1,0,Sukin,Sukin,bridge,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_01,Haircare,Sukin,Sukin,1,1,BondiBoost,BondiBoost,brand,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_01,Haircare,Sukin,Sukin,1,2,Fruits,Fruits Hair,brand,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_01,Haircare,Sukin,Sukin,1,3,Garnier Fructis,Garnier Fructis,brand,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_01,Haircare,Sukin,Sukin,1,4,Georgiemane,Georgiemane,brand,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_02,Haircare,Sukin,Sukin,2,0,Sukin,Sukin,bridge,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_02,Haircare,Sukin,Sukin,2,1,Glow Lab,Glow Lab,brand,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_02,Haircare,Sukin,Sukin,2,2,Herbal Essences,Herbal Essences,brand,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_02,Haircare,Sukin,Sukin,2,3,MONDAY,Monday Hair,brand,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_02,Haircare,Sukin,Sukin,2,4,My Soda,My Soda,brand,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_03,Haircare,Sukin,Sukin,3,0,Sukin,Sukin,bridge,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_03,Haircare,Sukin,Sukin,3,1,OC Naturals,OC Naturals,brand,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_03,Haircare,Sukin,Sukin,3,2,OGX,OGX,brand,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_03,Haircare,Sukin,Sukin,3,3,Palmolive,Palmolive,brand,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_03,Haircare,Sukin,Sukin,3,4,Sunsilk,Sunsilk,brand,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_04,Haircare,Sukin,Sukin,4,0,Sukin,Sukin,bridge,2020-01-01 2026-07-05,AU
+cat_26__haircare__chunk_04,Haircare,Sukin,Sukin,4,1,Thanks To Nature,Thanks To Nature,brand,2020-01-01 2026-07-05,AU
+cat_27__health_beauty_retailers__chunk_01,Health & Beauty Retailers,Chemist Warehouse,Chemist Warehouse,1,0,Chemist Warehouse,Chemist Warehouse,bridge,2020-01-01 2026-07-05,AU
+cat_27__health_beauty_retailers__chunk_01,Health & Beauty Retailers,Chemist Warehouse,Chemist Warehouse,1,1,Adore Beauty,Adore Beauty,brand,2020-01-01 2026-07-05,AU
+cat_27__health_beauty_retailers__chunk_01,Health & Beauty Retailers,Chemist Warehouse,Chemist Warehouse,1,2,Biome,Biome,brand,2020-01-01 2026-07-05,AU
+cat_27__health_beauty_retailers__chunk_01,Health & Beauty Retailers,Chemist Warehouse,Chemist Warehouse,1,3,Mecca,Mecca,brand,2020-01-01 2026-07-05,AU
+cat_27__health_beauty_retailers__chunk_01,Health & Beauty Retailers,Chemist Warehouse,Chemist Warehouse,1,4,Nourished Life,Nourished Life,brand,2020-01-01 2026-07-05,AU
+cat_27__health_beauty_retailers__chunk_02,Health & Beauty Retailers,Chemist Warehouse,Chemist Warehouse,2,0,Chemist Warehouse,Chemist Warehouse,bridge,2020-01-01 2026-07-05,AU
+cat_27__health_beauty_retailers__chunk_02,Health & Beauty Retailers,Chemist Warehouse,Chemist Warehouse,2,1,Shop Naturally,Shop Naturally,brand,2020-01-01 2026-07-05,AU
+cat_28__healthy_beverages__chunk_01,Healthy Beverages,Bundaberg,Bundaberg,1,0,Bundaberg,Bundaberg,bridge,2020-01-01 2026-07-05,AU
+cat_28__healthy_beverages__chunk_01,Healthy Beverages,Bundaberg,Bundaberg,1,1,LoBros,LoBros,brand,2020-01-01 2026-07-05,AU
+cat_28__healthy_beverages__chunk_01,Healthy Beverages,Bundaberg,Bundaberg,1,2,Naked Life,Naked Life,brand,2020-01-01 2026-07-05,AU
+cat_28__healthy_beverages__chunk_01,Healthy Beverages,Bundaberg,Bundaberg,1,3,Nexba,Nexba,brand,2020-01-01 2026-07-05,AU
+cat_28__healthy_beverages__chunk_01,Healthy Beverages,Bundaberg,Bundaberg,1,4,Remedy,Remedy,brand,2020-01-01 2026-07-05,AU
+cat_28__healthy_beverages__chunk_02,Healthy Beverages,Bundaberg,Bundaberg,2,0,Bundaberg,Bundaberg,bridge,2020-01-01 2026-07-05,AU
+cat_28__healthy_beverages__chunk_02,Healthy Beverages,Bundaberg,Bundaberg,2,1,Ārepa,Arepa,brand,2020-01-01 2026-07-05,AU
+cat_28__healthy_beverages__chunk_02,Healthy Beverages,Bundaberg,Bundaberg,2,2,Shine,Shine,brand,2020-01-01 2026-07-05,AU
+cat_28__healthy_beverages__chunk_02,Healthy Beverages,Bundaberg,Bundaberg,2,3,SORTED.,Sorted Drinks,brand,2020-01-01 2026-07-05,AU
+cat_29__holiday_destinations__chunk_01,Holiday Destinations,Tasmania,Tasmania,1,0,Tasmania,Tasmania,bridge,2020-01-01 2026-07-05,AU
+cat_29__holiday_destinations__chunk_01,Holiday Destinations,Tasmania,Tasmania,1,1,Bali,Bali,brand,2020-01-01 2026-07-05,AU
+cat_29__holiday_destinations__chunk_01,Holiday Destinations,Tasmania,Tasmania,1,2,"Byron Bay, New South Wales",Byron Bay,brand,2020-01-01 2026-07-05,AU
+cat_29__holiday_destinations__chunk_01,Holiday Destinations,Tasmania,Tasmania,1,3,"Margaret River Region, Western Australia",Margaret River,brand,2020-01-01 2026-07-05,AU
+cat_29__holiday_destinations__chunk_01,Holiday Destinations,Tasmania,Tasmania,1,4,"Noosa, Queensland",Noosa,brand,2020-01-01 2026-07-05,AU
+cat_29__holiday_destinations__chunk_02,Holiday Destinations,Tasmania,Tasmania,2,0,Tasmania,Tasmania,bridge,2020-01-01 2026-07-05,AU
+cat_29__holiday_destinations__chunk_02,Holiday Destinations,Tasmania,Tasmania,2,1,"Port Douglas, Queensland",Port Douglas,brand,2020-01-01 2026-07-05,AU
+cat_29__holiday_destinations__chunk_02,Holiday Destinations,Tasmania,Tasmania,2,2,Visit Noosa,Visit Noosa,brand,2020-01-01 2026-07-05,AU
+cat_30__homeware__chunk_01,Homeware,Koala,Koala,1,0,Koala,Koala,bridge,2020-01-01 2026-07-05,AU
+cat_30__homeware__chunk_01,Homeware,Koala,Koala,1,1,Adairs,Adairs,brand,2020-01-01 2026-07-05,AU
+cat_30__homeware__chunk_01,Homeware,Koala,Koala,1,2,Bed Bath N’ Table,Bed Bath N Table,brand,2020-01-01 2026-07-05,AU
+cat_30__homeware__chunk_01,Homeware,Koala,Koala,1,3,Bed Threads,Bed Threads,brand,2020-01-01 2026-07-05,AU
+cat_30__homeware__chunk_01,Homeware,Koala,Koala,1,4,Cultiver,Cultiver,brand,2020-01-01 2026-07-05,AU
+cat_30__homeware__chunk_02,Homeware,Koala,Koala,2,0,Koala,Koala,bridge,2020-01-01 2026-07-05,AU
+cat_30__homeware__chunk_02,Homeware,Koala,Koala,2,1,Dusk,Dusk,brand,2020-01-01 2026-07-05,AU
+cat_30__homeware__chunk_02,Homeware,Koala,Koala,2,2,Freedom,Freedom Furniture,brand,2020-01-01 2026-07-05,AU
+cat_30__homeware__chunk_02,Homeware,Koala,Koala,2,3,I Love Linen,I Love Linen,brand,2020-01-01 2026-07-05,AU
+cat_30__homeware__chunk_02,Homeware,Koala,Koala,2,4,Pillow Talk,Pillow Talk,brand,2020-01-01 2026-07-05,AU
+cat_30__homeware__chunk_03,Homeware,Koala,Koala,3,0,Koala,Koala,bridge,2020-01-01 2026-07-05,AU
+cat_30__homeware__chunk_03,Homeware,Koala,Koala,3,1,Sheet Society,Sheet Society,brand,2020-01-01 2026-07-05,AU
+cat_30__homeware__chunk_03,Homeware,Koala,Koala,3,2,Sheridan,Sheridan,brand,2020-01-01 2026-07-05,AU
+cat_30__homeware__chunk_03,Homeware,Koala,Koala,3,3,Temple & Webster,Temple and Webster,brand,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_01,Household Cleaners (Indoor),White King,White King,1,0,White King,White King,bridge,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_01,Household Cleaners (Indoor),White King,White King,1,1,Ajax,Ajax,brand,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_01,Household Cleaners (Indoor),White King,White King,1,2,Bosisto's,Bosisto's,brand,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_01,Household Cleaners (Indoor),White King,White King,1,3,Dettol,Dettol,brand,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_01,Household Cleaners (Indoor),White King,White King,1,4,Earth Choice,Earth Choice,brand,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_02,Household Cleaners (Indoor),White King,White King,2,0,White King,White King,bridge,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_02,Household Cleaners (Indoor),White King,White King,2,1,Earthwise,Earthwise,brand,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_02,Household Cleaners (Indoor),White King,White King,2,2,Ecostore,Ecostore,brand,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_02,Household Cleaners (Indoor),White King,White King,2,3,Koala Eco,Koala Eco,brand,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_02,Household Cleaners (Indoor),White King,White King,2,4,Koh,Koh,brand,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_03,Household Cleaners (Indoor),White King,White King,3,0,White King,White King,bridge,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_03,Household Cleaners (Indoor),White King,White King,3,1,Lucent Globe,Lucent Globe,brand,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_03,Household Cleaners (Indoor),White King,White King,3,2,Organic Choice,Organic Choice,brand,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_03,Household Cleaners (Indoor),White King,White King,3,3,Pine O Cleen,Pine O Cleen,brand,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_03,Household Cleaners (Indoor),White King,White King,3,4,Pleasant State,Pleasant State,brand,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_04,Household Cleaners (Indoor),White King,White King,4,0,White King,White King,bridge,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_04,Household Cleaners (Indoor),White King,White King,4,1,Skipper (formerly Tirtyl),Skipper,brand,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_04,Household Cleaners (Indoor),White King,White King,4,2,Thankyou,Thankyou,brand,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_04,Household Cleaners (Indoor),White King,White King,4,3,Undo This Mess,Undo This Mess,brand,2020-01-01 2026-07-05,AU
+cat_31__household_cleaners_indoor__chunk_04,Household Cleaners (Indoor),White King,White King,4,4,Zero Co,Zero Co,brand,2020-01-01 2026-07-05,AU
+cat_32__kitchenware_retailers__chunk_01,Kitchenware Retailers,Myer,Myer,1,0,Myer,Myer,bridge,2020-01-01 2026-07-05,AU
+cat_32__kitchenware_retailers__chunk_01,Kitchenware Retailers,Myer,Myer,1,1,Everten,Everten,brand,2020-01-01 2026-07-05,AU
+cat_32__kitchenware_retailers__chunk_01,Kitchenware Retailers,Myer,Myer,1,2,House,House Kitchenware,brand,2020-01-01 2026-07-05,AU
+cat_32__kitchenware_retailers__chunk_01,Kitchenware Retailers,Myer,Myer,1,3,Kitchenware,Kitchenware Australia,brand,2020-01-01 2026-07-05,AU
+cat_32__kitchenware_retailers__chunk_01,Kitchenware Retailers,Myer,Myer,1,4,Kitchen Warehouse,Kitchen Warehouse,brand,2020-01-01 2026-07-05,AU
+cat_32__kitchenware_retailers__chunk_02,Kitchenware Retailers,Myer,Myer,2,0,Myer,Myer,bridge,2020-01-01 2026-07-05,AU
+cat_32__kitchenware_retailers__chunk_02,Kitchenware Retailers,Myer,Myer,2,1,Minimax,Minimax,brand,2020-01-01 2026-07-05,AU
+cat_32__kitchenware_retailers__chunk_02,Kitchenware Retailers,Myer,Myer,2,2,Peter's of Kensington,Peter's of Kensington,brand,2020-01-01 2026-07-05,AU
+cat_32__kitchenware_retailers__chunk_02,Kitchenware Retailers,Myer,Myer,2,3,Victoria's Basement,Victoria's Basement,brand,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_01,Laundry Care,Fab,Fab,1,0,Fab,Fab,bridge,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_01,Laundry Care,Fab,Fab,1,1,Biozet Attack,Biozet Attack,brand,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_01,Laundry Care,Fab,Fab,1,2,Bosisto's,Bosisto's,brand,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_01,Laundry Care,Fab,Fab,1,3,Calgon,Calgon,brand,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_01,Laundry Care,Fab,Fab,1,4,Cold Power,Cold Power,brand,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_02,Laundry Care,Fab,Fab,2,0,Fab,Fab,bridge,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_02,Laundry Care,Fab,Fab,2,1,Dynamo,Dynamo,brand,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_02,Laundry Care,Fab,Fab,2,2,Earth Choice,Earth Choice,brand,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_02,Laundry Care,Fab,Fab,2,3,Earthwise,Earthwise,brand,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_02,Laundry Care,Fab,Fab,2,4,Ecostore,Ecostore,brand,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_03,Laundry Care,Fab,Fab,3,0,Fab,Fab,bridge,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_03,Laundry Care,Fab,Fab,3,1,OMO,OMO,brand,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_03,Laundry Care,Fab,Fab,3,2,Organic Choice,Organic Choice,brand,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_03,Laundry Care,Fab,Fab,3,3,Radiant,Radiant,brand,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_03,Laundry Care,Fab,Fab,3,4,Undo This Mess,Undo This Mess,brand,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_04,Laundry Care,Fab,Fab,4,0,Fab,Fab,bridge,2020-01-01 2026-07-05,AU
+cat_33__laundry_care__chunk_04,Laundry Care,Fab,Fab,4,1,Woolite,Woolite,brand,2020-01-01 2026-07-05,AU
+cat_34__liquor_retailer__chunk_01,Liquor Retailer,BWS,BWS,1,0,BWS,BWS,bridge,2020-01-01 2026-07-05,AU
+cat_34__liquor_retailer__chunk_01,Liquor Retailer,BWS,BWS,1,1,Bottlemart,Bottlemart,brand,2020-01-01 2026-07-05,AU
+cat_34__liquor_retailer__chunk_01,Liquor Retailer,BWS,BWS,1,2,Cellarbrations,Cellarbrations,brand,2020-01-01 2026-07-05,AU
+cat_34__liquor_retailer__chunk_01,Liquor Retailer,BWS,BWS,1,3,Dan Murphy's,Dan Murphy's,brand,2020-01-01 2026-07-05,AU
+cat_34__liquor_retailer__chunk_01,Liquor Retailer,BWS,BWS,1,4,First Choice,First Choice,brand,2020-01-01 2026-07-05,AU
+cat_34__liquor_retailer__chunk_02,Liquor Retailer,BWS,BWS,2,0,BWS,BWS,bridge,2020-01-01 2026-07-05,AU
+cat_34__liquor_retailer__chunk_02,Liquor Retailer,BWS,BWS,2,1,Harry Brown,Harry Brown,brand,2020-01-01 2026-07-05,AU
+cat_34__liquor_retailer__chunk_02,Liquor Retailer,BWS,BWS,2,2,Liquorland,Liquorland,brand,2020-01-01 2026-07-05,AU
+cat_34__liquor_retailer__chunk_02,Liquor Retailer,BWS,BWS,2,3,Liquor Legends,Liquor Legends,brand,2020-01-01 2026-07-05,AU
+cat_34__liquor_retailer__chunk_02,Liquor Retailer,BWS,BWS,2,4,SipnSave,SipnSave,brand,2020-01-01 2026-07-05,AU
+cat_34__liquor_retailer__chunk_03,Liquor Retailer,BWS,BWS,3,0,BWS,BWS,bridge,2020-01-01 2026-07-05,AU
+cat_34__liquor_retailer__chunk_03,Liquor Retailer,BWS,BWS,3,1,The Bottle-O,The Bottle-O,brand,2020-01-01 2026-07-05,AU
+cat_34__liquor_retailer__chunk_03,Liquor Retailer,BWS,BWS,3,2,Thirstycamel,Thirstycamel,brand,2020-01-01 2026-07-05,AU
+cat_35__mattresses_beds_and_pillows__chunk_01,"Mattresses, beds, and pillows",Ikea,Ikea,1,0,Ikea,Ikea,bridge,2020-01-01 2026-07-05,AU
+cat_35__mattresses_beds_and_pillows__chunk_01,"Mattresses, beds, and pillows",Ikea,Ikea,1,1,Ecosa,Ecosa,brand,2020-01-01 2026-07-05,AU
+cat_35__mattresses_beds_and_pillows__chunk_01,"Mattresses, beds, and pillows",Ikea,Ikea,1,2,Emma,Emma,brand,2020-01-01 2026-07-05,AU
+cat_35__mattresses_beds_and_pillows__chunk_01,"Mattresses, beds, and pillows",Ikea,Ikea,1,3,Eva,Eva,brand,2020-01-01 2026-07-05,AU
+cat_35__mattresses_beds_and_pillows__chunk_01,"Mattresses, beds, and pillows",Ikea,Ikea,1,4,Koala,Koala,brand,2020-01-01 2026-07-05,AU
+cat_35__mattresses_beds_and_pillows__chunk_02,"Mattresses, beds, and pillows",Ikea,Ikea,2,0,Ikea,Ikea,bridge,2020-01-01 2026-07-05,AU
+cat_35__mattresses_beds_and_pillows__chunk_02,"Mattresses, beds, and pillows",Ikea,Ikea,2,1,Noa,Noa,brand,2020-01-01 2026-07-05,AU
+cat_35__mattresses_beds_and_pillows__chunk_02,"Mattresses, beds, and pillows",Ikea,Ikea,2,2,Sleeping Duck,Sleeping Duck,brand,2020-01-01 2026-07-05,AU
+cat_35__mattresses_beds_and_pillows__chunk_02,"Mattresses, beds, and pillows",Ikea,Ikea,2,3,SleepMaker,SleepMaker,brand,2020-01-01 2026-07-05,AU
+cat_35__mattresses_beds_and_pillows__chunk_02,"Mattresses, beds, and pillows",Ikea,Ikea,2,4,Sleepyhead,Sleepyhead,brand,2020-01-01 2026-07-05,AU
+cat_35__mattresses_beds_and_pillows__chunk_03,"Mattresses, beds, and pillows",Ikea,Ikea,3,0,Ikea,Ikea,bridge,2020-01-01 2026-07-05,AU
+cat_35__mattresses_beds_and_pillows__chunk_03,"Mattresses, beds, and pillows",Ikea,Ikea,3,1,Snooze,Snooze,brand,2020-01-01 2026-07-05,AU
+cat_36__men_s_clothing_male_only__chunk_01,Men's Clothing (Male Only),Cotton On,Cotton On,1,0,Cotton On,Cotton On,bridge,2020-01-01 2026-07-05,AU
+cat_36__men_s_clothing_male_only__chunk_01,Men's Clothing (Male Only),Cotton On,Cotton On,1,1,Calibre,Calibre,brand,2020-01-01 2026-07-05,AU
+cat_36__men_s_clothing_male_only__chunk_01,Men's Clothing (Male Only),Cotton On,Cotton On,1,2,Connor,Connor Clothing,brand,2020-01-01 2026-07-05,AU
+cat_36__men_s_clothing_male_only__chunk_01,Men's Clothing (Male Only),Cotton On,Cotton On,1,3,Hallenstein Brothers,Hallenstein Brothers,brand,2020-01-01 2026-07-05,AU
+cat_36__men_s_clothing_male_only__chunk_01,Men's Clothing (Male Only),Cotton On,Cotton On,1,4,Industrie,Industrie,brand,2020-01-01 2026-07-05,AU
+cat_36__men_s_clothing_male_only__chunk_02,Men's Clothing (Male Only),Cotton On,Cotton On,2,0,Cotton On,Cotton On,bridge,2020-01-01 2026-07-05,AU
+cat_36__men_s_clothing_male_only__chunk_02,Men's Clothing (Male Only),Cotton On,Cotton On,2,1,Jack London,Jack London,brand,2020-01-01 2026-07-05,AU
+cat_36__men_s_clothing_male_only__chunk_02,Men's Clothing (Male Only),Cotton On,Cotton On,2,2,M.J. Bale,MJ Bale,brand,2020-01-01 2026-07-05,AU
+cat_36__men_s_clothing_male_only__chunk_02,Men's Clothing (Male Only),Cotton On,Cotton On,2,3,Oxford,Oxford Shop,brand,2020-01-01 2026-07-05,AU
+cat_36__men_s_clothing_male_only__chunk_02,Men's Clothing (Male Only),Cotton On,Cotton On,2,4,Peter Jackson,Peter Jackson,brand,2020-01-01 2026-07-05,AU
+cat_36__men_s_clothing_male_only__chunk_03,Men's Clothing (Male Only),Cotton On,Cotton On,3,0,Cotton On,Cotton On,bridge,2020-01-01 2026-07-05,AU
+cat_36__men_s_clothing_male_only__chunk_03,Men's Clothing (Male Only),Cotton On,Cotton On,3,1,Politix,Politix,brand,2020-01-01 2026-07-05,AU
+cat_36__men_s_clothing_male_only__chunk_03,Men's Clothing (Male Only),Cotton On,Cotton On,3,2,Tarocash,Tarocash,brand,2020-01-01 2026-07-05,AU
+cat_36__men_s_clothing_male_only__chunk_03,Men's Clothing (Male Only),Cotton On,Cotton On,3,3,yd.,yd,brand,2020-01-01 2026-07-05,AU
+cat_37__men_s_online_health_providers__chunk_01,Men's Online Health Providers,Doctors (e.g. GP),GP,1,0,Doctors (e.g. GP),GP,bridge,2020-01-01 2026-07-05,AU
+cat_37__men_s_online_health_providers__chunk_01,Men's Online Health Providers,Doctors (e.g. GP),GP,1,1,Advanced Hair Studio,Advanced Hair Studio,brand,2020-01-01 2026-07-05,AU
+cat_37__men_s_online_health_providers__chunk_01,Men's Online Health Providers,Doctors (e.g. GP),GP,1,2,Ashley & Martin,Ashley and Martin,brand,2020-01-01 2026-07-05,AU
+cat_37__men_s_online_health_providers__chunk_01,Men's Online Health Providers,Doctors (e.g. GP),GP,1,3,Burst Health,Burst Health,brand,2020-01-01 2026-07-05,AU
+cat_37__men_s_online_health_providers__chunk_01,Men's Online Health Providers,Doctors (e.g. GP),GP,1,4,His Clinic,His Clinic,brand,2020-01-01 2026-07-05,AU
+cat_37__men_s_online_health_providers__chunk_02,Men's Online Health Providers,Doctors (e.g. GP),GP,2,0,Doctors (e.g. GP),GP,bridge,2020-01-01 2026-07-05,AU
+cat_37__men_s_online_health_providers__chunk_02,Men's Online Health Providers,Doctors (e.g. GP),GP,2,1,Manscaped,Manscaped,brand,2020-01-01 2026-07-05,AU
+cat_37__men_s_online_health_providers__chunk_02,Men's Online Health Providers,Doctors (e.g. GP),GP,2,2,Men's Health Clinic,Men's Health Clinic,brand,2020-01-01 2026-07-05,AU
+cat_37__men_s_online_health_providers__chunk_02,Men's Online Health Providers,Doctors (e.g. GP),GP,2,3,Mosh,Mosh,brand,2020-01-01 2026-07-05,AU
+cat_37__men_s_online_health_providers__chunk_02,Men's Online Health Providers,Doctors (e.g. GP),GP,2,4,Pilot,Pilot,brand,2020-01-01 2026-07-05,AU
+cat_37__men_s_online_health_providers__chunk_03,Men's Online Health Providers,Doctors (e.g. GP),GP,3,0,Doctors (e.g. GP),GP,bridge,2020-01-01 2026-07-05,AU
+cat_37__men_s_online_health_providers__chunk_03,Men's Online Health Providers,Doctors (e.g. GP),GP,3,1,Rosemary Health,Rosemary Health,brand,2020-01-01 2026-07-05,AU
+cat_37__men_s_online_health_providers__chunk_03,Men's Online Health Providers,Doctors (e.g. GP),GP,3,2,Simple Online Doctor,Simple Online Doctor,brand,2020-01-01 2026-07-05,AU
+cat_37__men_s_online_health_providers__chunk_03,Men's Online Health Providers,Doctors (e.g. GP),GP,3,3,Stagger,Stagger,brand,2020-01-01 2026-07-05,AU
+cat_37__men_s_online_health_providers__chunk_03,Men's Online Health Providers,Doctors (e.g. GP),GP,3,4,The Hairy Pill,The Hairy Pill,brand,2020-01-01 2026-07-05,AU
+cat_38__news_or_media_sources__chunk_01,News or Media Sources,Nine,Nine News,1,0,Nine,Nine News,bridge,2020-01-01 2026-07-05,AU
+cat_38__news_or_media_sources__chunk_01,News or Media Sources,Nine,Nine News,1,1,Cheek Media Co.,Cheek Media,brand,2020-01-01 2026-07-05,AU
+cat_38__news_or_media_sources__chunk_01,News or Media Sources,Nine,Nine News,1,2,Hack,Triple J Hack,brand,2020-01-01 2026-07-05,AU
+cat_38__news_or_media_sources__chunk_01,News or Media Sources,Nine,Nine News,1,3,Pedestrian,Pedestrian,brand,2020-01-01 2026-07-05,AU
+cat_38__news_or_media_sources__chunk_01,News or Media Sources,Nine,Nine News,1,4,Shameless Media,Shameless Media,brand,2020-01-01 2026-07-05,AU
+cat_38__news_or_media_sources__chunk_02,News or Media Sources,Nine,Nine News,2,0,Nine,Nine News,bridge,2020-01-01 2026-07-05,AU
+cat_38__news_or_media_sources__chunk_02,News or Media Sources,Nine,Nine News,2,1,The Daily Aus,The Daily Aus,brand,2020-01-01 2026-07-05,AU
+cat_38__news_or_media_sources__chunk_02,News or Media Sources,Nine,Nine News,2,2,The Guardian,The Guardian,brand,2020-01-01 2026-07-05,AU
+cat_39__online_market_places__chunk_01,Online Market Places,Amazon,Amazon,1,0,Amazon,Amazon,bridge,2020-01-01 2026-07-05,AU
+cat_39__online_market_places__chunk_01,Online Market Places,Amazon,Amazon,1,1,Depop,Depop,brand,2020-01-01 2026-07-05,AU
+cat_39__online_market_places__chunk_01,Online Market Places,Amazon,Amazon,1,2,eBay,eBay,brand,2020-01-01 2026-07-05,AU
+cat_39__online_market_places__chunk_01,Online Market Places,Amazon,Amazon,1,3,Etsy,Etsy,brand,2020-01-01 2026-07-05,AU
+cat_39__online_market_places__chunk_01,Online Market Places,Amazon,Amazon,1,4,Facebook Marketplace,Facebook Marketplace,brand,2020-01-01 2026-07-05,AU
+cat_39__online_market_places__chunk_02,Online Market Places,Amazon,Amazon,2,0,Amazon,Amazon,bridge,2020-01-01 2026-07-05,AU
+cat_39__online_market_places__chunk_02,Online Market Places,Amazon,Amazon,2,1,Grays,Grays,brand,2020-01-01 2026-07-05,AU
+cat_39__online_market_places__chunk_02,Online Market Places,Amazon,Amazon,2,2,Gumtree,Gumtree,brand,2020-01-01 2026-07-05,AU
+cat_39__online_market_places__chunk_02,Online Market Places,Amazon,Amazon,2,3,Tradingpost,Tradingpost,brand,2020-01-01 2026-07-05,AU
+cat_40__online_outlet_retailer__chunk_01,Online Outlet Retailer,David Jones,David Jones,1,0,David Jones,David Jones,bridge,2020-01-01 2026-07-05,AU
+cat_40__online_outlet_retailer__chunk_01,Online Outlet Retailer,David Jones,David Jones,1,1,Ozsale,Ozsale,brand,2020-01-01 2026-07-05,AU
+cat_40__online_outlet_retailer__chunk_01,Online Outlet Retailer,David Jones,David Jones,1,2,The Archive Place,The Archive Place,brand,2020-01-01 2026-07-05,AU
+cat_40__online_outlet_retailer__chunk_01,Online Outlet Retailer,David Jones,David Jones,1,3,The DOM,The DOM,brand,2020-01-01 2026-07-05,AU
+cat_40__online_outlet_retailer__chunk_01,Online Outlet Retailer,David Jones,David Jones,1,4,The Iconic,The Iconic,brand,2020-01-01 2026-07-05,AU
+cat_40__online_outlet_retailer__chunk_02,Online Outlet Retailer,David Jones,David Jones,2,0,David Jones,David Jones,bridge,2020-01-01 2026-07-05,AU
+cat_40__online_outlet_retailer__chunk_02,Online Outlet Retailer,David Jones,David Jones,2,1,THE OUTNET,THE OUTNET,brand,2020-01-01 2026-07-05,AU
+cat_41__outdoor_apparel__chunk_01,Outdoor Apparel,Country Road,Country Road,1,0,Country Road,Country Road,bridge,2020-01-01 2026-07-05,AU
+cat_41__outdoor_apparel__chunk_01,Outdoor Apparel,Country Road,Country Road,1,1,Deus Ex Machina,Deus Ex Machina,brand,2020-01-01 2026-07-05,AU
+cat_41__outdoor_apparel__chunk_01,Outdoor Apparel,Country Road,Country Road,1,2,Gazman,Gazman,brand,2020-01-01 2026-07-05,AU
+cat_41__outdoor_apparel__chunk_01,Outdoor Apparel,Country Road,Country Road,1,3,Glue Store,Glue Store,brand,2020-01-01 2026-07-05,AU
+cat_41__outdoor_apparel__chunk_01,Outdoor Apparel,Country Road,Country Road,1,4,Helly Hansen,Helly Hansen,brand,2020-01-01 2026-07-05,AU
+cat_41__outdoor_apparel__chunk_02,Outdoor Apparel,Country Road,Country Road,2,0,Country Road,Country Road,bridge,2020-01-01 2026-07-05,AU
+cat_41__outdoor_apparel__chunk_02,Outdoor Apparel,Country Road,Country Road,2,1,Paddy Pallin,Paddy Pallin,brand,2020-01-01 2026-07-05,AU
+cat_41__outdoor_apparel__chunk_02,Outdoor Apparel,Country Road,Country Road,2,2,R.M.Williams,RM Williams,brand,2020-01-01 2026-07-05,AU
+cat_41__outdoor_apparel__chunk_02,Outdoor Apparel,Country Road,Country Road,2,3,Rodd & Gunn,Rodd and Gunn,brand,2020-01-01 2026-07-05,AU
+cat_41__outdoor_apparel__chunk_02,Outdoor Apparel,Country Road,Country Road,2,4,Superdry,Superdry,brand,2020-01-01 2026-07-05,AU
+cat_41__outdoor_apparel__chunk_03,Outdoor Apparel,Country Road,Country Road,3,0,Country Road,Country Road,bridge,2020-01-01 2026-07-05,AU
+cat_41__outdoor_apparel__chunk_03,Outdoor Apparel,Country Road,Country Road,3,1,Surf Dive 'n Ski,Surf Dive 'n Ski,brand,2020-01-01 2026-07-05,AU
+cat_41__outdoor_apparel__chunk_03,Outdoor Apparel,Country Road,Country Road,3,2,Swanndri,Swanndri,brand,2020-01-01 2026-07-05,AU
+cat_41__outdoor_apparel__chunk_03,Outdoor Apparel,Country Road,Country Road,3,3,Thomas Cook,Thomas Cook,brand,2020-01-01 2026-07-05,AU
+cat_42__packaged_snacks__chunk_01,Packaged Snacks,Cadbury,Cadbury,1,0,Cadbury,Cadbury,bridge,2020-01-01 2026-07-05,AU
+cat_42__packaged_snacks__chunk_01,Packaged Snacks,Cadbury,Cadbury,1,1,Arnott’s,Arnott's,brand,2020-01-01 2026-07-05,AU
+cat_42__packaged_snacks__chunk_01,Packaged Snacks,Cadbury,Cadbury,1,2,Carman's,Carman's,brand,2020-01-01 2026-07-05,AU
+cat_42__packaged_snacks__chunk_01,Packaged Snacks,Cadbury,Cadbury,1,3,Doritos,Doritos,brand,2020-01-01 2026-07-05,AU
+cat_42__packaged_snacks__chunk_01,Packaged Snacks,Cadbury,Cadbury,1,4,Olina's Bakehouse,Olina's Bakehouse,brand,2020-01-01 2026-07-05,AU
+cat_42__packaged_snacks__chunk_02,Packaged Snacks,Cadbury,Cadbury,2,0,Cadbury,Cadbury,bridge,2020-01-01 2026-07-05,AU
+cat_42__packaged_snacks__chunk_02,Packaged Snacks,Cadbury,Cadbury,2,1,Oreo,Oreo,brand,2020-01-01 2026-07-05,AU
+cat_42__packaged_snacks__chunk_02,Packaged Snacks,Cadbury,Cadbury,2,2,Red Rock Deli,Red Rock Deli,brand,2020-01-01 2026-07-05,AU
+cat_42__packaged_snacks__chunk_02,Packaged Snacks,Cadbury,Cadbury,2,3,Ritz,Ritz,brand,2020-01-01 2026-07-05,AU
+cat_42__packaged_snacks__chunk_02,Packaged Snacks,Cadbury,Cadbury,2,4,Sakata,Sakata,brand,2020-01-01 2026-07-05,AU
+cat_42__packaged_snacks__chunk_03,Packaged Snacks,Cadbury,Cadbury,3,0,Cadbury,Cadbury,bridge,2020-01-01 2026-07-05,AU
+cat_42__packaged_snacks__chunk_03,Packaged Snacks,Cadbury,Cadbury,3,1,Smith's,Smith's,brand,2020-01-01 2026-07-05,AU
+cat_43__retail_establishments__chunk_01,Retail Establishments,Myer,Myer,1,0,Myer,Myer,bridge,2020-01-01 2026-07-05,AU
+cat_43__retail_establishments__chunk_01,Retail Establishments,Myer,Myer,1,1,Birkenhead Point,Birkenhead Point,brand,2020-01-01 2026-07-05,AU
+cat_43__retail_establishments__chunk_01,Retail Establishments,Myer,Myer,1,2,Chadstone,Chadstone,brand,2020-01-01 2026-07-05,AU
+cat_43__retail_establishments__chunk_01,Retail Establishments,Myer,Myer,1,3,DFO,DFO,brand,2020-01-01 2026-07-05,AU
+cat_43__retail_establishments__chunk_01,Retail Establishments,Myer,Myer,1,4,Harbour Town,Harbour Town,brand,2020-01-01 2026-07-05,AU
+cat_43__retail_establishments__chunk_02,Retail Establishments,Myer,Myer,2,0,Myer,Myer,bridge,2020-01-01 2026-07-05,AU
+cat_43__retail_establishments__chunk_02,Retail Establishments,Myer,Myer,2,1,The DOM,The DOM,brand,2020-01-01 2026-07-05,AU
+cat_43__retail_establishments__chunk_02,Retail Establishments,Myer,Myer,2,2,The Iconic,The Iconic,brand,2020-01-01 2026-07-05,AU
+cat_43__retail_establishments__chunk_02,Retail Establishments,Myer,Myer,2,3,Westfield,Westfield,brand,2020-01-01 2026-07-05,AU
+cat_44__reusable_bottles__chunk_01,Reusable Bottles,Smash,Smash,1,0,Smash,Smash,bridge,2020-01-01 2026-07-05,AU
+cat_44__reusable_bottles__chunk_01,Reusable Bottles,Smash,Smash,1,1,Decor,Decor,brand,2020-01-01 2026-07-05,AU
+cat_44__reusable_bottles__chunk_01,Reusable Bottles,Smash,Smash,1,2,frank green,frank green,brand,2020-01-01 2026-07-05,AU
+cat_44__reusable_bottles__chunk_01,Reusable Bottles,Smash,Smash,1,3,Fressko,Fressko,brand,2020-01-01 2026-07-05,AU
+cat_44__reusable_bottles__chunk_01,Reusable Bottles,Smash,Smash,1,4,Hydro Flask,Hydro Flask,brand,2020-01-01 2026-07-05,AU
+cat_44__reusable_bottles__chunk_02,Reusable Bottles,Smash,Smash,2,0,Smash,Smash,bridge,2020-01-01 2026-07-05,AU
+cat_44__reusable_bottles__chunk_02,Reusable Bottles,Smash,Smash,2,1,Owala,Owala,brand,2020-01-01 2026-07-05,AU
+cat_44__reusable_bottles__chunk_02,Reusable Bottles,Smash,Smash,2,2,Stanley,Stanley,brand,2020-01-01 2026-07-05,AU
+cat_44__reusable_bottles__chunk_02,Reusable Bottles,Smash,Smash,2,3,Waterdrop,Waterdrop,brand,2020-01-01 2026-07-05,AU
+cat_44__reusable_bottles__chunk_02,Reusable Bottles,Smash,Smash,2,4,Yeti,Yeti,brand,2020-01-01 2026-07-05,AU
+cat_45__skincare__chunk_01,Skincare,Avène,Avene,1,0,Avène,Avene,bridge,2020-01-01 2026-07-05,AU
+cat_45__skincare__chunk_01,Skincare,Avène,Avene,1,1,Dr Dennis Gross,Dr Dennis Gross,brand,2020-01-01 2026-07-05,AU
+cat_45__skincare__chunk_01,Skincare,Avène,Avene,1,2,Go-To,Go-To Skincare,brand,2020-01-01 2026-07-05,AU
+cat_45__skincare__chunk_01,Skincare,Avène,Avene,1,3,La Roche-Posay,La Roche-Posay,brand,2020-01-01 2026-07-05,AU
+cat_45__skincare__chunk_01,Skincare,Avène,Avene,1,4,QR8 Mediskin,QR8 Mediskin,brand,2020-01-01 2026-07-05,AU
+cat_45__skincare__chunk_02,Skincare,Avène,Avene,2,0,Avène,Avene,bridge,2020-01-01 2026-07-05,AU
+cat_45__skincare__chunk_02,Skincare,Avène,Avene,2,1,SkinCeuticals,SkinCeuticals,brand,2020-01-01 2026-07-05,AU
+cat_45__skincare__chunk_02,Skincare,Avène,Avene,2,2,Software,Software Skincare,brand,2020-01-01 2026-07-05,AU
+cat_45__skincare__chunk_02,Skincare,Avène,Avene,2,3,The Secret Skincare,The Secret Skincare,brand,2020-01-01 2026-07-05,AU
+cat_45__skincare__chunk_02,Skincare,Avène,Avene,2,4,Tommi,Tommi,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_01,Skincare (Female Only),Mecca,Mecca,1,0,Mecca,Mecca,bridge,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_01,Skincare (Female Only),Mecca,Mecca,1,1,Aesop,Aesop,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_01,Skincare (Female Only),Mecca,Mecca,1,2,alya skin.,Alya Skin,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_01,Skincare (Female Only),Mecca,Mecca,1,3,Avène,Avene,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_01,Skincare (Female Only),Mecca,Mecca,1,4,Bangn Body,Bangn Body,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_02,Skincare (Female Only),Mecca,Mecca,2,0,Mecca,Mecca,bridge,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_02,Skincare (Female Only),Mecca,Mecca,2,1,Benzac,Benzac,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_02,Skincare (Female Only),Mecca,Mecca,2,2,Bondi Sands,Bondi Sands,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_02,Skincare (Female Only),Mecca,Mecca,2,3,Boost Lab,Boost Lab,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_02,Skincare (Female Only),Mecca,Mecca,2,4,CeraVe,CeraVe,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_03,Skincare (Female Only),Mecca,Mecca,3,0,Mecca,Mecca,bridge,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_03,Skincare (Female Only),Mecca,Mecca,3,1,Drunk Elephant,Drunk Elephant,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_03,Skincare (Female Only),Mecca,Mecca,3,2,endota,endota,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_03,Skincare (Female Only),Mecca,Mecca,3,3,Frank Body,Frank Body,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_03,Skincare (Female Only),Mecca,Mecca,3,4,Go-To,Go-To Skincare,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_04,Skincare (Female Only),Mecca,Mecca,4,0,Mecca,Mecca,bridge,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_04,Skincare (Female Only),Mecca,Mecca,4,1,Kiehl's,Kiehl's,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_04,Skincare (Female Only),Mecca,Mecca,4,2,La Roche-Posay,La Roche-Posay,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_04,Skincare (Female Only),Mecca,Mecca,4,3,MCoBeauty,MCoBeauty,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_04,Skincare (Female Only),Mecca,Mecca,4,4,Mecca Cosmetica,Mecca Cosmetica,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_05,Skincare (Female Only),Mecca,Mecca,5,0,Mecca,Mecca,bridge,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_05,Skincare (Female Only),Mecca,Mecca,5,1,Paula's Choice,Paula's Choice,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_05,Skincare (Female Only),Mecca,Mecca,5,2,Revolution,Revolution,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_05,Skincare (Female Only),Mecca,Mecca,5,3,Soap & Glory,Soap and Glory,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_05,Skincare (Female Only),Mecca,Mecca,5,4,Software,Software Skincare,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_06,Skincare (Female Only),Mecca,Mecca,6,0,Mecca,Mecca,bridge,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_06,Skincare (Female Only),Mecca,Mecca,6,1,Sol de Janeiro,Sol de Janeiro,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_06,Skincare (Female Only),Mecca,Mecca,6,2,Sukin,Sukin,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_06,Skincare (Female Only),Mecca,Mecca,6,3,tbh Skincare,tbh Skincare,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_06,Skincare (Female Only),Mecca,Mecca,6,4,The Body Shop,The Body Shop,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_07,Skincare (Female Only),Mecca,Mecca,7,0,Mecca,Mecca,bridge,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_07,Skincare (Female Only),Mecca,Mecca,7,1,The Inkey List,The Inkey List,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_07,Skincare (Female Only),Mecca,Mecca,7,2,The Ordinary,The Ordinary,brand,2020-01-01 2026-07-05,AU
+cat_46__skincare_female_only__chunk_07,Skincare (Female Only),Mecca,Mecca,7,3,Ultra Violette,Ultra Violette,brand,2020-01-01 2026-07-05,AU
+cat_47__social_media_platforms__chunk_01,Social Media Platforms,X,X,1,0,X,X,bridge,2020-01-01 2026-07-05,AU
+cat_47__social_media_platforms__chunk_01,Social Media Platforms,X,X,1,1,Bluesky,Bluesky,brand,2020-01-01 2026-07-05,AU
+cat_47__social_media_platforms__chunk_01,Social Media Platforms,X,X,1,2,Facebook,Facebook,brand,2020-01-01 2026-07-05,AU
+cat_47__social_media_platforms__chunk_01,Social Media Platforms,X,X,1,3,Instagram,Instagram,brand,2020-01-01 2026-07-05,AU
+cat_47__social_media_platforms__chunk_01,Social Media Platforms,X,X,1,4,Pinterest,Pinterest,brand,2020-01-01 2026-07-05,AU
+cat_47__social_media_platforms__chunk_02,Social Media Platforms,X,X,2,0,X,X,bridge,2020-01-01 2026-07-05,AU
+cat_47__social_media_platforms__chunk_02,Social Media Platforms,X,X,2,1,Reddit,Reddit,brand,2020-01-01 2026-07-05,AU
+cat_47__social_media_platforms__chunk_02,Social Media Platforms,X,X,2,2,RedNote,RedNote,brand,2020-01-01 2026-07-05,AU
+cat_47__social_media_platforms__chunk_02,Social Media Platforms,X,X,2,3,Snapchat,Snapchat,brand,2020-01-01 2026-07-05,AU
+cat_47__social_media_platforms__chunk_02,Social Media Platforms,X,X,2,4,Threads,Threads,brand,2020-01-01 2026-07-05,AU
+cat_47__social_media_platforms__chunk_03,Social Media Platforms,X,X,3,0,X,X,bridge,2020-01-01 2026-07-05,AU
+cat_47__social_media_platforms__chunk_03,Social Media Platforms,X,X,3,1,TikTok,TikTok,brand,2020-01-01 2026-07-05,AU
+cat_47__social_media_platforms__chunk_03,Social Media Platforms,X,X,3,2,Twitch,Twitch,brand,2020-01-01 2026-07-05,AU
+cat_47__social_media_platforms__chunk_03,Social Media Platforms,X,X,3,3,Twitter,Twitter,brand,2020-01-01 2026-07-05,AU
+cat_48__streetwear__chunk_01,Streetwear,JD Sports,JD Sports,1,0,JD Sports,JD Sports,bridge,2020-01-01 2026-07-05,AU
+cat_48__streetwear__chunk_01,Streetwear,JD Sports,JD Sports,1,1,Culture Kings,Culture Kings,brand,2020-01-01 2026-07-05,AU
+cat_48__streetwear__chunk_01,Streetwear,JD Sports,JD Sports,1,2,Foot Locker,Foot Locker,brand,2020-01-01 2026-07-05,AU
+cat_48__streetwear__chunk_01,Streetwear,JD Sports,JD Sports,1,3,General Pants Co.,General Pants,brand,2020-01-01 2026-07-05,AU
+cat_48__streetwear__chunk_01,Streetwear,JD Sports,JD Sports,1,4,PUSHAS,PUSHAS,brand,2020-01-01 2026-07-05,AU
+cat_48__streetwear__chunk_02,Streetwear,JD Sports,JD Sports,2,0,JD Sports,JD Sports,bridge,2020-01-01 2026-07-05,AU
+cat_48__streetwear__chunk_02,Streetwear,JD Sports,JD Sports,2,1,Stateside Sports,Stateside Sports,brand,2020-01-01 2026-07-05,AU
+cat_48__streetwear__chunk_02,Streetwear,JD Sports,JD Sports,2,2,Urban Wear,Urban Wear,brand,2020-01-01 2026-07-05,AU
+cat_49__sugar_confectionery__chunk_01,Sugar confectionery,Allens,Allens,1,0,Allens,Allens,bridge,2020-01-01 2026-07-05,AU
+cat_49__sugar_confectionery__chunk_01,Sugar confectionery,Allens,Allens,1,1,Darrell Lea,Darrell Lea,brand,2020-01-01 2026-07-05,AU
+cat_49__sugar_confectionery__chunk_01,Sugar confectionery,Allens,Allens,1,2,Double ‘D’,Double D,brand,2020-01-01 2026-07-05,AU
+cat_49__sugar_confectionery__chunk_01,Sugar confectionery,Allens,Allens,1,3,FUNDAY,FUNDAY,brand,2020-01-01 2026-07-05,AU
+cat_49__sugar_confectionery__chunk_01,Sugar confectionery,Allens,Allens,1,4,Haribo,Haribo,brand,2020-01-01 2026-07-05,AU
+cat_49__sugar_confectionery__chunk_02,Sugar confectionery,Allens,Allens,2,0,Allens,Allens,bridge,2020-01-01 2026-07-05,AU
+cat_49__sugar_confectionery__chunk_02,Sugar confectionery,Allens,Allens,2,1,Health Lab,Health Lab,brand,2020-01-01 2026-07-05,AU
+cat_49__sugar_confectionery__chunk_02,Sugar confectionery,Allens,Allens,2,2,Life Savers,Life Savers,brand,2020-01-01 2026-07-05,AU
+cat_49__sugar_confectionery__chunk_02,Sugar confectionery,Allens,Allens,2,3,Pascall,Pascall,brand,2020-01-01 2026-07-05,AU
+cat_49__sugar_confectionery__chunk_02,Sugar confectionery,Allens,Allens,2,4,Skittles,Skittles,brand,2020-01-01 2026-07-05,AU
+cat_49__sugar_confectionery__chunk_03,Sugar confectionery,Allens,Allens,3,0,Allens,Allens,bridge,2020-01-01 2026-07-05,AU
+cat_49__sugar_confectionery__chunk_03,Sugar confectionery,Allens,Allens,3,1,Sour Patch,Sour Patch,brand,2020-01-01 2026-07-05,AU
+cat_49__sugar_confectionery__chunk_03,Sugar confectionery,Allens,Allens,3,2,The Natural Confectionery Co.,Natural Confectionery Company,brand,2020-01-01 2026-07-05,AU
+cat_49__sugar_confectionery__chunk_03,Sugar confectionery,Allens,Allens,3,3,Well Naturally,Well Naturally,brand,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_01,Yoghurt,Yakult,Yakult,1,0,Yakult,Yakult,bridge,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_01,Yoghurt,Yakult,Yakult,1,1,Activia,Activia,brand,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_01,Yoghurt,Yakult,Yakult,1,2,Chobani,Chobani,brand,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_01,Yoghurt,Yakult,Yakult,1,3,Chobani Fit,Chobani Fit,brand,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_01,Yoghurt,Yakult,Yakult,1,4,Cocobella,Cocobella,brand,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_02,Yoghurt,Yakult,Yakult,2,0,Yakult,Yakult,bridge,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_02,Yoghurt,Yakult,Yakult,2,1,Coyo,Coyo,brand,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_02,Yoghurt,Yakult,Yakult,2,2,Dairy Farmers,Dairy Farmers,brand,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_02,Yoghurt,Yakult,Yakult,2,3,Danone,Danone,brand,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_02,Yoghurt,Yakult,Yakult,2,4,five:am organic,five:am organic,brand,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_03,Yoghurt,Yakult,Yakult,3,0,Yakult,Yakult,bridge,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_03,Yoghurt,Yakult,Yakult,3,1,Gippsland Dairy,Gippsland Dairy,brand,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_03,Yoghurt,Yakult,Yakult,3,2,Nakula,Nakula,brand,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_03,Yoghurt,Yakult,Yakult,3,3,Tamar Valley,Tamar Valley,brand,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_03,Yoghurt,Yakult,Yakult,3,4,Ultimate,Ultimate Yoghurt,brand,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_04,Yoghurt,Yakult,Yakult,4,0,Yakult,Yakult,bridge,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_04,Yoghurt,Yakult,Yakult,4,1,Vaalia,Vaalia,brand,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_04,Yoghurt,Yakult,Yakult,4,2,Vitasoy,Vitasoy,brand,2020-01-01 2026-07-05,AU
+cat_50__yoghurt__chunk_04,Yoghurt,Yakult,Yakult,4,3,YoPro,YoPro,brand,2020-01-01 2026-07-05,AU
